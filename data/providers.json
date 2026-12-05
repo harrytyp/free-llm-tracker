@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:58:17Z",
+  "updated_at": "2026-12-05T07:59:59Z",
   "total_providers": 70,
   "providers": [
     {
@@ -263,7 +263,7 @@
     },
     {
       "provider": "openrouter",
-      "count": 14,
+      "count": 15,
       "measured": 0,
       "tps_values": [],
       "top_models": [
@@ -295,7 +295,7 @@
       ],
       "free_types": {
         "recurring-daily": 2,
-        "recurring-monthly": 12
+        "recurring-monthly": 13
       },
       "avg_tps": null
     },
