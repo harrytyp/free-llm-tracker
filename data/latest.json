@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-05T20:40:39Z",
+ "updated_at": "2026-12-06T07:46:54Z",
  "counts": {
-  "free_models": 420,
-  "with_intelligence": 268,
-  "from_omniroute": 453,
+  "free_models": 290,
+  "with_intelligence": 144,
+  "from_omniroute": 338,
   "from_openrouter": 16
  },
  "source_errors": [],
@@ -15,46 +15,12 @@
  },
  "models": [
   {
-   "id": "claude-opus-4-8",
-   "provider": "agentrouter",
-   "name": "Claude Opus 4.8",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 200000000,
-   "pool_key": "agentrouter",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 57.3,
-    "coding_index": 74.3,
-    "tps": 55,
-    "ttft_s": 23.68
-   }
-  },
-  {
-   "id": "claude-opus-5",
-   "provider": "agentrouter",
-   "name": "Claude Opus 5",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 200000000,
-   "pool_key": "agentrouter",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 44,
-    "coding_index": 78,
-    "tps": 50,
-    "ttft_s": 68.76
-   }
-  },
-  {
    "id": "gpt-5.6-sol",
    "provider": "agentrouter",
    "name": "GPT-5.6 Sol",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 200000000,
+   "credit_tokens": 0,
    "pool_key": "agentrouter",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -63,112 +29,6 @@
     "coding_index": 77.4,
     "tps": 113,
     "ttft_s": 126.05
-   }
-  },
-  {
-   "id": "agnes-2.0-flash",
-   "provider": "agnes-cn",
-   "name": "Agnes 2.0 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agnes-cn-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "agnes-2.5-flash",
-   "provider": "agnes-cn",
-   "name": "Agnes 2.5 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agnes-cn-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "agnes-3.0-flash",
-   "provider": "agnes-cn",
-   "name": "Agnes 3.0 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agnes-cn-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "agnes-2.0-flash",
-   "provider": "agnes",
-   "name": "Agnes 2.0 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agnes-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "agnes-2.5-flash",
-   "provider": "agnes",
-   "name": "Agnes 2.5 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agnes-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "agnes-3.0-flash",
-   "provider": "agnes",
-   "name": "Agnes 3.0 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agnes-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "claude-opus-4-6-thinking",
-   "provider": "agy",
-   "name": "Claude Opus 4.6 (Thinking)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agy",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 38.8,
-    "coding_index": null,
-    "tps": 38,
-    "ttft_s": 1.86
-   }
-  },
-  {
-   "id": "claude-sonnet-4-6",
-   "provider": "agy",
-   "name": "Claude Sonnet 4.6 (Thinking)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agy",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 36.8,
-    "coding_index": null,
-    "tps": 43,
-    "ttft_s": 0.93
    }
   },
   {
@@ -196,52 +56,6 @@
    "intelligence": null
   },
   {
-   "id": "gemini-3.8-flash-high",
-   "provider": "agy",
-   "name": "Gemini 3.8 Flash (High)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agy",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "gemini-3.8-flash-low",
-   "provider": "agy",
-   "name": "Gemini 3.8 Flash (Low)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agy",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 22,
-    "coding_index": null,
-    "tps": 115,
-    "ttft_s": 1.49
-   }
-  },
-  {
-   "id": "gemini-3.8-flash-medium",
-   "provider": "agy",
-   "name": "Gemini 3.8 Flash (Medium)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agy",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 30,
-    "coding_index": null,
-    "tps": 120,
-    "ttft_s": 14.18
-   }
-  },
-  {
    "id": "gemini-pro-agent",
    "provider": "agy",
    "name": "Gemini 3.1 Pro (High)",
@@ -254,29 +68,12 @@
    "intelligence": null
   },
   {
-   "id": "gpt-oss-120b-medium",
-   "provider": "agy",
-   "name": "GPT-OSS 120B (Medium)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "agy",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
-   }
-  },
-  {
    "id": "jamba-large-1.7",
    "provider": "ai21",
    "name": "jamba-large-1.7",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 10000000,
+   "credit_tokens": 0,
    "pool_key": "ai21",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -288,16 +85,33 @@
    "name": "jamba-mini-2",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 10000000,
+   "credit_tokens": 0,
    "pool_key": "ai21",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "aphrodite/TheDrummer/Cydonia-24B-v4.3",
+   "id": "Qwen/Qwen3.8-Flash-Next",
    "provider": "aihorde",
-   "name": "Cydonia 24B (AI Horde)",
+   "name": "Qwen3.8 Flash Next (AI Horde)",
+   "free_type": "keyless",
+   "monthly_tokens": 0,
+   "credit_tokens": 0,
+   "pool_key": "aihorde-anon",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 28,
+    "coding_index": null,
+    "tps": 89,
+    "ttft_s": 2.14
+   }
+  },
+  {
+   "id": "koboldcpp/Apertus-v1.5-8B",
+   "provider": "aihorde",
+   "name": "Apertus v1.5 8B (AI Horde)",
    "free_type": "keyless",
    "monthly_tokens": 0,
    "credit_tokens": 0,
@@ -307,9 +121,9 @@
    "intelligence": null
   },
   {
-   "id": "aphrodite/TheDrummer/Skyfall-31B-v4.2",
+   "id": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
    "provider": "aihorde",
-   "name": "Skyfall 31B (AI Horde)",
+   "name": "Llama 3.2 3B Instruct (AI Horde)",
    "free_type": "keyless",
    "monthly_tokens": 0,
    "credit_tokens": 0,
@@ -317,146 +131,13 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
-  },
-  {
-   "id": "google/gemma-4-31b",
-   "provider": "aihorde",
-   "name": "Gemma 4 31B (AI Horde)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "aihorde-anon",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 43.4,
-    "tps": 36,
-    "ttft_s": 1.01
-   }
-  },
-  {
-   "id": "gemini-flash",
-   "provider": "ainative",
-   "name": "Gemini Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "ainative-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "llama-4-maverick",
-   "provider": "ainative",
-   "name": "Llama 4 Maverick",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "ainative-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.5,
-    "coding_index": 16.3,
-    "tps": 165,
-    "ttft_s": 1.1
-   }
-  },
-  {
-   "id": "llama3.1-8b-cerebras",
-   "provider": "ainative",
-   "name": "Llama 3.1 8B (Cerebras)",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "ainative-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen3-14b",
-   "provider": "ainative",
-   "name": "Qwen3 14B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "ainative-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 10.4,
-    "coding_index": 13.8,
-    "tps": 40,
-    "ttft_s": 0.9
-   }
-  },
-  {
-   "id": "qwen3-235b-cerebras",
-   "provider": "ainative",
-   "name": "Qwen3 235B (Cerebras)",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "ainative-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen3-32b",
-   "provider": "ainative",
-   "name": "Qwen3 32B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "ainative-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 11.4,
-    "coding_index": 15.3,
-    "tps": 25,
-    "ttft_s": 1.49
-   }
-  },
-  {
-   "id": "qwen3-8b",
-   "provider": "ainative",
-   "name": "Qwen3 8B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "ainative-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 8.3,
-    "coding_index": 9,
-    "tps": 0,
-    "ttft_s": 0
-   }
   },
   {
    "id": "aion-labs/aion-2.0",
    "provider": "aion",
    "name": "Aion 2.0",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "aion-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "aion-labs/aion-2.5",
-   "provider": "aion",
-   "name": "Aion 2.5",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "free_type": "recurring-daily",
+   "monthly_tokens": 600,
    "credit_tokens": 0,
    "pool_key": "aion-free",
    "tos_verdict": null,
@@ -467,8 +148,8 @@
    "id": "aion-labs/aion-3.0",
    "provider": "aion",
    "name": "Aion 3.0",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "free_type": "recurring-daily",
+   "monthly_tokens": 600,
    "credit_tokens": 0,
    "pool_key": "aion-free",
    "tos_verdict": null,
@@ -479,8 +160,32 @@
    "id": "aion-labs/aion-3.0-mini",
    "provider": "aion",
    "name": "Aion 3.0 Mini",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "free_type": "recurring-daily",
+   "monthly_tokens": 600,
+   "credit_tokens": 0,
+   "pool_key": "aion-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "aion-labs/aion-3.5",
+   "provider": "aion",
+   "name": "Aion 3.5",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 600,
+   "credit_tokens": 0,
+   "pool_key": "aion-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "aion-labs/aion-3.5-mini",
+   "provider": "aion",
+   "name": "Aion 3.5 Mini",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 600,
    "credit_tokens": 0,
    "pool_key": "aion-free",
    "tos_verdict": null,
@@ -491,132 +196,13 @@
    "id": "aion-labs/aion-rp-llama-3.1-8b",
    "provider": "aion",
    "name": "Aion RP Llama 3.1 8B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "free_type": "recurring-daily",
+   "monthly_tokens": 600,
    "credit_tokens": 0,
    "pool_key": "aion-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
-  },
-  {
-   "id": "anthropic/claude-3.7-sonnet",
-   "provider": "api-airforce",
-   "name": "Claude 3.7 Sonnet (Free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 24000000,
-   "credit_tokens": 0,
-   "pool_key": "api-airforce",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 23.9,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "deepseek/deepseek-v3",
-   "provider": "api-airforce",
-   "name": "DeepSeek V3 (Free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 24000000,
-   "credit_tokens": 0,
-   "pool_key": "api-airforce",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": 23,
-    "tps": 32,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "google/gemini-2.5-flash",
-   "provider": "api-airforce",
-   "name": "Gemini 2.5 Flash (Free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 24000000,
-   "credit_tokens": 0,
-   "pool_key": "api-airforce",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": null,
-    "tps": 318,
-    "ttft_s": 0.42
-   }
-  },
-  {
-   "id": "moonshot/kimi-k2.6",
-   "provider": "api-airforce",
-   "name": "Kimi K2.6 (Free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 24000000,
-   "credit_tokens": 0,
-   "pool_key": "api-airforce",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 45.1,
-    "coding_index": 61.8,
-    "tps": 41,
-    "ttft_s": 3.24
-   }
-  },
-  {
-   "id": "qwen/qwen3-32b",
-   "provider": "api-airforce",
-   "name": "Qwen3 32B (Free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 24000000,
-   "credit_tokens": 0,
-   "pool_key": "api-airforce",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 11.4,
-    "coding_index": 15.3,
-    "tps": 25,
-    "ttft_s": 1.49
-   }
-  },
-  {
-   "id": "x-ai/grok-2-1212",
-   "provider": "api-airforce",
-   "name": "Grok-2 1212 (Free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 24000000,
-   "credit_tokens": 0,
-   "pool_key": "api-airforce",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 7.8,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "x-ai/grok-3",
-   "provider": "api-airforce",
-   "name": "Grok-3 (Free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 24000000,
-   "credit_tokens": 0,
-   "pool_key": "api-airforce",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 18.6,
-    "coding_index": null,
-    "tps": 81.79,
-    "ttft_s": 1.44
-   }
   },
   {
    "id": "Baichuan4",
@@ -631,173 +217,129 @@
    "intelligence": null
   },
   {
-   "id": "ernie-4.0-8k",
-   "provider": "baidu",
-   "name": "ERNIE 4.0 8K",
-   "free_type": "recurring-uncapped",
+   "id": "deepseek-v4-1-flash-260910",
+   "provider": "byteplus",
+   "name": "DeepSeek V4.1 Flash (260910)",
+   "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "baidu",
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "claude-haiku-4.5",
-   "provider": "bazaarlink",
-   "name": "Claude Haiku 4.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
+   "id": "deepseek-v4-1-flash-261017",
+   "provider": "byteplus",
+   "name": "DeepSeek V4.1 Flash",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "claude-opus-4.7",
-   "provider": "bazaarlink",
-   "name": "Claude Opus 4.7",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
+   "id": "deepseek-v4-1-flash-economy-261017",
+   "provider": "byteplus",
+   "name": "DeepSeek V4.1 Flash Economy",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 55,
-    "coding_index": 73.6,
-    "tps": 46,
-    "ttft_s": 14.92
-   }
+   "intelligence": null
   },
   {
-   "id": "claude-sonnet-4.6",
-   "provider": "bazaarlink",
-   "name": "Claude Sonnet 4.6",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
+   "id": "deepseek-v4-flash-260425",
+   "provider": "byteplus",
+   "name": "DeepSeek V4 Flash",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 36.8,
-    "coding_index": null,
-    "tps": 43,
-    "ttft_s": 0.93
-   }
-  },
-  {
-   "id": "deepseek-v3.2",
-   "provider": "bazaarlink",
-   "name": "DeepSeek V3.2",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 25.1,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "gemini-3-flash-preview",
-   "provider": "bazaarlink",
-   "name": "Gemini 3 Flash",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 27.9,
-    "coding_index": null,
-    "tps": 202,
-    "ttft_s": 0.83
-   }
-  },
-  {
-   "id": "gemini-3.1-flash-lite-preview",
-   "provider": "bazaarlink",
-   "name": "Gemini 3.1 Flash Lite",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6,
-    "coding_index": 34.7,
-    "tps": 346,
-    "ttft_s": 4.52
-   }
-  },
-  {
-   "id": "gemini-3.1-pro-preview",
-   "provider": "bazaarlink",
-   "name": "Gemini 3.1 Pro",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 47.7,
-    "coding_index": 68.8,
-    "tps": 132,
-    "ttft_s": 16.53
-   }
-  },
-  {
-   "id": "gemma-4-26b-a4b-it",
-   "provider": "bazaarlink",
-   "name": "Gemma 4 26B A4B",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 39.3,
+    "intelligence_index": 51.8,
+    "coding_index": 69.1,
     "tps": 118,
-    "ttft_s": 0.79
+    "ttft_s": 1.03
    }
   },
   {
-   "id": "gemma-4-31b-it",
-   "provider": "bazaarlink",
-   "name": "Gemma 4 31B",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
+   "id": "deepseek-v4-flash-ga-260731",
+   "provider": "byteplus",
+   "name": "DeepSeek V4 Flash GA",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 43.4,
-    "tps": 36,
-    "ttft_s": 1.01
+    "intelligence_index": 51.8,
+    "coding_index": 69.1,
+    "tps": 118,
+    "ttft_s": 1.03
    }
   },
   {
-   "id": "glm-5",
-   "provider": "bazaarlink",
-   "name": "GLM 5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
+   "id": "deepseek-v4-pro-260425",
+   "provider": "byteplus",
+   "name": "DeepSeek V4 Pro",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 23,
+    "coding_index": 68.8,
+    "tps": 60,
+    "ttft_s": 1.82
+   }
+  },
+  {
+   "id": "deepseek-v4-pro-ga-260813",
+   "provider": "byteplus",
+   "name": "DeepSeek V4 Pro GA",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 23,
+    "coding_index": 68.8,
+    "tps": 60,
+    "ttft_s": 1.82
+   }
+  },
+  {
+   "id": "dola-seed-2-1-turbo-260628",
+   "provider": "byteplus",
+   "name": "Dola Seed 2.1 Turbo",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "glm-5-2-260617",
+   "provider": "byteplus",
+   "name": "GLM 5.2",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
@@ -808,772 +350,69 @@
    }
   },
   {
-   "id": "glm-5.1",
-   "provider": "bazaarlink",
-   "name": "GLM 5.1",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 41,
-    "coding_index": 55.8,
-    "tps": 81,
-    "ttft_s": 1.28
-   }
-  },
-  {
-   "id": "gpt-5.4",
-   "provider": "bazaarlink",
-   "name": "GPT-5.4",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 53.1,
-    "coding_index": 71.1,
-    "tps": 77,
-    "ttft_s": 174.4
-   }
-  },
-  {
-   "id": "gpt-5.4-mini",
-   "provider": "bazaarlink",
-   "name": "GPT-5.4 Mini",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 40.9,
-    "coding_index": 56.1,
-    "tps": 218,
-    "ttft_s": 126.46
-   }
-  },
-  {
-   "id": "gpt-5.4-nano",
-   "provider": "bazaarlink",
-   "name": "GPT-5.4 Nano",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 39.7,
-    "coding_index": 56.1,
-    "tps": 166,
-    "ttft_s": 79.36
-   }
-  },
-  {
-   "id": "gpt-5.5",
-   "provider": "bazaarlink",
-   "name": "GPT-5.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 56.3,
-    "coding_index": 74.9,
-    "tps": 73,
-    "ttft_s": 40.65
-   }
-  },
-  {
-   "id": "grok-4.20",
-   "provider": "bazaarlink",
-   "name": "Grok 4.20",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 38,
-    "coding_index": null,
-    "tps": 136,
-    "ttft_s": 13.31
-   }
-  },
-  {
-   "id": "grok-4.3",
-   "provider": "bazaarlink",
-   "name": "Grok 4.3",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 37.9,
-    "coding_index": 42.2,
-    "tps": 93,
-    "ttft_s": 19.4
-   }
-  },
-  {
-   "id": "kimi-k2.5",
-   "provider": "bazaarlink",
-   "name": "Kimi K2.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 36,
-    "coding_index": 46.8,
-    "tps": 69,
-    "ttft_s": 1.41
-   }
-  },
-  {
-   "id": "kimi-k2.6",
-   "provider": "bazaarlink",
-   "name": "Kimi K2.6",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 45.1,
-    "coding_index": 61.8,
-    "tps": 41,
-    "ttft_s": 3.24
-   }
-  },
-  {
-   "id": "llama-3.3-70b-instruct",
-   "provider": "bazaarlink",
-   "name": "Llama 3.3 70B",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "llama-4-maverick",
-   "provider": "bazaarlink",
-   "name": "Llama 4 Maverick",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.5,
-    "coding_index": 16.3,
-    "tps": 165,
-    "ttft_s": 1.1
-   }
-  },
-  {
-   "id": "llama-4-scout",
-   "provider": "bazaarlink",
-   "name": "Llama 4 Scout",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 10.3,
-    "coding_index": 8.2,
-    "tps": 144,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "mimo-v2.5",
-   "provider": "bazaarlink",
-   "name": "MiMo-V2.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "mimo-v2.5-pro",
-   "provider": "bazaarlink",
-   "name": "MiMo-V2.5-Pro",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 42.9,
-    "coding_index": 60.2,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "minimax-m2.5",
-   "provider": "bazaarlink",
-   "name": "MiniMax M2.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34.5,
-    "coding_index": null,
-    "tps": 58,
-    "ttft_s": 2.12
-   }
-  },
-  {
-   "id": "minimax-m2.7",
-   "provider": "bazaarlink",
-   "name": "MiniMax M2.7",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 38.9,
-    "coding_index": 52.6,
-    "tps": 57,
-    "ttft_s": 2.53
-   }
-  },
-  {
-   "id": "mistral-large-2512",
-   "provider": "bazaarlink",
-   "name": "Mistral Large 3",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 9,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "mistral-medium-3.1",
-   "provider": "bazaarlink",
-   "name": "Mistral Medium 3.1",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.7,
-    "coding_index": 20.5,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "mistral-small-2603",
-   "provider": "bazaarlink",
-   "name": "Mistral Small 4",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4.3,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "nemotron-3-super-120b-a12b",
-   "provider": "bazaarlink",
-   "name": "Nemotron 3 Super",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen3.6-plus",
-   "provider": "bazaarlink",
-   "name": "Qwen 3.6 Plus",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 3600000,
-   "credit_tokens": 0,
-   "pool_key": "bazaarlink",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 40.5,
-    "coding_index": 54.5,
-    "tps": 56,
-    "ttft_s": 2.04
-   }
-  },
-  {
-   "id": "blackboxai",
-   "provider": "blackbox",
-   "name": "Blackbox AI",
-   "free_type": "keyless",
+   "id": "glm-5-3-flash-260828",
+   "provider": "byteplus",
+   "name": "GLM 5.3 Flash",
+   "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "blackbox",
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": null
+   "intelligence": {
+    "intelligence_index": 28,
+    "coding_index": null,
+    "tps": 59,
+    "ttft_s": 1.59
+   }
   },
   {
-   "id": "blackboxai-pro",
-   "provider": "blackbox",
-   "name": "Blackbox AI Pro",
-   "free_type": "keyless",
+   "id": "seed-2-0-code-preview-260328",
+   "provider": "byteplus",
+   "name": "Seed 2.0 Code Preview",
+   "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "blackbox",
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "claude-sonnet-4",
-   "provider": "blackbox",
-   "name": "Claude Sonnet 4",
-   "free_type": "keyless",
+   "id": "seed-2-0-lite-260428",
+   "provider": "byteplus",
+   "name": "Seed 2.0 Lite",
+   "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "blackbox",
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 36.8,
-    "coding_index": null,
-    "tps": 43,
-    "ttft_s": 0.93
-   }
+   "intelligence": null
   },
   {
-   "id": "deepseek-v3",
-   "provider": "blackbox",
-   "name": "DeepSeek V3",
-   "free_type": "keyless",
+   "id": "seed-2-0-mini-260428",
+   "provider": "byteplus",
+   "name": "Seed 2.0 Mini",
+   "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "blackbox",
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": 23,
-    "tps": 32,
-    "ttft_s": 0.73
-   }
+   "intelligence": null
   },
   {
-   "id": "gemini-2.5-flash",
-   "provider": "blackbox",
-   "name": "Gemini 2.5 Flash",
-   "free_type": "keyless",
+   "id": "seed-2-0-pro-260328",
+   "provider": "byteplus",
+   "name": "Seed 2.0 Pro",
+   "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "blackbox",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": null,
-    "tps": 318,
-    "ttft_s": 0.42
-   }
-  },
-  {
-   "id": "gpt-4o",
-   "provider": "blackbox",
-   "name": "GPT-4o",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "blackbox",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 11.1,
-    "coding_index": null,
-    "tps": 186,
-    "ttft_s": 1.75
-   }
-  },
-  {
-   "id": "claude-haiku-4-5",
-   "provider": "bluesminds",
-   "name": "Claude Haiku 4.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
+   "credit_tokens": 500000,
+   "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
-  },
-  {
-   "id": "claude-opus-4-5",
-   "provider": "bluesminds",
-   "name": "Claude Opus 4.5 (VIP)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 35.6,
-    "coding_index": null,
-    "tps": 46,
-    "ttft_s": 1.13
-   }
-  },
-  {
-   "id": "claude-sonnet-4-5",
-   "provider": "bluesminds",
-   "name": "Claude Sonnet 4.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "deepseek-chat",
-   "provider": "bluesminds",
-   "name": "DeepSeek Chat",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "deepseek-reasoner",
-   "provider": "bluesminds",
-   "name": "DeepSeek Reasoner",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "gemini-2.0-flash",
-   "provider": "bluesminds",
-   "name": "Gemini 2.0 Flash",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 12.2,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "gemini-2.0-flash-exp",
-   "provider": "bluesminds",
-   "name": "Gemini 2.0 Flash (Exp)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "gemini-2.5-pro",
-   "provider": "bluesminds",
-   "name": "Gemini 2.5 Pro (VIP)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 25.9,
-    "coding_index": 33.3,
-    "tps": 125,
-    "ttft_s": 24.47
-   }
-  },
-  {
-   "id": "glm-4-flash",
-   "provider": "bluesminds",
-   "name": "GLM 4 Flash",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "glm-4.7",
-   "provider": "bluesminds",
-   "name": "GLM 4.7",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34.5,
-    "coding_index": 45.3,
-    "tps": 78,
-    "ttft_s": 1.36
-   }
-  },
-  {
-   "id": "gpt-4.1",
-   "provider": "bluesminds",
-   "name": "GPT-4.1",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19.6,
-    "coding_index": null,
-    "tps": 165,
-    "ttft_s": 1.77
-   }
-  },
-  {
-   "id": "gpt-4.1-mini",
-   "provider": "bluesminds",
-   "name": "GPT-4.1 Mini",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.8,
-    "coding_index": 20.2,
-    "tps": 77,
-    "ttft_s": 1.66
-   }
-  },
-  {
-   "id": "gpt-4.1-nano",
-   "provider": "bluesminds",
-   "name": "GPT-4.1 Nano",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 9.6,
-    "coding_index": 11.1,
-    "tps": 285,
-    "ttft_s": 1.21
-   }
-  },
-  {
-   "id": "gpt-4o",
-   "provider": "bluesminds",
-   "name": "GPT-4o",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 11.1,
-    "coding_index": null,
-    "tps": 186,
-    "ttft_s": 1.75
-   }
-  },
-  {
-   "id": "gpt-4o-mini",
-   "provider": "bluesminds",
-   "name": "GPT-4o Mini",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6.7,
-    "coding_index": 11.4,
-    "tps": 78,
-    "ttft_s": 1.8
-   }
-  },
-  {
-   "id": "grok-3",
-   "provider": "bluesminds",
-   "name": "Grok-3 (VIP)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 18.6,
-    "coding_index": null,
-    "tps": 81.79,
-    "ttft_s": 1.44
-   }
-  },
-  {
-   "id": "kimi-k2",
-   "provider": "bluesminds",
-   "name": "Kimi K2",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19.7,
-    "coding_index": null,
-    "tps": 147,
-    "ttft_s": 0.7
-   }
-  },
-  {
-   "id": "kimi-k2-thinking",
-   "provider": "bluesminds",
-   "name": "Kimi K2 Thinking",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 33.5,
-    "coding_index": null,
-    "tps": 124,
-    "ttft_s": 1.37
-   }
-  },
-  {
-   "id": "minimax-m2.5",
-   "provider": "bluesminds",
-   "name": "MiniMax M2.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34.5,
-    "coding_index": null,
-    "tps": 58,
-    "ttft_s": 2.12
-   }
-  },
-  {
-   "id": "qwen-max",
-   "provider": "bluesminds",
-   "name": "Qwen Max (VIP)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen-plus",
-   "provider": "bluesminds",
-   "name": "Qwen Plus",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen-turbo",
-   "provider": "bluesminds",
-   "name": "Qwen Turbo",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 7200000,
-   "credit_tokens": 0,
-   "pool_key": "bluesminds",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
   },
   {
    "id": "mistralai/Mistral-7B-Instruct-v0.3",
@@ -1610,35 +449,6 @@
    }
   },
   {
-   "id": "zai-glm-4.7",
-   "provider": "cerebras",
-   "name": "GLM 4.7",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "cerebras",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
-   "provider": "cloudflare-ai",
-   "name": "DeepSeek R1 Distill 32B (\ud83c\udd93)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "cloudflare-ai",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 11,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
    "id": "@cf/google/gemma-4-26b-a4b-it",
    "provider": "cloudflare-ai",
    "name": "Gemma 4 26B (\ud83c\udd93)",
@@ -1656,23 +466,11 @@
    }
   },
   {
-   "id": "@cf/meta/llama-3.2-3b-instruct",
-   "provider": "cloudflare-ai",
-   "name": "Llama 3.2 3B (\ud83c\udd93)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "cloudflare-ai",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
    "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
    "provider": "cloudflare-ai",
    "name": "Llama 3.3 70B (FP8 Fast \ud83c\udd93 ~150 resp/day)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 30000000,
+   "monthly_tokens": 0,
    "credit_tokens": 0,
    "pool_key": "cloudflare-ai",
    "tos_verdict": null,
@@ -1697,9 +495,9 @@
    }
   },
   {
-   "id": "@cf/moonshotai/kimi-k2.6",
+   "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
    "provider": "cloudflare-ai",
-   "name": "Kimi K2.6 (\ud83c\udd93)",
+   "name": "Mistral Small 3.1 24B (\ud83c\udd93)",
    "free_type": "recurring-daily",
    "monthly_tokens": 0,
    "credit_tokens": 0,
@@ -1707,10 +505,10 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 45.1,
-    "coding_index": 61.8,
-    "tps": 41,
-    "ttft_s": 3.24
+    "intelligence_index": 4.3,
+    "coding_index": null,
+    "tps": 0,
+    "ttft_s": 0
    }
   },
   {
@@ -1731,28 +529,11 @@
    }
   },
   {
-   "id": "@cf/qwen/qwq-32b",
-   "provider": "cloudflare-ai",
-   "name": "QwQ 32B (\ud83c\udd93)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "cloudflare-ai",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 13.4,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
    "id": "@cf/zai-org/glm-4.7-flash",
    "provider": "cloudflare-ai",
    "name": "GLM 4.7 Flash (\ud83c\udd93)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 0,
+   "monthly_tokens": 22700000,
    "credit_tokens": 0,
    "pool_key": "cloudflare-ai",
    "tos_verdict": null,
@@ -1852,422 +633,53 @@
    "intelligence": null
   },
   {
-   "id": "claude-3-7-sonnet-20250514",
-   "provider": "coze",
-   "name": "Claude 3.7 Sonnet",
+   "id": "dgridai/free",
+   "provider": "dgrid",
+   "name": "DGrid Free Models Router",
    "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "dgrid",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 6.8,
+    "coding_index": null,
+    "tps": 45.13,
+    "ttft_s": 3.86
+   }
+  },
+  {
+   "id": "doubao-seed-2-1-lite-260915",
+   "provider": "doubao",
+   "name": "Doubao Seed 2.1 Lite",
+   "free_type": "one-time-initial",
    "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "coze",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 23.9,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "MiniMaxAI/MiniMax-M2.5",
-   "provider": "deepinfra",
-   "name": "MiniMaxAI/MiniMax-M2.5",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34.5,
-    "coding_index": null,
-    "tps": 58,
-    "ttft_s": 2.12
-   }
-  },
-  {
-   "id": "NousResearch/Hermes-3-Llama-3.1-405B",
-   "provider": "deepinfra",
-   "name": "NousResearch/Hermes-3-Llama-3.1-405B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
+   "pool_key": "doubao",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "Qwen/Qwen3.5-122B-A10B",
-   "provider": "deepinfra",
-   "name": "Qwen/Qwen3.5-122B-A10B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 32.8,
-    "coding_index": 45.7,
-    "tps": 128,
-    "ttft_s": 2.25
-   }
-  },
-  {
-   "id": "Qwen/Qwen3.5-397B-A17B",
-   "provider": "deepinfra",
-   "name": "Qwen/Qwen3.5-397B-A17B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34.3,
-    "coding_index": 48.2,
-    "tps": 58,
-    "ttft_s": 2.22
-   }
-  },
-  {
-   "id": "Qwen/Qwen3.6-35B-A3B",
-   "provider": "deepinfra",
-   "name": "Qwen/Qwen3.6-35B-A3B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 32.1,
-    "coding_index": 41.9,
-    "tps": 88,
-    "ttft_s": 2.05
-   }
-  },
-  {
-   "id": "XiaomiMiMo/MiMo-V2.5",
-   "provider": "deepinfra",
-   "name": "XiaomiMiMo/MiMo-V2.5",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "XiaomiMiMo/MiMo-V2.5-Pro",
-   "provider": "deepinfra",
-   "name": "XiaomiMiMo/MiMo-V2.5-Pro",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 42.9,
-    "coding_index": 60.2,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "anthropic/claude-4-opus",
-   "provider": "deepinfra",
-   "name": "anthropic/claude-4-opus",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 26,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "anthropic/claude-4-sonnet",
-   "provider": "deepinfra",
-   "name": "anthropic/claude-4-sonnet",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 26,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V4-Flash",
-   "provider": "deepinfra",
-   "name": "deepseek-ai/DeepSeek-V4-Flash",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 51.8,
-    "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
-   }
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "provider": "deepinfra",
-   "name": "deepseek-ai/DeepSeek-V4-Pro",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 23,
-    "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
-   }
-  },
-  {
-   "id": "google/gemma-4-26B-A4B-it",
-   "provider": "deepinfra",
-   "name": "google/gemma-4-26B-A4B-it",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 39.3,
-    "tps": 118,
-    "ttft_s": 0.79
-   }
-  },
-  {
-   "id": "google/gemma-4-31B-it",
-   "provider": "deepinfra",
-   "name": "google/gemma-4-31B-it",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 43.4,
-    "tps": 36,
-    "ttft_s": 1.01
-   }
-  },
-  {
-   "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-   "provider": "deepinfra",
-   "name": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
-   "provider": "deepinfra",
-   "name": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.5,
-    "coding_index": 16.3,
-    "tps": 165,
-    "ttft_s": 1.1
-   }
-  },
-  {
-   "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-   "provider": "deepinfra",
-   "name": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 10.3,
-    "coding_index": 8.2,
-    "tps": 144,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "moonshotai/Kimi-K2.6",
-   "provider": "deepinfra",
-   "name": "moonshotai/Kimi-K2.6",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 45.1,
-    "coding_index": 61.8,
-    "tps": 41,
-    "ttft_s": 3.24
-   }
-  },
-  {
-   "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
-   "provider": "deepinfra",
-   "name": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 25.7,
-    "coding_index": 37.7,
-    "tps": 231,
-    "ttft_s": 0.55
-   }
-  },
-  {
-   "id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning",
-   "provider": "deepinfra",
-   "name": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 15,
-    "coding_index": 13.8,
-    "tps": 232.13,
-    "ttft_s": 0.81
-   }
-  },
-  {
-   "id": "openai/gpt-oss-120b",
-   "provider": "deepinfra",
-   "name": "openai/gpt-oss-120b",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "openai/gpt-oss-20b",
-   "provider": "deepinfra",
-   "name": "openai/gpt-oss-20b",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 15.2,
-    "coding_index": 20.7,
-    "tps": 151,
-    "ttft_s": 0.78
-   }
-  },
-  {
-   "id": "zai-org/GLM-5.1",
-   "provider": "deepinfra",
-   "name": "zai-org/GLM-5.1",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "deepinfra",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 41,
-    "coding_index": 55.8,
-    "tps": 81,
-    "ttft_s": 1.28
-   }
-  },
-  {
-   "id": "deepseek-v4-flash",
-   "provider": "deepseek",
-   "name": "DeepSeek V4 Flash",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "deepseek",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 51.8,
-    "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
-   }
-  },
-  {
-   "id": "deepseek-v4-pro",
-   "provider": "deepseek",
-   "name": "DeepSeek V4 Pro",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "deepseek",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 23,
-    "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
-   }
-  },
-  {
-   "id": "doubao-pro-32k",
+   "id": "doubao-seed-2-1-pro-260915",
    "provider": "doubao",
-   "name": "Doubao Pro 32K",
+   "name": "Doubao Seed 2.1 Pro",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "doubao",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "doubao-seed-2-1-turbo-260628",
+   "provider": "doubao",
+   "name": "Doubao Seed 2.1 Turbo",
+   "free_type": "one-time-initial",
+   "monthly_tokens": 0,
+   "credit_tokens": 0,
    "pool_key": "doubao",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -2366,166 +778,146 @@
    }
   },
   {
-   "id": "deepseek-v4-flash",
-   "provider": "fireworks",
-   "name": "DeepSeek V4 Flash",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
+   "id": "deepseek-r1",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B Thinking",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 51.8,
-    "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
-   }
-  },
-  {
-   "id": "deepseek-v4-pro",
-   "provider": "fireworks",
-   "name": "DeepSeek V4 Pro",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 23,
-    "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
-   }
-  },
-  {
-   "id": "glm-5p1",
-   "provider": "fireworks",
-   "name": "GLM 5.1",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 40.6,
+    "intelligence_index": 20.4,
     "coding_index": null,
-    "tps": 71,
-    "ttft_s": 1.23
+    "tps": 41,
+    "ttft_s": 0.99
    }
   },
   {
-   "id": "gpt-oss-120b",
-   "provider": "fireworks",
-   "name": "OpenAI gpt-oss-120b",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
+   "id": "deepseek-r1-7b",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B Thinking",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "gpt-oss-20b",
-   "provider": "fireworks",
-   "name": "OpenAI gpt-oss-20b",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 15.2,
-    "coding_index": 20.7,
-    "tps": 151,
-    "ttft_s": 0.78
-   }
-  },
-  {
-   "id": "kimi-k2p5",
-   "provider": "fireworks",
-   "name": "Kimi K2.5",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19.7,
+    "intelligence_index": 20.4,
     "coding_index": null,
-    "tps": 147,
-    "ttft_s": 0.7
+    "tps": 41,
+    "ttft_s": 0.99
    }
   },
   {
-   "id": "kimi-k2p6",
-   "provider": "fireworks",
-   "name": "Kimi K2.6",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
+   "id": "mistral",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 19.7,
-    "coding_index": null,
-    "tps": 147,
-    "ttft_s": 0.7
+    "intelligence_index": 14.7,
+    "coding_index": 20.5,
+    "tps": 0,
+    "ttft_s": 0
    }
   },
   {
-   "id": "minimax-m2p5",
-   "provider": "fireworks",
-   "name": "MiniMax M2.5",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
+   "id": "moondream2",
+   "provider": "free-ai",
+   "name": "Moondream 2",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen-coder",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen-vl",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen25-vl",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen3-8b",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 28.9,
-    "coding_index": null,
-    "tps": 128,
-    "ttft_s": 1
+    "intelligence_index": 8.3,
+    "coding_index": 9,
+    "tps": 0,
+    "ttft_s": 0
    }
   },
   {
-   "id": "minimax-m2p7",
-   "provider": "fireworks",
-   "name": "MiniMax M2.7",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
+   "id": "qwen3-coder",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 28.9,
+    "intelligence_index": 18.2,
     "coding_index": null,
-    "tps": 128,
-    "ttft_s": 1
+    "tps": 104,
+    "ttft_s": 1.16
    }
   },
   {
-   "id": "qwen3p6-plus",
-   "provider": "fireworks",
-   "name": "Qwen3.6 Plus",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "fireworks",
+   "id": "qwen7b",
+   "provider": "free-ai",
+   "name": "Qwen 3.6 35B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 800,
+   "credit_tokens": 0,
+   "pool_key": "free-ai",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
@@ -2599,30 +991,6 @@
    }
   },
   {
-   "id": "meta-llama-3.1-70b-instruct",
-   "provider": "friendliai",
-   "name": "meta-llama-3.1-70b-instruct",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "friendliai",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "meta-llama-3.1-8b-instruct",
-   "provider": "friendliai",
-   "name": "meta-llama-3.1-8b-instruct",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "friendliai",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
    "id": "gemini-2.5-flash",
    "provider": "gemini",
    "name": "Gemini 2.5 Flash",
@@ -2681,59 +1049,190 @@
    "intelligence": null
   },
   {
-   "id": "glm-4-flash",
-   "provider": "glm-cn",
-   "name": "GLM-4-Flash",
+   "id": "xiaomi/mimo-v2.6-pro",
+   "provider": "gitlawb",
+   "name": "MiMo V2.6 Pro",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 3,
+   "credit_tokens": 0,
+   "pool_key": "twigpine-mimo-allowance",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 30,
+    "coding_index": null,
+    "tps": 49,
+    "ttft_s": 2.98
+   }
+  },
+  {
+   "id": "baidu/ernie-5.5-flash-preview:free",
+   "provider": "gizmo",
+   "name": "ERNIE-5.5-Flash-Preview (free)",
    "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "zhipu-flash-free",
+   "pool_key": "gizmo-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1024000,
+   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
    "intelligence": null
   },
   {
-   "id": "glm-4.5-flash",
-   "provider": "glm-cn",
-   "name": "GLM-4.5-Flash",
+   "id": "liquid/lfm-3-1.7b:free",
+   "provider": "gizmo",
+   "name": "LFM3-1.7B (free)",
    "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "zhipu-flash-free",
+   "pool_key": "gizmo-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19.7,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
+   "free_status": "verified-free",
+   "context_length": 262144,
+   "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_completion_tokens",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
   },
   {
-   "id": "glm-4.7-flash",
-   "provider": "glm-cn",
-   "name": "GLM-4.7-Flash",
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "gizmo",
+   "name": "Nemotron 3 Ultra (free)",
    "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "zhipu-flash-free",
+   "pool_key": "gizmo-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning:free",
+   "provider": "gizmo",
+   "name": "Nemotron 3.5 Lightning (free)",
+   "free_type": "recurring-uncapped",
+   "monthly_tokens": 0,
+   "credit_tokens": 0,
+   "pool_key": "gizmo-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
    "intelligence": {
-    "intelligence_index": 23.3,
-    "coding_index": null,
-    "tps": 150,
-    "ttft_s": 1.02
+    "intelligence_index": 6,
+    "coding_index": 26.8,
+    "tps": 360,
+    "ttft_s": 0.6
    }
   },
   {
-   "id": "glm-signup-bonus",
-   "provider": "glm-cn",
-   "name": "Z.AI \u2014 20M signup bonus",
-   "free_type": "one-time-initial",
+   "id": "particle-ai/particle-1:free",
+   "provider": "gizmo",
+   "name": "Particle-1 (free)",
+   "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
-   "credit_tokens": 20000000,
-   "pool_key": "zhipu-signup",
+   "credit_tokens": 0,
+   "pool_key": "gizmo-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1048576,
+   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "recursive/flint-v1.0:free",
+   "provider": "gizmo",
+   "name": "Flint (free)",
+   "free_type": "recurring-uncapped",
+   "monthly_tokens": 0,
+   "credit_tokens": 0,
+   "pool_key": "gizmo-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
@@ -2773,665 +1272,13 @@
    }
   },
   {
-   "id": "CohereLabs/c4ai-command-r7b-12-2024",
-   "provider": "huggingchat",
-   "name": "Command R7B 12-2024",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "CohereLabs/command-a-reasoning-08-2025",
-   "provider": "huggingchat",
-   "name": "Command A Reasoning 08-2025",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 7.5,
-    "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
-   }
-  },
-  {
-   "id": "CohereLabs/command-a-vision-07-2025",
-   "provider": "huggingchat",
-   "name": "Command A Vision 07-2025",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 7.5,
-    "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
-   }
-  },
-  {
-   "id": "MiniMaxAI/MiniMax-M3",
-   "provider": "huggingchat",
-   "name": "MiniMax M3",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19,
-    "coding_index": 58.6,
-    "tps": 72,
-    "ttft_s": 1.01
-   }
-  },
-  {
-   "id": "Qwen/Qwen3.5-122B-A10B",
-   "provider": "huggingchat",
-   "name": "Qwen3.5 122B A10B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 32.8,
-    "coding_index": 45.7,
-    "tps": 128,
-    "ttft_s": 2.25
-   }
-  },
-  {
-   "id": "Qwen/Qwen3.5-397B-A17B",
-   "provider": "huggingchat",
-   "name": "Qwen3.5 397B A17B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34.3,
-    "coding_index": 48.2,
-    "tps": 58,
-    "ttft_s": 2.22
-   }
-  },
-  {
-   "id": "Qwen/Qwen3.6-27B",
-   "provider": "huggingchat",
-   "name": "Qwen3.6 27B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 37.7,
-    "coding_index": 53.7,
-    "tps": 52,
-    "ttft_s": 3.61
-   }
-  },
-  {
-   "id": "Qwen/Qwen3.6-35B-A3B",
-   "provider": "huggingchat",
-   "name": "Qwen3.6 35B A3B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 32.1,
-    "coding_index": 41.9,
-    "tps": 88,
-    "ttft_s": 2.05
-   }
-  },
-  {
-   "id": "XiaomiMiMo/MiMo-V2.5-Pro",
-   "provider": "huggingchat",
-   "name": "MiMo V2.5 Pro",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 42.9,
-    "coding_index": 60.2,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "baidu/ERNIE-4.5-VL-424B-A47B-Base-PT",
-   "provider": "huggingchat",
-   "name": "ERNIE 4.5 VL 424B A47B Base PT",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V4-Flash",
-   "provider": "huggingchat",
-   "name": "DeepSeek V4 Flash",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 51.8,
-    "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
-   }
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V4-Pro",
-   "provider": "huggingchat",
-   "name": "DeepSeek V4 Pro",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 23,
-    "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
-   }
-  },
-  {
-   "id": "google/gemma-4-26B-A4B-it",
-   "provider": "huggingchat",
-   "name": "Gemma 4 26B A4B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 39.3,
-    "tps": 118,
-    "ttft_s": 0.79
-   }
-  },
-  {
-   "id": "google/gemma-4-31B-it",
-   "provider": "huggingchat",
-   "name": "Gemma 4 31B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 43.4,
-    "tps": 36,
-    "ttft_s": 1.01
-   }
-  },
-  {
-   "id": "inclusionAI/Ling-2.6-1T",
-   "provider": "huggingchat",
-   "name": "Ling 2.6 1T",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 26.6,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
-   "provider": "huggingchat",
-   "name": "Llama 4 Maverick 17B 128E Instruct FP8",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.5,
-    "coding_index": 16.3,
-    "tps": 165,
-    "ttft_s": 1.1
-   }
-  },
-  {
-   "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-   "provider": "huggingchat",
-   "name": "Llama 4 Scout 17B 16E Instruct",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 10.3,
-    "coding_index": 8.2,
-    "tps": 144,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "moonshotai/Kimi-K2.6",
-   "provider": "huggingchat",
-   "name": "Kimi K2.6",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 45.1,
-    "coding_index": 61.8,
-    "tps": 41,
-    "ttft_s": 3.24
-   }
-  },
-  {
-   "id": "moonshotai/Kimi-K2.7-Code",
-   "provider": "huggingchat",
-   "name": "Kimi K2.7 Code",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19.7,
-    "coding_index": null,
-    "tps": 147,
-    "ttft_s": 0.7
-   }
-  },
-  {
-   "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
-   "provider": "huggingchat",
-   "name": "NVIDIA Nemotron 3 Ultra 550B A55B NVFP4",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 12,
-    "coding_index": 49.3,
-    "tps": 258,
-    "ttft_s": 1.14
-   }
-  },
-  {
-   "id": "openai/gpt-oss-120b",
-   "provider": "huggingchat",
-   "name": "GPT-OSS 120B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "openai/gpt-oss-20b",
-   "provider": "huggingchat",
-   "name": "GPT-OSS 20B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 15.2,
-    "coding_index": 20.7,
-    "tps": 151,
-    "ttft_s": 0.78
-   }
-  },
-  {
-   "id": "stepfun-ai/Step-3.7-Flash",
-   "provider": "huggingchat",
-   "name": "Step 3.7 Flash",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 30.9,
-    "coding_index": 39.6,
-    "tps": 197,
-    "ttft_s": 2.56
-   }
-  },
-  {
-   "id": "zai-org/GLM-5.2",
-   "provider": "huggingchat",
-   "name": "GLM 5.2",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 500000,
-   "credit_tokens": 0,
-   "pool_key": "huggingchat",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 52.6,
-    "coding_index": 68.8,
-    "tps": 77,
-    "ttft_s": 1.28
-   }
-  },
-  {
-   "id": "Qwen/Qwen2.5-7B-Instruct",
-   "provider": "huggingface",
-   "name": "Qwen 2.5 7B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 200000,
-   "credit_tokens": 0,
-   "pool_key": "huggingface",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V3",
-   "provider": "huggingface",
-   "name": "DeepSeek V3",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 200000,
-   "credit_tokens": 0,
-   "pool_key": "huggingface",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": 23,
-    "tps": 32,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "google/gemma-2-9b-it",
-   "provider": "huggingface",
-   "name": "Gemma 2 9B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 200000,
-   "credit_tokens": 0,
-   "pool_key": "huggingface",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "meta-llama/llama-3.1-8b-instruct",
-   "provider": "huggingface",
-   "name": "Llama 3.1 8B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 200000,
-   "credit_tokens": 0,
-   "pool_key": "huggingface",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "meta-llama/llama-3.2-11b-instruct",
-   "provider": "huggingface",
-   "name": "Llama 3.2 11B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 200000,
-   "credit_tokens": 0,
-   "pool_key": "huggingface",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "mistralai/mistral-7b-instruct",
-   "provider": "huggingface",
-   "name": "Mistral 7B",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 200000,
-   "credit_tokens": 0,
-   "pool_key": "huggingface",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 1.7,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "NousResearch/Hermes-3-Llama-3.1-70B",
-   "provider": "hyperbolic",
-   "name": "Hermes 3 70B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4.8,
-    "coding_index": null,
-    "tps": 134.17,
-    "ttft_s": 0.68
-   }
-  },
-  {
-   "id": "Qwen/QwQ-32B",
-   "provider": "hyperbolic",
-   "name": "QwQ 32B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 13.4,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "Qwen/Qwen2.5-72B-Instruct",
-   "provider": "hyperbolic",
-   "name": "Qwen 2.5 72B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 9.4,
-    "coding_index": null,
-    "tps": 32,
-    "ttft_s": 3.41
-   }
-  },
-  {
-   "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
-   "provider": "hyperbolic",
-   "name": "Qwen 2.5 Coder 32B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6.9,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-R1",
-   "provider": "hyperbolic",
-   "name": "DeepSeek R1",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 20.4,
-    "coding_index": null,
-    "tps": 41,
-    "ttft_s": 0.99
-   }
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V3",
-   "provider": "hyperbolic",
-   "name": "DeepSeek V3",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": 23,
-    "tps": 32,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "meta-llama/Llama-3.2-3B-Instruct",
-   "provider": "hyperbolic",
-   "name": "Llama 3.2 3B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "meta-llama/Llama-3.3-70B-Instruct",
-   "provider": "hyperbolic",
-   "name": "Llama 3.3 70B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "hyperbolic",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "generalv3.5",
+   "id": "lite",
    "provider": "iflytek",
-   "name": "General V3.5",
-   "free_type": "keyless",
+   "name": "Spark Lite",
+   "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
    "credit_tokens": 0,
    "pool_key": "iflytek",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "Qwen/Qwen2.5-72B-Instruct",
-   "provider": "inference-net",
-   "name": "Qwen/Qwen2.5-72B-Instruct",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "inference-net",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 9.4,
-    "coding_index": null,
-    "tps": 32,
-    "ttft_s": 3.41
-   }
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-R1",
-   "provider": "inference-net",
-   "name": "deepseek-ai/DeepSeek-R1",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "inference-net",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 20.4,
-    "coding_index": null,
-    "tps": 41,
-    "ttft_s": 0.99
-   }
-  },
-  {
-   "id": "meta-llama/Llama-3.3-70B-Instruct",
-   "provider": "inference-net",
-   "name": "meta-llama/Llama-3.3-70B-Instruct",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "inference-net",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
@@ -3555,6 +1402,52 @@
    }
   },
   {
+   "id": "aisingapore/sea-lion-27b",
+   "provider": "kiosapi",
+   "name": "SEA-LION 27B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "kiosapi-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "google/gemma-4-26b",
+   "provider": "kiosapi",
+   "name": "Gemma 4 26B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "kiosapi-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 4,
+    "coding_index": 39.3,
+    "tps": 118,
+    "ttft_s": 0.79
+   }
+  },
+  {
+   "id": "zai/glm-4.7-flash",
+   "provider": "kiosapi",
+   "name": "GLM 4.7 Flash",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "kiosapi-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 23.3,
+    "coding_index": null,
+    "tps": 150,
+    "ttft_s": 1.02
+   }
+  },
+  {
    "id": "claude-haiku-4.5",
    "provider": "kiro",
    "name": "Claude Haiku 4.5",
@@ -3659,168 +1552,334 @@
    }
   },
   {
-   "id": "liquid-lfm-40b",
-   "provider": "liquid",
-   "name": "Liquid LFM 40B",
-   "free_type": "keyless",
+   "id": "baidu/ernie-5.5-flash-preview:free",
+   "provider": "lucidity",
+   "name": "ERNIE 5.5 Flash Preview (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "lucidity-daily-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1024000,
+   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:free",
+   "provider": "lucidity",
+   "name": "Gemma 4 26B A4B IT (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "lucidity-daily-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 262144,
+   "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 4,
+    "coding_index": 39.3,
+    "tps": 118,
+    "ttft_s": 0.79
+   }
+  },
+  {
+   "id": "liquid/lfm-3-1.7b:free",
+   "provider": "lucidity",
+   "name": "LFM 3 1.7B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "lucidity-daily-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 262144,
+   "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_completion_tokens",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "lucidityai/synth-2.5-flash",
+   "provider": "lucidity",
+   "name": "Synth 2.5 Flash",
+   "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "liquid",
+   "pool_key": "lucidity-synth",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "deepseek-r1-0528",
-   "provider": "llm7",
-   "name": "DeepSeek R1 (LLM7)",
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "lucidity",
+   "name": "Nemotron 3 Ultra 550B A55B (Free)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 0,
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "llm7-free",
+   "pool_key": "lucidity-daily-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning:free",
+   "provider": "lucidity",
+   "name": "Nemotron 3.5 Lightning (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "lucidity-daily-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
    "intelligence": {
-    "intelligence_index": 20.4,
+    "intelligence_index": 6,
+    "coding_index": 26.8,
+    "tps": 360,
+    "ttft_s": 0.6
+   }
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl:free",
+   "provider": "lucidity",
+   "name": "Nemotron 3.5 Super VL (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "lucidity-daily-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 14,
     "coding_index": null,
-    "tps": 41,
-    "ttft_s": 0.99
+    "tps": 418,
+    "ttft_s": 0.65
    }
   },
   {
-   "id": "gpt-4.1-nano-2025-04-14",
-   "provider": "llm7",
-   "name": "GPT-4.1 nano (LLM7)",
+   "id": "particle-ai/particle-1:free",
+   "provider": "lucidity",
+   "name": "Particle 1 (Free)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 0,
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "llm7-free",
+   "pool_key": "lucidity-daily-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6.8,
-    "coding_index": 13.1,
-    "tps": 0,
-    "ttft_s": 0
-   }
+   "free_status": "verified-free",
+   "context_length": 1048576,
+   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
   },
   {
-   "id": "gpt-4o-mini-2024-07-18",
-   "provider": "llm7",
-   "name": "GPT-4o mini (LLM7)",
+   "id": "BruhzWater/Sapphira-L3.3-70b-0.1",
+   "provider": "meganova-ai",
+   "name": "Sapphira L3.3 70B 0.1",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "llm7-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6.8,
-    "coding_index": 13.1,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "qwen2.5-coder-32b-instruct",
-   "provider": "llm7",
-   "name": "Qwen2.5 Coder 32B (LLM7)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "llm7-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6.9,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "LongCat-2.0",
-   "provider": "longcat",
-   "name": "LongCat-2.0",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 10000000,
-   "pool_key": "longcat-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34,
-    "coding_index": 45.3,
-    "tps": 56,
-    "ttft_s": 2.71
-   }
-  },
-  {
-   "id": "codestral-latest",
-   "provider": "mistral",
-   "name": "Codestral",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 1000000000,
-   "credit_tokens": 0,
-   "pool_key": "mistral",
+   "pool_key": "meganova-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "devstral-latest",
-   "provider": "mistral",
-   "name": "Devstral 2",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 1000000000,
+   "id": "FallenMerick/MN-Violet-Lotus-12B",
+   "provider": "meganova-ai",
+   "name": "MN Violet Lotus 12B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "mistral",
+   "pool_key": "meganova-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "mistral-large-latest",
-   "provider": "mistral",
-   "name": "Mistral Large 3",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 1000000000,
+   "id": "Sao10K/L3-70B-Euryale-v2.1",
+   "provider": "meganova-ai",
+   "name": "L3 70B Euryale v2.1",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "mistral",
+   "pool_key": "meganova-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4.1,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
+   "intelligence": null
   },
   {
-   "id": "mistral-medium-3-5",
-   "provider": "mistral",
-   "name": "Mistral Medium 3.5",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 1000000000,
+   "id": "Sao10K/L3-8B-Stheno-v3.2",
+   "provider": "meganova-ai",
+   "name": "L3 8B Stheno v3.2",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "mistral",
+   "pool_key": "meganova-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 5,
-    "coding_index": 46.9,
-    "tps": 168,
-    "ttft_s": 3.03
-   }
+   "intelligence": null
   },
   {
-   "id": "mistral-small-latest",
-   "provider": "mistral",
-   "name": "Mistral Small 4",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 1000000000,
+   "id": "Steelskull/L3.3-MS-Nevoria-70b",
+   "provider": "meganova-ai",
+   "name": "L3.3 MS Nevoria 70B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "mistral",
+   "pool_key": "meganova-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "meganova-ai/manta-flash-1.0",
+   "provider": "meganova-ai",
+   "name": "Manta Flash 1.0",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "meganova-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "meganova-ai/manta-mini-1.0",
+   "provider": "meganova-ai",
+   "name": "Manta Mini 1.0",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "meganova-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "provider": "meganova-ai",
+   "name": "Mistral Small 3.2 24B Instruct",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "meganova-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
@@ -3829,6 +1888,18 @@
     "tps": 0,
     "ttft_s": 0
    }
+  },
+  {
+   "id": "deepseek-v4.1-flash:free",
+   "provider": "meldport",
+   "name": "DeepSeek V4.1 Flash (Free)",
+   "free_type": "recurring-monthly",
+   "monthly_tokens": 3,
+   "credit_tokens": 0,
+   "pool_key": "meldport-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
   },
   {
    "id": "Qwen/Qwen3.5-397B-A17B",
@@ -3881,7 +1952,7 @@
    "provider": "morph",
    "name": "morph-v3-fast",
    "free_type": "recurring-monthly",
-   "monthly_tokens": 400000,
+   "monthly_tokens": 160000,
    "credit_tokens": 0,
    "pool_key": "morph",
    "tos_verdict": null,
@@ -3893,7 +1964,7 @@
    "provider": "morph",
    "name": "morph-v3-large",
    "free_type": "recurring-monthly",
-   "monthly_tokens": 400000,
+   "monthly_tokens": 160000,
    "credit_tokens": 0,
    "pool_key": "morph",
    "tos_verdict": null,
@@ -3952,13 +2023,301 @@
    }
   },
   {
-   "id": "agnes-2.0-flash",
-   "provider": "nara",
-   "name": "Agnes 2.0 Flash",
+   "id": "baidu/ernie-5.5-flash-preview:free",
+   "provider": "naga-ac",
+   "name": "ERNIE-5.5-Flash-Preview (Free)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 210000000,
+   "monthly_tokens": 2,
    "credit_tokens": 0,
-   "pool_key": "nara-free",
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1024000,
+   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:free",
+   "provider": "naga-ac",
+   "name": "Gemma 4 26B A4B  (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 262144,
+   "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 4,
+    "coding_index": 39.3,
+    "tps": 118,
+    "ttft_s": 0.79
+   }
+  },
+  {
+   "id": "google/gemma-4-31b-it:free",
+   "provider": "naga-ac",
+   "name": "Gemma 4 31B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 262144,
+   "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 4,
+    "coding_index": 43.4,
+    "tps": 36,
+    "ttft_s": 1.01
+   }
+  },
+  {
+   "id": "liquid/lfm-3-1.7b:free",
+   "provider": "naga-ac",
+   "name": "LFM3-1.7B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 262144,
+   "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_completion_tokens",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "provider": "naga-ac",
+   "name": "Nemotron 3 Nano Omni (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 256000,
+   "description": "NVIDIA Nemotron\u2122 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 15,
+    "coding_index": 13.8,
+    "tps": 232.13,
+    "ttft_s": 0.81
+   }
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "naga-ac",
+   "name": "Nemotron 3 Ultra (free) (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning:free",
+   "provider": "naga-ac",
+   "name": "Nemotron 3.5 Lightning (free) (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 6,
+    "coding_index": 26.8,
+    "tps": 360,
+    "ttft_s": 0.6
+   }
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl:free",
+   "provider": "naga-ac",
+   "name": "Nemotron 3.5 Super VL (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 14,
+    "coding_index": null,
+    "tps": 418,
+    "ttft_s": 0.65
+   }
+  },
+  {
+   "id": "particle-ai/particle-1:free",
+   "provider": "naga-ac",
+   "name": "Particle-1 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1048576,
+   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": null
+  },
+  {
+   "id": "recursive/flint-v1.0:free",
+   "provider": "naga-ac",
+   "name": "Flint (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 2,
+   "credit_tokens": 0,
+   "pool_key": "naga-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
@@ -3976,96 +2335,67 @@
    "intelligence": null
   },
   {
-   "id": "laguna-s-2.1",
-   "provider": "nara",
-   "name": "Laguna S 2.1",
+   "id": "deepseek-chat",
+   "provider": "navy",
+   "name": "DeepSeek Chat",
    "free_type": "recurring-daily",
-   "monthly_tokens": 210000000,
+   "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "nara-free",
+   "pool_key": "navy-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "minimax-m3-free",
-   "provider": "nara",
-   "name": "MiniMax M3 Free",
+   "id": "deepseek-v4-flash",
+   "provider": "navy",
+   "name": "DeepSeek V4 Flash",
    "free_type": "recurring-daily",
-   "monthly_tokens": 210000000,
+   "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "nara-free",
+   "pool_key": "navy-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 19,
-    "coding_index": 58.6,
-    "tps": 72,
+    "intelligence_index": 51.8,
+    "coding_index": 69.1,
+    "tps": 118,
+    "ttft_s": 1.03
+   }
+  },
+  {
+   "id": "gemma-4-31b-it",
+   "provider": "navy",
+   "name": "Gemma 4 31B IT",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 0,
+   "credit_tokens": 0,
+   "pool_key": "navy-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 4,
+    "coding_index": 43.4,
+    "tps": 36,
     "ttft_s": 1.01
    }
   },
   {
-   "id": "mistral-large",
-   "provider": "nara",
-   "name": "Mistral Large",
+   "id": "mistral-small-latest",
+   "provider": "navy",
+   "name": "Mistral Small",
    "free_type": "recurring-daily",
-   "monthly_tokens": 210000000,
+   "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "nara-free",
+   "pool_key": "navy-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 7,
+    "intelligence_index": 4.3,
     "coding_index": null,
     "tps": 0,
     "ttft_s": 0
    }
-  },
-  {
-   "id": "mistral-medium-3-5",
-   "provider": "nara",
-   "name": "Mistral Medium 3.5",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 210000000,
-   "credit_tokens": 0,
-   "pool_key": "nara-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 5,
-    "coding_index": 46.9,
-    "tps": 168,
-    "ttft_s": 3.03
-   }
-  },
-  {
-   "id": "qwen3.8-27b",
-   "provider": "nara",
-   "name": "Qwen3.8 27B",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 210000000,
-   "credit_tokens": 0,
-   "pool_key": "nara-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 20,
-    "coding_index": 68.1,
-    "tps": 63,
-    "ttft_s": 3.08
-   }
-  },
-  {
-   "id": "stepfun-3.7-flash",
-   "provider": "nara",
-   "name": "StepFun 3.7 Flash",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 210000000,
-   "credit_tokens": 0,
-   "pool_key": "nara-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
   },
   {
    "id": "shared-pool",
@@ -4080,154 +2410,16 @@
    "intelligence": null
   },
   {
-   "id": "meta-llama/Llama-3.3-70B-Instruct",
-   "provider": "nebius",
-   "name": "Llama 3.3 70B Instruct",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "nebius",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "llama-3-8b-instruct",
+   "id": "chatdolphin",
    "provider": "nlpcloud",
-   "name": "Llama 3 8B",
-   "free_type": "recurring-monthly",
+   "name": "ChatDolphin",
+   "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
    "credit_tokens": 0,
    "pool_key": "nlpcloud",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
-  },
-  {
-   "id": "ai-ai/llama-3.1-8b-instruct",
-   "provider": "novita",
-   "name": "Llama 3.1 8B",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 500000,
-   "pool_key": "novita",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-   "provider": "nscale",
-   "name": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "nscale",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 18.4,
-    "coding_index": null,
-    "tps": 54,
-    "ttft_s": 1.11
-   }
-  },
-  {
-   "id": "meta-llama/Llama-3.3-70B-Instruct",
-   "provider": "nscale",
-   "name": "meta-llama/Llama-3.3-70B-Instruct",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "nscale",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-   "provider": "nscale",
-   "name": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "nscale",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 10.3,
-    "coding_index": 8.2,
-    "tps": 144,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "moonshotai/Kimi-K2.5",
-   "provider": "nscale",
-   "name": "moonshotai/Kimi-K2.5",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "nscale",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 36,
-    "coding_index": 46.8,
-    "tps": 69,
-    "ttft_s": 1.41
-   }
-  },
-  {
-   "id": "openai/gpt-oss-120b",
-   "provider": "nscale",
-   "name": "openai/gpt-oss-120b",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "nscale",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "openai/gpt-oss-20b",
-   "provider": "nscale",
-   "name": "openai/gpt-oss-20b",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 5000000,
-   "pool_key": "nscale",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 15.2,
-    "coding_index": 20.7,
-    "tps": 151,
-    "ttft_s": 0.78
-   }
-  },
-  {
-   "id": "google/gemma-4-31b-it",
-   "provider": "nvidia",
-   "name": "Gemma 4 31B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "nvidia",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4,
-    "coding_index": 43.4,
-    "tps": 36,
-    "ttft_s": 1.01
-   }
   },
   {
    "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -4242,28 +2434,11 @@
    "intelligence": null
   },
   {
-   "id": "openai/gpt-oss-20b",
-   "provider": "nvidia",
-   "name": "GPT OSS 20B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "nvidia",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 15.2,
-    "coding_index": 20.7,
-    "tps": 151,
-    "ttft_s": 0.78
-   }
-  },
-  {
    "id": "auto",
    "provider": "onomeo",
    "name": "Auto",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "free_type": "recurring-daily",
+   "monthly_tokens": 3,
    "credit_tokens": 0,
    "pool_key": "onomeo",
    "tos_verdict": null,
@@ -4271,81 +2446,28 @@
    "intelligence": null
   },
   {
-   "id": "codestral-latest",
+   "id": "gemma-4-31b",
    "provider": "onomeo",
-   "name": "Codestral Latest",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "onomeo",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "deepseek-v4-flash",
-   "provider": "onomeo",
-   "name": "DeepSeek V4 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "name": "Gemma 4 31B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 3,
    "credit_tokens": 0,
    "pool_key": "onomeo",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 51.8,
-    "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
+    "intelligence_index": 4,
+    "coding_index": 43.4,
+    "tps": 36,
+    "ttft_s": 1.01
    }
-  },
-  {
-   "id": "gemini-3.1-flash-lite",
-   "provider": "onomeo",
-   "name": "Gemini 3.1 Flash Lite",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "onomeo",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "glm-4.5-flash",
-   "provider": "onomeo",
-   "name": "GLM 4.5 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "onomeo",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19.7,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "glm-4.6v-flash",
-   "provider": "onomeo",
-   "name": "GLM 4.6v Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "onomeo",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
   },
   {
    "id": "glm-4.7-flash",
    "provider": "onomeo",
    "name": "GLM 4.7 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "free_type": "recurring-daily",
+   "monthly_tokens": 3,
    "credit_tokens": 0,
    "pool_key": "onomeo",
    "tos_verdict": null,
@@ -4358,118 +2480,67 @@
    }
   },
   {
-   "id": "glm-5.2",
+   "id": "glm-5.3",
    "provider": "onomeo",
-   "name": "GLM 5.2",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "name": "GLM 5.3",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 3,
    "credit_tokens": 0,
    "pool_key": "onomeo",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 52.6,
-    "coding_index": 68.8,
-    "tps": 77,
-    "ttft_s": 1.28
+    "intelligence_index": 32,
+    "coding_index": 74.8,
+    "tps": 93,
+    "ttft_s": 1.11
    }
   },
   {
-   "id": "glm-5.3-flash",
+   "id": "llama-4-scout",
    "provider": "onomeo",
-   "name": "GLM 5.3 Flash",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "name": "Llama 4 Scout",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 3,
    "credit_tokens": 0,
    "pool_key": "onomeo",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 28,
-    "coding_index": null,
-    "tps": 59,
-    "ttft_s": 1.59
+    "intelligence_index": 10.3,
+    "coding_index": 8.2,
+    "tps": 144,
+    "ttft_s": 0.73
    }
   },
   {
-   "id": "gpt-oss-20b",
+   "id": "mistral-small-3.1",
    "provider": "onomeo",
-   "name": "GPT-OSS 20B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "name": "Mistral Small 3.1",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 3,
    "credit_tokens": 0,
    "pool_key": "onomeo",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 15.2,
-    "coding_index": 20.7,
-    "tps": 151,
-    "ttft_s": 0.78
+    "intelligence_index": 14.9,
+    "coding_index": 26.3,
+    "tps": 56.94,
+    "ttft_s": 0.88
    }
   },
   {
-   "id": "hy4-preview",
-   "provider": "onomeo",
-   "name": "HY4 Preview",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "onomeo",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "ministral-14b-latest",
-   "provider": "onomeo",
-   "name": "Ministral 14B Latest",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "onomeo",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "muse-glimmer-30b",
-   "provider": "onomeo",
-   "name": "Muse Glimmer 30B",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "onomeo",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6,
-    "coding_index": 49,
-    "tps": 105,
-    "ttft_s": 0.75
-   }
-  },
-  {
-   "id": "auto",
+   "id": "baidu/ernie-5.5-flash-preview:free",
    "provider": "openrouter",
-   "name": "Auto (Best Available)",
+   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
    "free_type": "recurring-daily",
    "monthly_tokens": 1200000,
    "credit_tokens": 0,
    "pool_key": "openrouter-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "baidu/ernie-5.5-flash-preview:free",
-   "provider": "openrouter",
-   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
-   "tos_verdict": null,
+   "free_status": "verified-free",
    "context_length": 1024000,
    "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
    "supported_parameters": [
@@ -4485,19 +2556,19 @@
     "top_p"
    ],
    "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
    "intelligence": null
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
    "provider": "openrouter",
-   "name": "Google: Gemma 4 26B A4B  (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
+   "name": "Google: Gemma 4 26B A4B (free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
    "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
    "context_length": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
    "supported_parameters": [
@@ -4512,8 +2583,6 @@
     "top_p"
    ],
    "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 39.3,
@@ -4524,12 +2593,14 @@
   {
    "id": "google/gemma-4-31b-it:free",
    "provider": "openrouter",
-   "name": "Google: Gemma 4 31B (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
+   "name": "Gemma 4 31B (free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
    "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
    "context_length": 262144,
    "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
    "supported_parameters": [
@@ -4544,8 +2615,6 @@
     "top_p"
    ],
    "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 43.4,
@@ -4603,11 +2672,13 @@
    "id": "liquid/lfm-3-1.7b:free",
    "provider": "openrouter",
    "name": "LiquidAI: LFM3-1.7B (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
    "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
    "context_length": 262144,
    "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
    "supported_parameters": [
@@ -4632,19 +2703,77 @@
     "top_p"
    ],
    "modality": "",
-   "source_catalog": "openrouter",
+   "intelligence": null
+  },
+  {
+   "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "provider": "openrouter",
+   "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
    "free_status": "verified-free",
+   "context_length": 256000,
+   "description": "NVIDIA Nemotron\u2122 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
+   "intelligence": {
+    "intelligence_index": 15,
+    "coding_index": 13.8,
+    "tps": 232.13,
+    "ttft_s": 0.81
+   }
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "provider": "openrouter",
+   "name": "NVIDIA: Nemotron 3 Ultra (free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
+   "context_length": 1000000,
+   "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "modality": "",
    "intelligence": null
   },
   {
    "id": "nvidia/nemotron-3.5-lightning:free",
    "provider": "openrouter",
    "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
    "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
    "context_length": 1000000,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
    "supported_parameters": [
@@ -4658,8 +2787,6 @@
     "top_p"
    ],
    "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 26.8,
@@ -4671,11 +2798,13 @@
    "id": "nvidia/nemotron-3.5-super-vl:free",
    "provider": "openrouter",
    "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
    "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
    "context_length": 1000000,
    "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
    "supported_parameters": [
@@ -4691,8 +2820,6 @@
     "top_p"
    ],
    "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
    "intelligence": {
     "intelligence_index": 14,
     "coding_index": null,
@@ -4704,11 +2831,13 @@
    "id": "particle-ai/particle-1:free",
    "provider": "openrouter",
    "name": "Particle AI: Particle-1 (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1200000,
+   "credit_tokens": 0,
+   "pool_key": "openrouter-free",
    "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "free_status": "verified-free",
    "context_length": 1048576,
    "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
    "supported_parameters": [
@@ -4733,8 +2862,6 @@
     "top_p"
    ],
    "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
    "intelligence": null
   },
   {
@@ -4784,18 +2911,6 @@
    "modality": "",
    "source_catalog": "openrouter",
    "free_status": "verified-free",
-   "intelligence": null
-  },
-  {
-   "id": "stealth/ox-alpha",
-   "provider": "openrouter",
-   "name": "Stealth Ox Alpha (free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "openrouter-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
    "intelligence": null
   },
   {
@@ -4936,341 +3051,25 @@
    }
   },
   {
-   "id": "deepseek",
-   "provider": "pollinations",
-   "name": "DeepSeek (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
+   "id": "plugsky-lite",
+   "provider": "plugsky",
+   "name": "Plugsky Lite",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 7,
    "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 21.7,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "gemini-flash-lite-3.1",
-   "provider": "pollinations",
-   "name": "Gemini Flash Lite 3.1 (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
+   "pool_key": "plugsky-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "gemini-large",
-   "provider": "pollinations",
-   "name": "Gemini Large (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
+   "id": "plugsky-micro",
+   "provider": "plugsky",
+   "name": "Plugsky Micro",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 7,
    "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "gemini-search",
-   "provider": "pollinations",
-   "name": "Gemini Search (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "glm",
-   "provider": "pollinations",
-   "name": "GLM (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6.8,
-    "coding_index": null,
-    "tps": 45.13,
-    "ttft_s": 3.86
-   }
-  },
-  {
-   "id": "grok",
-   "provider": "pollinations",
-   "name": "Grok (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 37.4,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "grok-large",
-   "provider": "pollinations",
-   "name": "Grok Large (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "kimi",
-   "provider": "pollinations",
-   "name": "Kimi (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 45.1,
-    "coding_index": 61.8,
-    "tps": 41,
-    "ttft_s": 3.24
-   }
-  },
-  {
-   "id": "minimax",
-   "provider": "pollinations",
-   "name": "MiniMax (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 34.5,
-    "coding_index": null,
-    "tps": 58,
-    "ttft_s": 2.12
-   }
-  },
-  {
-   "id": "mistral",
-   "provider": "pollinations",
-   "name": "Mistral (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.7,
-    "coding_index": 20.5,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "mistral-large",
-   "provider": "pollinations",
-   "name": "Mistral Large (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 7,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "nova",
-   "provider": "pollinations",
-   "name": "Nova (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 21.3,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "nova-fast",
-   "provider": "pollinations",
-   "name": "Nova Fast (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "openai",
-   "provider": "pollinations",
-   "name": "OpenAI (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "openai-fast",
-   "provider": "pollinations",
-   "name": "OpenAI Fast (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "openai-large",
-   "provider": "pollinations",
-   "name": "OpenAI Large (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "perplexity-fast",
-   "provider": "pollinations",
-   "name": "Perplexity Fast (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "perplexity-reasoning",
-   "provider": "pollinations",
-   "name": "Perplexity Reasoning (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "polly",
-   "provider": "pollinations",
-   "name": "Polly (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen-coder",
-   "provider": "pollinations",
-   "name": "Qwen Coder (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen-coder-large",
-   "provider": "pollinations",
-   "name": "Qwen Coder Large (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen-large",
-   "provider": "pollinations",
-   "name": "Qwen Large (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen-safety",
-   "provider": "pollinations",
-   "name": "Qwen Safety (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "qwen-vision",
-   "provider": "pollinations",
-   "name": "Qwen Vision (Pollinations)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "pollinations",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "llama-3.3-70b",
-   "provider": "predibase",
-   "name": "llama-3.3-70b",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 25000000,
-   "pool_key": "predibase",
+   "pool_key": "plugsky-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
@@ -5286,23 +3085,6 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
-  },
-  {
-   "id": "allenai/Olmo-3-32B-Think",
-   "provider": "publicai",
-   "name": "allenai/Olmo-3-32B-Think",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "publicai",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 6.1,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
   },
   {
    "id": "swiss-ai/apertus-70b-instruct",
@@ -5322,29 +3104,12 @@
    }
   },
   {
-   "id": "deepseek-v4-flash",
-   "provider": "qoder",
-   "name": "DeepSeek-V4-Flash",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 51.8,
-    "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
-   }
-  },
-  {
    "id": "deepseek-v4-pro",
    "provider": "qoder",
    "name": "DeepSeek-V4-Pro",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 1000000,
+   "credit_tokens": 0,
    "pool_key": "qoder",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -5356,231 +3121,76 @@
    }
   },
   {
-   "id": "glm-5.2",
-   "provider": "qoder",
-   "name": "GLM-5.2",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 52.6,
-    "coding_index": 68.8,
-    "tps": 77,
-    "ttft_s": 1.28
-   }
-  },
-  {
-   "id": "kimi-k2.7-code",
-   "provider": "qoder",
-   "name": "Kimi-K2.7-Code",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19.7,
-    "coding_index": null,
-    "tps": 147,
-    "ttft_s": 0.7
-   }
-  },
-  {
-   "id": "kimi-k3",
-   "provider": "qoder",
-   "name": "Kimi-K3",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 59.7,
-    "coding_index": 76.2,
-    "tps": 45,
-    "ttft_s": 3.46
-   }
-  },
-  {
-   "id": "minimax-m3",
-   "provider": "qoder",
-   "name": "MiniMax-M3",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 19,
-    "coding_index": 58.6,
-    "tps": 72,
-    "ttft_s": 1.01
-   }
-  },
-  {
-   "id": "qwen3.7-max",
-   "provider": "qoder",
-   "name": "Qwen3.7-Max",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 46.7,
-    "coding_index": 66,
-    "tps": 192,
-    "ttft_s": 2.16
-   }
-  },
-  {
-   "id": "qwen3.7-plus",
-   "provider": "qoder",
-   "name": "Qwen3.7-Plus",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 39.4,
-    "coding_index": 55.9,
-    "tps": 57,
-    "ttft_s": 2.25
-   }
-  },
-  {
-   "id": "qwen3.8-max-preview",
-   "provider": "qoder",
-   "name": "Qwen3.8-Max-Preview",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "qoder",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "reka-edge-2603",
-   "provider": "reka",
-   "name": "Reka Edge 2603",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "reka",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "reka-flash-3",
-   "provider": "reka",
-   "name": "Reka Flash 3",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "reka",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 3.7,
-    "coding_index": null,
-    "tps": 118,
-    "ttft_s": 1.05
-   }
-  },
-  {
-   "id": "mistral/leanstral-1-5",
+   "id": "google/gemma-4-31b-it",
    "provider": "requesty",
-   "name": "Leanstral 1.5 (Requesty free)",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "requesty-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "nvidia/nemotron-3-nano-30b-a3b",
-   "provider": "requesty",
-   "name": "Nemotron 3 Nano 30B (Requesty free)",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "requesty-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "openai/gpt-oss-120b",
-   "provider": "requesty",
-   "name": "GPT-OSS 120B (Requesty free)",
-   "free_type": "recurring-uncapped",
-   "monthly_tokens": 0,
+   "name": "Gemma 4 31B IT",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 4,
    "credit_tokens": 0,
    "pool_key": "requesty-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
     "intelligence_index": 4,
-    "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
+    "coding_index": 43.4,
+    "tps": 36,
+    "ttft_s": 1.01
    }
   },
   {
-   "id": "DeepSeek-V3.1",
-   "provider": "sambanova",
-   "name": "DeepSeek-V3.1",
+   "id": "nvidia/muse-glimmer-30b",
+   "provider": "requesty",
+   "name": "Muse Glimmer 30B",
    "free_type": "recurring-daily",
-   "monthly_tokens": 6000000,
+   "monthly_tokens": 4,
    "credit_tokens": 0,
-   "pool_key": "sambanova",
+   "pool_key": "requesty-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 21.4,
-    "coding_index": null,
-    "tps": 97,
-    "ttft_s": 1.3
+    "intelligence_index": 6,
+    "coding_index": 49,
+    "tps": 105,
+    "ttft_s": 0.75
    }
   },
   {
-   "id": "DeepSeek-V3.2",
-   "provider": "sambanova",
-   "name": "DeepSeek-V3.2",
+   "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provider": "requesty",
+   "name": "Nemotron 3 Nano Omni 30B Reasoning",
    "free_type": "recurring-daily",
-   "monthly_tokens": 6000000,
+   "monthly_tokens": 4,
    "credit_tokens": 0,
-   "pool_key": "sambanova",
+   "pool_key": "requesty-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 25.1,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
+    "intelligence_index": 15,
+    "coding_index": 13.8,
+    "tps": 232.13,
+    "ttft_s": 0.81
    }
   },
   {
-   "id": "Meta-Llama-3.3-70B-Instruct",
-   "provider": "sambanova",
-   "name": "Meta-Llama-3.3-70B-Instruct",
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "provider": "requesty",
+   "name": "Nemotron 3 Ultra 550B",
    "free_type": "recurring-daily",
-   "monthly_tokens": 6000000,
+   "monthly_tokens": 4,
    "credit_tokens": 0,
-   "pool_key": "sambanova",
+   "pool_key": "requesty-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "provider": "requesty",
+   "name": "Nemotron 3.5 Lightning 30B",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 4,
+   "credit_tokens": 0,
+   "pool_key": "requesty-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
@@ -5590,7 +3200,7 @@
    "provider": "sambanova",
    "name": "gemma-4-31B-it",
    "free_type": "recurring-daily",
-   "monthly_tokens": 6000000,
+   "monthly_tokens": 480000,
    "credit_tokens": 0,
    "pool_key": "sambanova",
    "tos_verdict": null,
@@ -5607,7 +3217,7 @@
    "provider": "sambanova",
    "name": "gpt-oss-120b",
    "free_type": "recurring-daily",
-   "monthly_tokens": 6000000,
+   "monthly_tokens": 480000,
    "credit_tokens": 0,
    "pool_key": "sambanova",
    "tos_verdict": null,
@@ -5620,26 +3230,9 @@
    }
   },
   {
-   "id": "deepseek-v3-0324",
-   "provider": "scaleway",
-   "name": "DeepSeek V3 (\ud83c\udd93 EU)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "scaleway",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 15.2,
-    "coding_index": 21.2,
-    "tps": 147.12,
-    "ttft_s": 0.74
-   }
-  },
-  {
    "id": "gpt-oss-120b",
    "provider": "scaleway",
-   "name": "GPT-OSS 120B (\ud83c\udd93 EU)",
+   "name": "GPT-OSS 120B",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
    "credit_tokens": 1000000,
@@ -5654,33 +3247,9 @@
    }
   },
   {
-   "id": "llama-3.1-70b-instruct",
-   "provider": "scaleway",
-   "name": "Llama 3.1 70B (\ud83c\udd93 EU)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "scaleway",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "llama-3.1-8b-instruct",
-   "provider": "scaleway",
-   "name": "Llama 3.1 8B (\ud83c\udd93 EU)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 1000000,
-   "pool_key": "scaleway",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
    "id": "mistral-small-3.2-24b-instruct-2506",
    "provider": "scaleway",
-   "name": "Mistral Small 3.2 (\ud83c\udd93 EU)",
+   "name": "Mistral Small 3.2",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
    "credit_tokens": 1000000,
@@ -5697,7 +3266,7 @@
   {
    "id": "qwen3-235b-a22b-instruct-2507",
    "provider": "scaleway",
-   "name": "Qwen3 235B A22B (1M free tok \ud83c\udd93)",
+   "name": "Qwen3 235B A22B",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
    "credit_tokens": 1000000,
@@ -5784,25 +3353,672 @@
    "intelligence": null
   },
   {
-   "id": "lite",
-   "provider": "sparkdesk",
-   "name": "Spark Lite",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
+   "id": "aya-expanse-32b-free",
+   "provider": "septor",
+   "name": "Aya Expanse 32B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
    "credit_tokens": 0,
-   "pool_key": "sparkdesk",
+   "pool_key": "septor-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
   },
   {
-   "id": "step-1v",
-   "provider": "stepfun",
-   "name": "Step 1V",
-   "free_type": "one-time-initial",
+   "id": "aya-vision-32b-free",
+   "provider": "septor",
+   "name": "Aya Vision 32B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "codestral-2508-free",
+   "provider": "septor",
+   "name": "Codestral 25.08 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "command-a-free",
+   "provider": "septor",
+   "name": "Command A (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 6,
+    "coding_index": 27.8,
+    "tps": 208,
+    "ttft_s": 0.47
+   }
+  },
+  {
+   "id": "command-a-plus-free",
+   "provider": "septor",
+   "name": "Command A+ (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 6,
+    "coding_index": 27.8,
+    "tps": 208,
+    "ttft_s": 0.47
+   }
+  },
+  {
+   "id": "command-a-reasoning-free",
+   "provider": "septor",
+   "name": "Command A Reasoning (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 7.5,
+    "coding_index": null,
+    "tps": 56,
+    "ttft_s": 1.74
+   }
+  },
+  {
+   "id": "command-a-translate-free",
+   "provider": "septor",
+   "name": "Command A Translate (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 7.5,
+    "coding_index": null,
+    "tps": 56,
+    "ttft_s": 1.74
+   }
+  },
+  {
+   "id": "command-a-vision-free",
+   "provider": "septor",
+   "name": "Command A Vision (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 7.5,
+    "coding_index": null,
+    "tps": 56,
+    "ttft_s": 1.74
+   }
+  },
+  {
+   "id": "command-r-08-2024-free",
+   "provider": "septor",
+   "name": "Command R (08-2024) (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "command-r-plus-08-2024-free",
+   "provider": "septor",
+   "name": "Command R+ (08-2024) (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "command-r7b-12-2024-free",
+   "provider": "septor",
+   "name": "Command R7B (12-2024) (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "deepseek-v4-flash-free",
+   "provider": "septor",
+   "name": "DeepSeek V4 Flash (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "deepseek-v4.1-flash-free",
+   "provider": "septor",
+   "name": "DeepSeek V4.1 Flash (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "dolphin-mistral-24b-venice-edition-free",
+   "provider": "septor",
+   "name": "Dolphin Mistral 24B Venice Edition free",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "gemma-4-31b-it-free",
+   "provider": "septor",
+   "name": "Gemma 4 31B IT (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 4,
+    "coding_index": 43.4,
+    "tps": 36,
+    "ttft_s": 1.01
+   }
+  },
+  {
+   "id": "glm-5.3-flash-free",
+   "provider": "septor",
+   "name": "GLM 5.3 Flash (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 40.6,
+    "coding_index": null,
+    "tps": 71,
+    "ttft_s": 1.23
+   }
+  },
+  {
+   "id": "gpt-oss-120b-free",
+   "provider": "septor",
+   "name": "GPT-OSS 120B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 14.9,
+    "coding_index": 21.2,
+    "tps": 250,
+    "ttft_s": 0.71
+   }
+  },
+  {
+   "id": "hermes-3-llama-3.1-405b-free",
+   "provider": "septor",
+   "name": "Hermes 3 Llama 3.1 405B free",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "kimi-k2.5-free",
+   "provider": "septor",
+   "name": "Kimi K2.5 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 19.7,
+    "coding_index": null,
+    "tps": 147,
+    "ttft_s": 0.7
+   }
+  },
+  {
+   "id": "laguna-s-2.1-free",
+   "provider": "septor",
+   "name": "Laguna S 2.1 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "llama-3.2-1b-instruct-free",
+   "provider": "septor",
+   "name": "Llama 3.2 1B Instruct (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "mimo-v2.6-flash-free",
+   "provider": "septor",
+   "name": "MiMo V2.6 Flash (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "minimax-m2-free",
+   "provider": "septor",
+   "name": "MiniMax M2 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 34.5,
+    "coding_index": null,
+    "tps": 58,
+    "ttft_s": 2.12
+   }
+  },
+  {
+   "id": "minimax-m2.5-free",
+   "provider": "septor",
+   "name": "Minimax m2.5 free",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 28.9,
+    "coding_index": null,
+    "tps": 128,
+    "ttft_s": 1
+   }
+  },
+  {
+   "id": "minimax-m3-free",
+   "provider": "septor",
+   "name": "MiniMax M3 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 19,
+    "coding_index": 58.6,
+    "tps": 72,
+    "ttft_s": 1.01
+   }
+  },
+  {
+   "id": "ministral-14b-2512-free",
+   "provider": "septor",
+   "name": "Ministral 3 14B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "ministral-3b-2512-free",
+   "provider": "septor",
+   "name": "Ministral 3 3B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "ministral-8b-2512-free",
+   "provider": "septor",
+   "name": "Ministral 3 8B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "mistral-large-2512-free",
+   "provider": "septor",
+   "name": "Mistral Large 3 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 9,
+    "coding_index": null,
+    "tps": 0,
+    "ttft_s": 0
+   }
+  },
+  {
+   "id": "mistral-medium-3-5-free",
+   "provider": "septor",
+   "name": "Mistral Medium 3.5 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 3.2,
+    "coding_index": null,
+    "tps": 0,
+    "ttft_s": 0
+   }
+  },
+  {
+   "id": "mistral-small-2603-free",
+   "provider": "septor",
+   "name": "Mistral Small 4 (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 4.3,
+    "coding_index": null,
+    "tps": 0,
+    "ttft_s": 0
+   }
+  },
+  {
+   "id": "north-mini-code-free",
+   "provider": "septor",
+   "name": "North Mini Code (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 3,
+    "coding_index": 36.5,
+    "tps": 316,
+    "ttft_s": 0.33
+   }
+  },
+  {
+   "id": "north-small-translate-free",
+   "provider": "septor",
+   "name": "North Small Translate (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen3-coder-free",
+   "provider": "septor",
+   "name": "Qwen3 Coder free",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 18.2,
+    "coding_index": null,
+    "tps": 104,
+    "ttft_s": 1.16
+   }
+  },
+  {
+   "id": "qwen3-next-80b-a3b-instruct-free",
+   "provider": "septor",
+   "name": "Qwen3 next 80B a3b Instruct free",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 13.8,
+    "coding_index": null,
+    "tps": 155,
+    "ttft_s": 0.73
+   }
+  },
+  {
+   "id": "qwen3.7-max-free",
+   "provider": "septor",
+   "name": "Qwen3.7 Max (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen3.7-plus-free",
+   "provider": "septor",
+   "name": "Qwen3.7 Plus (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen3.8-27b-free",
+   "provider": "septor",
+   "name": "Qwen3.8 27B (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen3.8-flash-free",
+   "provider": "septor",
+   "name": "Qwen3.8 Flash (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen3.8-max-free",
+   "provider": "septor",
+   "name": "Qwen3.8 Max (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "qwen3.8-omni-flash-free",
+   "provider": "septor",
+   "name": "Qwen3.8 Omni Flash (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "sensenova-6.8-flash-lite-free",
+   "provider": "septor",
+   "name": "SenseNova 6.8 Flash-Lite (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "step-3.5-flash-free",
+   "provider": "septor",
+   "name": "Step 3.5 Flash (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "tiny-aya-earth-free",
+   "provider": "septor",
+   "name": "Tiny Aya Earth (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "tiny-aya-fire-free",
+   "provider": "septor",
+   "name": "Tiny Aya Fire (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "tiny-aya-global-free",
+   "provider": "septor",
+   "name": "Tiny Aya Global (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 1,
+    "coding_index": null,
+    "tps": 132.624,
+    "ttft_s": 0.182
+   }
+  },
+  {
+   "id": "tiny-aya-water-free",
+   "provider": "septor",
+   "name": "Tiny Aya Water (Free)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 1,
+   "credit_tokens": 0,
+   "pool_key": "septor-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "lite",
+   "provider": "sparkdesk",
+   "name": "Spark Lite",
+   "free_type": "recurring-uncapped",
    "monthly_tokens": 0,
    "credit_tokens": 0,
-   "pool_key": "stepfun",
+   "pool_key": "sparkdesk",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
@@ -6184,92 +4400,12 @@
    }
   },
   {
-   "id": "turboderp/Qwen3.8-27B-exl3",
-   "provider": "uncloseai",
-   "name": "Qwen3.8 27B exl3 (\ud83c\udd93 Free)",
-   "free_type": "keyless",
-   "monthly_tokens": 0,
-   "credit_tokens": 0,
-   "pool_key": "uncloseai",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "claude-opus-4-7",
-   "provider": "vertex",
-   "name": "Claude Opus 4.7 (Vertex)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 55,
-    "coding_index": 73.6,
-    "tps": 46,
-    "ttft_s": 14.92
-   }
-  },
-  {
-   "id": "claude-sonnet-4-6",
-   "provider": "vertex",
-   "name": "Claude Sonnet 4.6 (Vertex)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 36.8,
-    "coding_index": null,
-    "tps": 43,
-    "ttft_s": 0.93
-   }
-  },
-  {
-   "id": "deepseek-ai/deepseek-v3.1-maas",
-   "provider": "vertex",
-   "name": "DeepSeek V3.1 (Vertex MaaS)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": 23,
-    "tps": 32,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "deepseek-ai/deepseek-v3.2-maas",
-   "provider": "vertex",
-   "name": "DeepSeek V3.2 (Vertex MaaS)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 14.2,
-    "coding_index": 23,
-    "tps": 32,
-    "ttft_s": 0.73
-   }
-  },
-  {
    "id": "gemini-2.5-flash",
    "provider": "vertex",
    "name": "Gemini 2.5 Flash (Vertex)",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 300000000,
+   "credit_tokens": 0,
    "pool_key": "vertex",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -6286,7 +4422,7 @@
    "name": "Gemini 2.5 Flash-Lite (Vertex)",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 300000000,
+   "credit_tokens": 0,
    "pool_key": "vertex",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -6298,7 +4434,7 @@
    "name": "Gemini 2.5 Pro (Vertex)",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 300000000,
+   "credit_tokens": 0,
    "pool_key": "vertex",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -6315,7 +4451,7 @@
    "name": "Gemini 3 Flash Preview (Vertex)",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 300000000,
+   "credit_tokens": 0,
    "pool_key": "vertex",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -6327,24 +4463,12 @@
    }
   },
   {
-   "id": "gemini-3.1-flash-lite",
-   "provider": "vertex",
-   "name": "Gemini 3.1 Flash Lite (Vertex)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
    "id": "gemini-3.1-pro-preview",
    "provider": "vertex",
    "name": "Gemini 3.1 Pro Preview (Vertex)",
    "free_type": "one-time-initial",
    "monthly_tokens": 0,
-   "credit_tokens": 300000000,
+   "credit_tokens": 0,
    "pool_key": "vertex",
    "tos_verdict": null,
    "source_catalog": "omniroute",
@@ -6356,108 +4480,11 @@
    }
   },
   {
-   "id": "gemini-3.5-flash",
-   "provider": "vertex",
-   "name": "Gemini 3.5 Flash (Vertex)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 52,
-    "coding_index": 70.1,
-    "tps": 175,
-    "ttft_s": 17.04
-   }
-  },
-  {
-   "id": "gemini-3.5-flash-lite",
-   "provider": "vertex",
-   "name": "Gemini 3.5 Flash-Lite (Vertex)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": null
-  },
-  {
-   "id": "gemini-3.6-flash",
-   "provider": "vertex",
-   "name": "Gemini 3.6 Flash (Vertex)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 51.6,
-    "coding_index": 69.2,
-    "tps": 186,
-    "ttft_s": 15.83
-   }
-  },
-  {
-   "id": "gemini-3.7-flash",
-   "provider": "vertex",
-   "name": "Gemini 3.7 Flash (Vertex)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 56,
-    "coding_index": 76.1,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "qwen/qwen3-next-80b-a3b-instruct-maas",
-   "provider": "vertex",
-   "name": "Qwen3 Next 80B Instruct (Vertex MaaS)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 13.8,
-    "coding_index": null,
-    "tps": 155,
-    "ttft_s": 0.73
-   }
-  },
-  {
-   "id": "zai-org/glm-5-maas",
-   "provider": "vertex",
-   "name": "GLM 5 (Vertex MaaS)",
-   "free_type": "one-time-initial",
-   "monthly_tokens": 0,
-   "credit_tokens": 300000000,
-   "pool_key": "vertex",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 40.6,
-    "coding_index": null,
-    "tps": 71,
-    "ttft_s": 1.23
-   }
-  },
-  {
-   "id": "deepseek/deepseek-chat-v3.1",
+   "id": "cohere/aya-expanse-32b",
    "provider": "xkiro",
-   "name": "DeepSeek V3.1 (xKiro)",
+   "name": "Aya Expanse 32B (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
@@ -6465,62 +4492,11 @@
    "intelligence": null
   },
   {
-   "id": "deepseek/deepseek-v3.2",
+   "id": "cohere/aya-vision-32b",
    "provider": "xkiro",
-   "name": "DeepSeek V3.2 (xKiro)",
+   "name": "Aya Vision 32B (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
-   "credit_tokens": 0,
-   "pool_key": "xkiro-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 25.1,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "deepseek/deepseek-v4-flash",
-   "provider": "xkiro",
-   "name": "DeepSeek V4 Flash (xKiro)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
-   "credit_tokens": 0,
-   "pool_key": "xkiro-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 51.8,
-    "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
-   }
-  },
-  {
-   "id": "deepseek/deepseek-v4-pro",
-   "provider": "xkiro",
-   "name": "DeepSeek V4 Pro (xKiro)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
-   "credit_tokens": 0,
-   "pool_key": "xkiro-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 23,
-    "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
-   }
-  },
-  {
-   "id": "mistralai/codestral-2508",
-   "provider": "xkiro",
-   "name": "Codestral (xKiro)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
@@ -6528,28 +4504,96 @@
    "intelligence": null
   },
   {
-   "id": "mistralai/devstral-medium",
+   "id": "cohere/command-a",
    "provider": "xkiro",
-   "name": "Devstral 2 (xKiro)",
+   "name": "Command A (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 12.4,
+    "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
+    "tps": 56,
+    "ttft_s": 1.74
    }
   },
   {
-   "id": "mistralai/ministral-14b",
+   "id": "cohere/command-a-plus",
    "provider": "xkiro",
-   "name": "Ministral 3 14B (xKiro)",
+   "name": "Command A+ (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 6,
+    "coding_index": 27.8,
+    "tps": 208,
+    "ttft_s": 0.47
+   }
+  },
+  {
+   "id": "cohere/command-a-reasoning",
+   "provider": "xkiro",
+   "name": "Command A Reasoning (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 7.5,
+    "coding_index": null,
+    "tps": 56,
+    "ttft_s": 1.74
+   }
+  },
+  {
+   "id": "cohere/command-a-translate",
+   "provider": "xkiro",
+   "name": "Command A Translate (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 7.5,
+    "coding_index": null,
+    "tps": 56,
+    "ttft_s": 1.74
+   }
+  },
+  {
+   "id": "cohere/command-a-vision",
+   "provider": "xkiro",
+   "name": "Command A Vision (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 7.5,
+    "coding_index": null,
+    "tps": 56,
+    "ttft_s": 1.74
+   }
+  },
+  {
+   "id": "cohere/command-r-08-2024",
+   "provider": "xkiro",
+   "name": "Command R (08-2024) (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
@@ -6557,11 +4601,11 @@
    "intelligence": null
   },
   {
-   "id": "mistralai/ministral-3b",
+   "id": "cohere/command-r-plus-08-2024",
    "provider": "xkiro",
-   "name": "Ministral 3 3B (xKiro)",
+   "name": "Command R+ (08-2024) (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
@@ -6569,11 +4613,11 @@
    "intelligence": null
   },
   {
-   "id": "mistralai/ministral-8b",
+   "id": "cohere/command-r7b-12-2024",
    "provider": "xkiro",
-   "name": "Ministral 3 8B (xKiro)",
+   "name": "Command R7B (12-2024) (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
@@ -6581,62 +4625,81 @@
    "intelligence": null
   },
   {
-   "id": "mistralai/mistral-large-2512",
+   "id": "cohere/north-mini-code",
    "provider": "xkiro",
-   "name": "Mistral Large 3 (xKiro)",
+   "name": "North Mini Code (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 9,
+    "intelligence_index": 3,
+    "coding_index": 36.5,
+    "tps": 316,
+    "ttft_s": 0.33
+   }
+  },
+  {
+   "id": "cohere/north-small-translate",
+   "provider": "xkiro",
+   "name": "North Small Translate (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "cohere/tiny-aya-earth",
+   "provider": "xkiro",
+   "name": "Tiny Aya Earth (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "cohere/tiny-aya-fire",
+   "provider": "xkiro",
+   "name": "Tiny Aya Fire (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "cohere/tiny-aya-global",
+   "provider": "xkiro",
+   "name": "Tiny Aya Global (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 1,
     "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
+    "tps": 132.624,
+    "ttft_s": 0.182
    }
   },
   {
-   "id": "mistralai/mistral-medium-3.5",
+   "id": "cohere/tiny-aya-water",
    "provider": "xkiro",
-   "name": "Mistral Medium 3.5 (xKiro)",
+   "name": "Tiny Aya Water (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
-   "credit_tokens": 0,
-   "pool_key": "xkiro-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 5,
-    "coding_index": 46.9,
-    "tps": 168,
-    "ttft_s": 3.03
-   }
-  },
-  {
-   "id": "mistralai/mistral-small-2603",
-   "provider": "xkiro",
-   "name": "Mistral Small 4 (xKiro)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
-   "credit_tokens": 0,
-   "pool_key": "xkiro-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "intelligence": {
-    "intelligence_index": 4.3,
-    "coding_index": null,
-    "tps": 0,
-    "ttft_s": 0
-   }
-  },
-  {
-   "id": "sensenova/sensenova-6.7-flash-lite",
-   "provider": "xkiro",
-   "name": "SenseNova 6.7 Flash-Lite (xKiro)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
@@ -6648,12 +4711,174 @@
    "provider": "xkiro",
    "name": "SenseNova 6.8 Flash-Lite (xKiro)",
    "free_type": "recurring-daily",
-   "monthly_tokens": 150000000,
+   "monthly_tokens": 15000000,
    "credit_tokens": 0,
    "pool_key": "xkiro-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": null
+  },
+  {
+   "id": "stealth/big-pickle",
+   "provider": "xkiro",
+   "name": "Big Pickle (xKiro)",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 15000000,
+   "credit_tokens": 0,
+   "pool_key": "xkiro-free",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "glm-5.3-flash",
+   "provider": "zylo-api",
+   "name": "GLM 5.3 Flash",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 28,
+    "coding_index": null,
+    "tps": 59,
+    "ttft_s": 1.59
+   }
+  },
+  {
+   "id": "kimi-k3.1-pro",
+   "provider": "zylo-api",
+   "name": "Kimi K3.1 Pro",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 47,
+    "coding_index": null,
+    "tps": 29,
+    "ttft_s": 2.8
+   }
+  },
+  {
+   "id": "laguna-xs-2.1",
+   "provider": "zylo-api",
+   "name": "Laguna XS 2.1",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "minimax-m3.1-flash",
+   "provider": "zylo-api",
+   "name": "MiniMax M3.1 Flash",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 29,
+    "coding_index": null,
+    "tps": 107,
+    "ttft_s": 1.23
+   }
+  },
+  {
+   "id": "nemotron-3-omni",
+   "provider": "zylo-api",
+   "name": "Nemotron 3 Omni",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "nemotron-3-ultra",
+   "provider": "zylo-api",
+   "name": "Nemotron 3 Ultra",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "nemotron-3.5-bolt",
+   "provider": "zylo-api",
+   "name": "Nemotron 3.5 Bolt",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
+   "id": "nemotron-3.5-lightning",
+   "provider": "zylo-api",
+   "name": "Nemotron 3.5 Lightning",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 6,
+    "coding_index": 26.8,
+    "tps": 360,
+    "ttft_s": 0.6
+   }
+  },
+  {
+   "id": "nemotron-3.5-super-vl",
+   "provider": "zylo-api",
+   "name": "Nemotron 3.5 Super VL",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 14,
+    "coding_index": null,
+    "tps": 418,
+    "ttft_s": 0.65
+   }
+  },
+  {
+   "id": "step-5-preview",
+   "provider": "zylo-api",
+   "name": "Step 5 Preview",
+   "free_type": "recurring-daily",
+   "monthly_tokens": 6,
+   "credit_tokens": 0,
+   "pool_key": "zylo-basic",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": {
+    "intelligence_index": 29,
+    "coding_index": null,
+    "tps": 137,
+    "ttft_s": 4.66
+   }
   }
  ]
 }

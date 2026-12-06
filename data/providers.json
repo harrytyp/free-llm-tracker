@@ -1,115 +1,41 @@
 {
-  "updated_at": "2026-12-05T20:40:39Z",
-  "total_providers": 70,
+  "updated_at": "2026-12-06T07:46:54Z",
+  "total_providers": 53,
   "providers": [
     {
-      "provider": "bazaarlink",
-      "count": 31,
+      "provider": "septor",
+      "count": 47,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "claude-haiku-4.5",
+          "id": "aya-expanse-32b-free",
           "tps": null,
-          "name": "Claude Haiku 4.5"
+          "name": "Aya Expanse 32B (Free)"
         },
         {
-          "id": "claude-opus-4.7",
+          "id": "aya-vision-32b-free",
           "tps": null,
-          "name": "Claude Opus 4.7"
+          "name": "Aya Vision 32B (Free)"
         },
         {
-          "id": "claude-sonnet-4.6",
+          "id": "codestral-2508-free",
           "tps": null,
-          "name": "Claude Sonnet 4.6"
+          "name": "Codestral 25.08 (Free)"
         },
         {
-          "id": "deepseek-v3.2",
+          "id": "command-a-free",
           "tps": null,
-          "name": "DeepSeek V3.2"
+          "name": "Command A (Free)"
         },
         {
-          "id": "gemini-3-flash-preview",
+          "id": "command-a-plus-free",
           "tps": null,
-          "name": "Gemini 3 Flash"
+          "name": "Command A+ (Free)"
         }
       ],
       "free_types": {
-        "recurring-daily": 31
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "huggingchat",
-      "count": 24,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "CohereLabs/c4ai-command-r7b-12-2024",
-          "tps": null,
-          "name": "Command R7B 12-2024"
-        },
-        {
-          "id": "CohereLabs/command-a-reasoning-08-2025",
-          "tps": null,
-          "name": "Command A Reasoning 08-2025"
-        },
-        {
-          "id": "CohereLabs/command-a-vision-07-2025",
-          "tps": null,
-          "name": "Command A Vision 07-2025"
-        },
-        {
-          "id": "MiniMaxAI/MiniMax-M3",
-          "tps": null,
-          "name": "MiniMax M3"
-        },
-        {
-          "id": "Qwen/Qwen3.5-122B-A10B",
-          "tps": null,
-          "name": "Qwen3.5 122B A10B"
-        }
-      ],
-      "free_types": {
-        "recurring-monthly": 24
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "pollinations",
-      "count": 24,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "deepseek",
-          "tps": null,
-          "name": "DeepSeek (Pollinations)"
-        },
-        {
-          "id": "gemini-flash-lite-3.1",
-          "tps": null,
-          "name": "Gemini Flash Lite 3.1 (Pollinations)"
-        },
-        {
-          "id": "gemini-large",
-          "tps": null,
-          "name": "Gemini Large (Pollinations)"
-        },
-        {
-          "id": "gemini-search",
-          "tps": null,
-          "name": "Gemini Search (Pollinations)"
-        },
-        {
-          "id": "glm",
-          "tps": null,
-          "name": "GLM (Pollinations)"
-        }
-      ],
-      "free_types": {
-        "keyless": 24
+        "recurring-daily": 47
       },
       "avg_tps": null
     },
@@ -151,113 +77,39 @@
       "avg_tps": null
     },
     {
-      "provider": "bluesminds",
-      "count": 22,
+      "provider": "xkiro",
+      "count": 18,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "claude-haiku-4-5",
+          "id": "cohere/aya-expanse-32b",
           "tps": null,
-          "name": "Claude Haiku 4.5"
+          "name": "Aya Expanse 32B (xKiro)"
         },
         {
-          "id": "claude-opus-4-5",
+          "id": "cohere/aya-vision-32b",
           "tps": null,
-          "name": "Claude Opus 4.5 (VIP)"
+          "name": "Aya Vision 32B (xKiro)"
         },
         {
-          "id": "claude-sonnet-4-5",
+          "id": "cohere/command-a",
           "tps": null,
-          "name": "Claude Sonnet 4.5"
+          "name": "Command A (xKiro)"
         },
         {
-          "id": "deepseek-chat",
+          "id": "cohere/command-a-plus",
           "tps": null,
-          "name": "DeepSeek Chat"
+          "name": "Command A+ (xKiro)"
         },
         {
-          "id": "deepseek-reasoner",
+          "id": "cohere/command-a-reasoning",
           "tps": null,
-          "name": "DeepSeek Reasoner"
+          "name": "Command A Reasoning (xKiro)"
         }
       ],
       "free_types": {
-        "recurring-daily": 22
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "deepinfra",
-      "count": 22,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "MiniMaxAI/MiniMax-M2.5",
-          "tps": null,
-          "name": "MiniMaxAI/MiniMax-M2.5"
-        },
-        {
-          "id": "NousResearch/Hermes-3-Llama-3.1-405B",
-          "tps": null,
-          "name": "NousResearch/Hermes-3-Llama-3.1-405B"
-        },
-        {
-          "id": "Qwen/Qwen3.5-122B-A10B",
-          "tps": null,
-          "name": "Qwen/Qwen3.5-122B-A10B"
-        },
-        {
-          "id": "Qwen/Qwen3.5-397B-A17B",
-          "tps": null,
-          "name": "Qwen/Qwen3.5-397B-A17B"
-        },
-        {
-          "id": "Qwen/Qwen3.6-35B-A3B",
-          "tps": null,
-          "name": "Qwen/Qwen3.6-35B-A3B"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 22
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "vertex",
-      "count": 16,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "claude-opus-4-7",
-          "tps": null,
-          "name": "Claude Opus 4.7 (Vertex)"
-        },
-        {
-          "id": "claude-sonnet-4-6",
-          "tps": null,
-          "name": "Claude Sonnet 4.6 (Vertex)"
-        },
-        {
-          "id": "deepseek-ai/deepseek-v3.1-maas",
-          "tps": null,
-          "name": "DeepSeek V3.1 (Vertex MaaS)"
-        },
-        {
-          "id": "deepseek-ai/deepseek-v3.2-maas",
-          "tps": null,
-          "name": "DeepSeek V3.2 (Vertex MaaS)"
-        },
-        {
-          "id": "gemini-2.5-flash",
-          "tps": null,
-          "name": "Gemini 2.5 Flash (Vertex)"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 16
+        "recurring-daily": 18
       },
       "avg_tps": null
     },
@@ -268,11 +120,6 @@
       "tps_values": [],
       "top_models": [
         {
-          "id": "auto",
-          "tps": null,
-          "name": "Auto (Best Available)"
-        },
-        {
           "id": "baidu/ernie-5.5-flash-preview:free",
           "tps": null,
           "name": "Baidu: ERNIE-5.5-Flash-Preview (free)"
@@ -280,392 +127,250 @@
         {
           "id": "google/gemma-4-26b-a4b-it:free",
           "tps": null,
-          "name": "Google: Gemma 4 26B A4B  (free)"
+          "name": "Google: Gemma 4 26B A4B (free)"
         },
         {
           "id": "google/gemma-4-31b-it:free",
           "tps": null,
-          "name": "Google: Gemma 4 31B (free)"
+          "name": "Gemma 4 31B (free)"
         },
         {
           "id": "google/lyria-3-clip-preview",
           "tps": null,
           "name": "Google: Lyria 3 Clip Preview"
+        },
+        {
+          "id": "google/lyria-3-pro-preview",
+          "tps": null,
+          "name": "Google: Lyria 3 Pro Preview"
         }
       ],
       "free_types": {
-        "recurring-daily": 2,
-        "recurring-monthly": 13
+        "recurring-daily": 9,
+        "recurring-monthly": 6
       },
       "avg_tps": null
     },
     {
-      "provider": "xkiro",
+      "provider": "byteplus",
       "count": 14,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "deepseek/deepseek-chat-v3.1",
+          "id": "deepseek-v4-1-flash-260910",
           "tps": null,
-          "name": "DeepSeek V3.1 (xKiro)"
+          "name": "DeepSeek V4.1 Flash (260910)"
         },
         {
-          "id": "deepseek/deepseek-v3.2",
+          "id": "deepseek-v4-1-flash-261017",
           "tps": null,
-          "name": "DeepSeek V3.2 (xKiro)"
+          "name": "DeepSeek V4.1 Flash"
         },
         {
-          "id": "deepseek/deepseek-v4-flash",
+          "id": "deepseek-v4-1-flash-economy-261017",
           "tps": null,
-          "name": "DeepSeek V4 Flash (xKiro)"
+          "name": "DeepSeek V4.1 Flash Economy"
         },
         {
-          "id": "deepseek/deepseek-v4-pro",
-          "tps": null,
-          "name": "DeepSeek V4 Pro (xKiro)"
-        },
-        {
-          "id": "mistralai/codestral-2508",
-          "tps": null,
-          "name": "Codestral (xKiro)"
-        }
-      ],
-      "free_types": {
-        "recurring-daily": 14
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "onomeo",
-      "count": 13,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "auto",
-          "tps": null,
-          "name": "Auto"
-        },
-        {
-          "id": "codestral-latest",
-          "tps": null,
-          "name": "Codestral Latest"
-        },
-        {
-          "id": "deepseek-v4-flash",
+          "id": "deepseek-v4-flash-260425",
           "tps": null,
           "name": "DeepSeek V4 Flash"
         },
         {
-          "id": "gemini-3.1-flash-lite",
+          "id": "deepseek-v4-flash-ga-260731",
           "tps": null,
-          "name": "Gemini 3.1 Flash Lite"
-        },
-        {
-          "id": "glm-4.5-flash",
-          "tps": null,
-          "name": "GLM 4.5 Flash"
+          "name": "DeepSeek V4 Flash GA"
         }
       ],
       "free_types": {
-        "recurring-uncapped": 13
+        "one-time-initial": 14
       },
       "avg_tps": null
     },
     {
-      "provider": "fireworks",
+      "provider": "free-ai",
       "count": 10,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "deepseek-v4-flash",
+          "id": "deepseek-r1",
           "tps": null,
-          "name": "DeepSeek V4 Flash"
+          "name": "Qwen 3.6 35B Thinking"
         },
         {
-          "id": "deepseek-v4-pro",
+          "id": "deepseek-r1-7b",
           "tps": null,
-          "name": "DeepSeek V4 Pro"
+          "name": "Qwen 3.6 35B Thinking"
         },
         {
-          "id": "glm-5p1",
+          "id": "mistral",
           "tps": null,
-          "name": "GLM 5.1"
+          "name": "Qwen 3.6 35B"
         },
         {
-          "id": "gpt-oss-120b",
+          "id": "moondream2",
           "tps": null,
-          "name": "OpenAI gpt-oss-120b"
+          "name": "Moondream 2"
         },
         {
-          "id": "gpt-oss-20b",
+          "id": "qwen-coder",
           "tps": null,
-          "name": "OpenAI gpt-oss-20b"
+          "name": "Qwen 3.6 35B"
         }
       ],
       "free_types": {
-        "one-time-initial": 10
+        "recurring-daily": 10
       },
       "avg_tps": null
     },
     {
-      "provider": "agy",
-      "count": 9,
+      "provider": "naga-ac",
+      "count": 10,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "claude-opus-4-6-thinking",
+          "id": "baidu/ernie-5.5-flash-preview:free",
           "tps": null,
-          "name": "Claude Opus 4.6 (Thinking)"
+          "name": "ERNIE-5.5-Flash-Preview (Free)"
         },
         {
-          "id": "claude-sonnet-4-6",
+          "id": "google/gemma-4-26b-a4b-it:free",
           "tps": null,
-          "name": "Claude Sonnet 4.6 (Thinking)"
+          "name": "Gemma 4 26B A4B  (Free)"
         },
         {
-          "id": "gemini-3.1-flash-lite",
+          "id": "google/gemma-4-31b-it:free",
           "tps": null,
-          "name": "Gemini 3.1 Flash Lite"
+          "name": "Gemma 4 31B (Free)"
         },
         {
-          "id": "gemini-3.1-pro-low",
+          "id": "liquid/lfm-3-1.7b:free",
           "tps": null,
-          "name": "Gemini 3.1 Pro (Low)"
+          "name": "LFM3-1.7B (Free)"
         },
         {
-          "id": "gemini-3.8-flash-high",
+          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "tps": null,
-          "name": "Gemini 3.8 Flash (High)"
+          "name": "Nemotron 3 Nano Omni (Free)"
         }
       ],
       "free_types": {
-        "keyless": 9
+        "recurring-daily": 10
       },
       "avg_tps": null
     },
     {
-      "provider": "cloudflare-ai",
-      "count": 9,
+      "provider": "zylo-api",
+      "count": 10,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+          "id": "glm-5.3-flash",
           "tps": null,
-          "name": "DeepSeek R1 Distill 32B (🆓)"
+          "name": "GLM 5.3 Flash"
         },
         {
-          "id": "@cf/google/gemma-4-26b-a4b-it",
+          "id": "kimi-k3.1-pro",
           "tps": null,
-          "name": "Gemma 4 26B (🆓)"
+          "name": "Kimi K3.1 Pro"
         },
         {
-          "id": "@cf/meta/llama-3.2-3b-instruct",
+          "id": "laguna-xs-2.1",
           "tps": null,
-          "name": "Llama 3.2 3B (🆓)"
+          "name": "Laguna XS 2.1"
         },
         {
-          "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "id": "minimax-m3.1-flash",
           "tps": null,
-          "name": "Llama 3.3 70B (FP8 Fast 🆓 ~150 resp/day)"
+          "name": "MiniMax M3.1 Flash"
         },
         {
-          "id": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+          "id": "nemotron-3-omni",
           "tps": null,
-          "name": "Mistral 7B (🆓)"
+          "name": "Nemotron 3 Omni"
         }
       ],
       "free_types": {
-        "recurring-daily": 9
+        "recurring-daily": 10
       },
       "avg_tps": null
     },
     {
-      "provider": "qoder",
-      "count": 9,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "deepseek-v4-flash",
-          "tps": null,
-          "name": "DeepSeek-V4-Flash"
-        },
-        {
-          "id": "deepseek-v4-pro",
-          "tps": null,
-          "name": "DeepSeek-V4-Pro"
-        },
-        {
-          "id": "glm-5.2",
-          "tps": null,
-          "name": "GLM-5.2"
-        },
-        {
-          "id": "kimi-k2.7-code",
-          "tps": null,
-          "name": "Kimi-K2.7-Code"
-        },
-        {
-          "id": "kimi-k3",
-          "tps": null,
-          "name": "Kimi-K3"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 9
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "hyperbolic",
+      "provider": "lucidity",
       "count": 8,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "NousResearch/Hermes-3-Llama-3.1-70B",
+          "id": "baidu/ernie-5.5-flash-preview:free",
           "tps": null,
-          "name": "Hermes 3 70B"
+          "name": "ERNIE 5.5 Flash Preview (Free)"
         },
         {
-          "id": "Qwen/QwQ-32B",
+          "id": "google/gemma-4-26b-a4b-it:free",
           "tps": null,
-          "name": "QwQ 32B"
+          "name": "Gemma 4 26B A4B IT (Free)"
         },
         {
-          "id": "Qwen/Qwen2.5-72B-Instruct",
+          "id": "liquid/lfm-3-1.7b:free",
           "tps": null,
-          "name": "Qwen 2.5 72B"
+          "name": "LFM 3 1.7B (Free)"
         },
         {
-          "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+          "id": "lucidityai/synth-2.5-flash",
           "tps": null,
-          "name": "Qwen 2.5 Coder 32B"
+          "name": "Synth 2.5 Flash"
         },
         {
-          "id": "deepseek-ai/DeepSeek-R1",
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
           "tps": null,
-          "name": "DeepSeek R1"
+          "name": "Nemotron 3 Ultra 550B A55B (Free)"
         }
       ],
       "free_types": {
-        "one-time-initial": 8
+        "recurring-daily": 7,
+        "recurring-uncapped": 1
       },
       "avg_tps": null
     },
     {
-      "provider": "nara",
+      "provider": "meganova-ai",
       "count": 8,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "agnes-2.0-flash",
+          "id": "BruhzWater/Sapphira-L3.3-70b-0.1",
           "tps": null,
-          "name": "Agnes 2.0 Flash"
+          "name": "Sapphira L3.3 70B 0.1"
         },
         {
-          "id": "agnes-2.5-flash",
+          "id": "FallenMerick/MN-Violet-Lotus-12B",
           "tps": null,
-          "name": "Agnes 2.5 Flash"
+          "name": "MN Violet Lotus 12B"
         },
         {
-          "id": "laguna-s-2.1",
+          "id": "Sao10K/L3-70B-Euryale-v2.1",
           "tps": null,
-          "name": "Laguna S 2.1"
+          "name": "L3 70B Euryale v2.1"
         },
         {
-          "id": "minimax-m3-free",
+          "id": "Sao10K/L3-8B-Stheno-v3.2",
           "tps": null,
-          "name": "MiniMax M3 Free"
+          "name": "L3 8B Stheno v3.2"
         },
         {
-          "id": "mistral-large",
+          "id": "Steelskull/L3.3-MS-Nevoria-70b",
           "tps": null,
-          "name": "Mistral Large"
+          "name": "L3.3 MS Nevoria 70B"
         }
       ],
       "free_types": {
         "recurring-daily": 8
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "ainative",
-      "count": 7,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "gemini-flash",
-          "tps": null,
-          "name": "Gemini Flash"
-        },
-        {
-          "id": "llama-4-maverick",
-          "tps": null,
-          "name": "Llama 4 Maverick"
-        },
-        {
-          "id": "llama3.1-8b-cerebras",
-          "tps": null,
-          "name": "Llama 3.1 8B (Cerebras)"
-        },
-        {
-          "id": "qwen3-14b",
-          "tps": null,
-          "name": "Qwen3 14B"
-        },
-        {
-          "id": "qwen3-235b-cerebras",
-          "tps": null,
-          "name": "Qwen3 235B (Cerebras)"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 7
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "api-airforce",
-      "count": 7,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "anthropic/claude-3.7-sonnet",
-          "tps": null,
-          "name": "Claude 3.7 Sonnet (Free)"
-        },
-        {
-          "id": "deepseek/deepseek-v3",
-          "tps": null,
-          "name": "DeepSeek V3 (Free)"
-        },
-        {
-          "id": "google/gemini-2.5-flash",
-          "tps": null,
-          "name": "Gemini 2.5 Flash (Free)"
-        },
-        {
-          "id": "moonshot/kimi-k2.6",
-          "tps": null,
-          "name": "Kimi K2.6 (Free)"
-        },
-        {
-          "id": "qwen/qwen3-32b",
-          "tps": null,
-          "name": "Qwen3 32B (Free)"
-        }
-      ],
-      "free_types": {
-        "recurring-daily": 7
       },
       "avg_tps": null
     },
@@ -707,39 +412,76 @@
       "avg_tps": null
     },
     {
-      "provider": "blackbox",
+      "provider": "aion",
       "count": 6,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "blackboxai",
+          "id": "aion-labs/aion-2.0",
           "tps": null,
-          "name": "Blackbox AI"
+          "name": "Aion 2.0"
         },
         {
-          "id": "blackboxai-pro",
+          "id": "aion-labs/aion-3.0",
           "tps": null,
-          "name": "Blackbox AI Pro"
+          "name": "Aion 3.0"
         },
         {
-          "id": "claude-sonnet-4",
+          "id": "aion-labs/aion-3.0-mini",
           "tps": null,
-          "name": "Claude Sonnet 4"
+          "name": "Aion 3.0 Mini"
         },
         {
-          "id": "deepseek-v3",
+          "id": "aion-labs/aion-3.5",
           "tps": null,
-          "name": "DeepSeek V3"
+          "name": "Aion 3.5"
         },
         {
-          "id": "gemini-2.5-flash",
+          "id": "aion-labs/aion-3.5-mini",
           "tps": null,
-          "name": "Gemini 2.5 Flash"
+          "name": "Aion 3.5 Mini"
         }
       ],
       "free_types": {
-        "keyless": 6
+        "recurring-daily": 6
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "cloudflare-ai",
+      "count": 6,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "@cf/google/gemma-4-26b-a4b-it",
+          "tps": null,
+          "name": "Gemma 4 26B (🆓)"
+        },
+        {
+          "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "tps": null,
+          "name": "Llama 3.3 70B (FP8 Fast 🆓 ~150 resp/day)"
+        },
+        {
+          "id": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+          "tps": null,
+          "name": "Mistral 7B (🆓)"
+        },
+        {
+          "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+          "tps": null,
+          "name": "Mistral Small 3.1 24B (🆓)"
+        },
+        {
+          "id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+          "tps": null,
+          "name": "Qwen 2.5 Coder 32B (🆓)"
+        }
+      ],
+      "free_types": {
+        "recurring-daily": 6
       },
       "avg_tps": null
     },
@@ -818,187 +560,113 @@
       "avg_tps": null
     },
     {
-      "provider": "huggingface",
+      "provider": "gizmo",
       "count": 6,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "Qwen/Qwen2.5-7B-Instruct",
+          "id": "baidu/ernie-5.5-flash-preview:free",
           "tps": null,
-          "name": "Qwen 2.5 7B"
+          "name": "ERNIE-5.5-Flash-Preview (free)"
         },
         {
-          "id": "deepseek-ai/DeepSeek-V3",
+          "id": "liquid/lfm-3-1.7b:free",
           "tps": null,
-          "name": "DeepSeek V3"
+          "name": "LFM3-1.7B (free)"
         },
         {
-          "id": "google/gemma-2-9b-it",
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
           "tps": null,
-          "name": "Gemma 2 9B"
+          "name": "Nemotron 3 Ultra (free)"
         },
         {
-          "id": "meta-llama/llama-3.1-8b-instruct",
+          "id": "nvidia/nemotron-3.5-lightning:free",
           "tps": null,
-          "name": "Llama 3.1 8B"
+          "name": "Nemotron 3.5 Lightning (free)"
         },
         {
-          "id": "meta-llama/llama-3.2-11b-instruct",
+          "id": "particle-ai/particle-1:free",
           "tps": null,
-          "name": "Llama 3.2 11B"
+          "name": "Particle-1 (free)"
         }
       ],
       "free_types": {
-        "recurring-monthly": 6
+        "recurring-uncapped": 6
       },
       "avg_tps": null
     },
     {
-      "provider": "nscale",
+      "provider": "onomeo",
       "count": 6,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+          "id": "auto",
           "tps": null,
-          "name": "Qwen/Qwen3-235B-A22B-Instruct-2507"
+          "name": "Auto"
         },
         {
-          "id": "meta-llama/Llama-3.3-70B-Instruct",
+          "id": "gemma-4-31b",
           "tps": null,
-          "name": "meta-llama/Llama-3.3-70B-Instruct"
+          "name": "Gemma 4 31B"
         },
         {
-          "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+          "id": "glm-4.7-flash",
           "tps": null,
-          "name": "meta-llama/Llama-4-Scout-17B-16E-Instruct"
+          "name": "GLM 4.7 Flash"
         },
         {
-          "id": "moonshotai/Kimi-K2.5",
+          "id": "glm-5.3",
           "tps": null,
-          "name": "moonshotai/Kimi-K2.5"
+          "name": "GLM 5.3"
         },
         {
-          "id": "openai/gpt-oss-120b",
+          "id": "llama-4-scout",
           "tps": null,
-          "name": "openai/gpt-oss-120b"
+          "name": "Llama 4 Scout"
         }
       ],
       "free_types": {
-        "one-time-initial": 6
+        "recurring-daily": 6
       },
       "avg_tps": null
     },
     {
-      "provider": "scaleway",
-      "count": 6,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "deepseek-v3-0324",
-          "tps": null,
-          "name": "DeepSeek V3 (🆓 EU)"
-        },
-        {
-          "id": "gpt-oss-120b",
-          "tps": null,
-          "name": "GPT-OSS 120B (🆓 EU)"
-        },
-        {
-          "id": "llama-3.1-70b-instruct",
-          "tps": null,
-          "name": "Llama 3.1 70B (🆓 EU)"
-        },
-        {
-          "id": "llama-3.1-8b-instruct",
-          "tps": null,
-          "name": "Llama 3.1 8B (🆓 EU)"
-        },
-        {
-          "id": "mistral-small-3.2-24b-instruct-2506",
-          "tps": null,
-          "name": "Mistral Small 3.2 (🆓 EU)"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 6
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "aion",
+      "provider": "navy",
       "count": 5,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "aion-labs/aion-2.0",
+          "id": "deepseek-chat",
           "tps": null,
-          "name": "Aion 2.0"
+          "name": "DeepSeek Chat"
         },
         {
-          "id": "aion-labs/aion-2.5",
+          "id": "deepseek-v4-flash",
           "tps": null,
-          "name": "Aion 2.5"
+          "name": "DeepSeek V4 Flash"
         },
         {
-          "id": "aion-labs/aion-3.0",
+          "id": "gemma-4-31b-it",
           "tps": null,
-          "name": "Aion 3.0"
-        },
-        {
-          "id": "aion-labs/aion-3.0-mini",
-          "tps": null,
-          "name": "Aion 3.0 Mini"
-        },
-        {
-          "id": "aion-labs/aion-rp-llama-3.1-8b",
-          "tps": null,
-          "name": "Aion RP Llama 3.1 8B"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 5
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "mistral",
-      "count": 5,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "codestral-latest",
-          "tps": null,
-          "name": "Codestral"
-        },
-        {
-          "id": "devstral-latest",
-          "tps": null,
-          "name": "Devstral 2"
-        },
-        {
-          "id": "mistral-large-latest",
-          "tps": null,
-          "name": "Mistral Large 3"
-        },
-        {
-          "id": "mistral-medium-3-5",
-          "tps": null,
-          "name": "Mistral Medium 3.5"
+          "name": "Gemma 4 31B IT"
         },
         {
           "id": "mistral-small-latest",
           "tps": null,
-          "name": "Mistral Small 4"
+          "name": "Mistral Small"
+        },
+        {
+          "id": "shared-pool",
+          "tps": null,
+          "name": "NavyAI free pool (150K tokens/day, shared)"
         }
       ],
       "free_types": {
-        "recurring-monthly": 5
+        "recurring-daily": 5
       },
       "avg_tps": null
     },
@@ -1040,35 +708,35 @@
       "avg_tps": null
     },
     {
-      "provider": "sambanova",
+      "provider": "requesty",
       "count": 5,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "DeepSeek-V3.1",
+          "id": "google/gemma-4-31b-it",
           "tps": null,
-          "name": "DeepSeek-V3.1"
+          "name": "Gemma 4 31B IT"
         },
         {
-          "id": "DeepSeek-V3.2",
+          "id": "nvidia/muse-glimmer-30b",
           "tps": null,
-          "name": "DeepSeek-V3.2"
+          "name": "Muse Glimmer 30B"
         },
         {
-          "id": "Meta-Llama-3.3-70B-Instruct",
+          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "tps": null,
-          "name": "Meta-Llama-3.3-70B-Instruct"
+          "name": "Nemotron 3 Nano Omni 30B Reasoning"
         },
         {
-          "id": "gemma-4-31B-it",
+          "id": "nvidia/nemotron-3-ultra-550b-a55b",
           "tps": null,
-          "name": "gemma-4-31B-it"
+          "name": "Nemotron 3 Ultra 550B"
         },
         {
-          "id": "gpt-oss-120b",
+          "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
           "tps": null,
-          "name": "gpt-oss-120b"
+          "name": "Nemotron 3.5 Lightning 30B"
         }
       ],
       "free_types": {
@@ -1110,6 +778,43 @@
       ],
       "free_types": {
         "recurring-uncapped": 5
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "vertex",
+      "count": 5,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "gemini-2.5-flash",
+          "tps": null,
+          "name": "Gemini 2.5 Flash (Vertex)"
+        },
+        {
+          "id": "gemini-2.5-flash-lite",
+          "tps": null,
+          "name": "Gemini 2.5 Flash-Lite (Vertex)"
+        },
+        {
+          "id": "gemini-2.5-pro",
+          "tps": null,
+          "name": "Gemini 2.5 Pro (Vertex)"
+        },
+        {
+          "id": "gemini-3-flash-preview",
+          "tps": null,
+          "name": "Gemini 3 Flash Preview (Vertex)"
+        },
+        {
+          "id": "gemini-3.1-pro-preview",
+          "tps": null,
+          "name": "Gemini 3.1 Pro Preview (Vertex)"
+        }
+      ],
+      "free_types": {
+        "one-time-initial": 5
       },
       "avg_tps": null
     },
@@ -1178,39 +883,6 @@
       "avg_tps": null
     },
     {
-      "provider": "glm-cn",
-      "count": 4,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "glm-4-flash",
-          "tps": null,
-          "name": "GLM-4-Flash"
-        },
-        {
-          "id": "glm-4.5-flash",
-          "tps": null,
-          "name": "GLM-4.5-Flash"
-        },
-        {
-          "id": "glm-4.7-flash",
-          "tps": null,
-          "name": "GLM-4.7-Flash"
-        },
-        {
-          "id": "glm-signup-bonus",
-          "tps": null,
-          "name": "Z.AI — 20M signup bonus"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 3,
-        "one-time-initial": 1
-      },
-      "avg_tps": null
-    },
-    {
       "provider": "kilo-gateway",
       "count": 4,
       "measured": 0,
@@ -1243,115 +915,29 @@
       "avg_tps": null
     },
     {
-      "provider": "llm7",
-      "count": 4,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "deepseek-r1-0528",
-          "tps": null,
-          "name": "DeepSeek R1 (LLM7)"
-        },
-        {
-          "id": "gpt-4.1-nano-2025-04-14",
-          "tps": null,
-          "name": "GPT-4.1 nano (LLM7)"
-        },
-        {
-          "id": "gpt-4o-mini-2024-07-18",
-          "tps": null,
-          "name": "GPT-4o mini (LLM7)"
-        },
-        {
-          "id": "qwen2.5-coder-32b-instruct",
-          "tps": null,
-          "name": "Qwen2.5 Coder 32B (LLM7)"
-        }
-      ],
-      "free_types": {
-        "recurring-daily": 4
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "agentrouter",
+      "provider": "agy",
       "count": 3,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "claude-opus-4-8",
+          "id": "gemini-3.1-flash-lite",
           "tps": null,
-          "name": "Claude Opus 4.8"
+          "name": "Gemini 3.1 Flash Lite"
         },
         {
-          "id": "claude-opus-5",
+          "id": "gemini-3.1-pro-low",
           "tps": null,
-          "name": "Claude Opus 5"
+          "name": "Gemini 3.1 Pro (Low)"
         },
         {
-          "id": "gpt-5.6-sol",
+          "id": "gemini-pro-agent",
           "tps": null,
-          "name": "GPT-5.6 Sol"
+          "name": "Gemini 3.1 Pro (High)"
         }
       ],
       "free_types": {
-        "one-time-initial": 3
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "agnes-cn",
-      "count": 3,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "agnes-2.0-flash",
-          "tps": null,
-          "name": "Agnes 2.0 Flash"
-        },
-        {
-          "id": "agnes-2.5-flash",
-          "tps": null,
-          "name": "Agnes 2.5 Flash"
-        },
-        {
-          "id": "agnes-3.0-flash",
-          "tps": null,
-          "name": "Agnes 3.0 Flash"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 3
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "agnes",
-      "count": 3,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "agnes-2.0-flash",
-          "tps": null,
-          "name": "Agnes 2.0 Flash"
-        },
-        {
-          "id": "agnes-2.5-flash",
-          "tps": null,
-          "name": "Agnes 2.5 Flash"
-        },
-        {
-          "id": "agnes-3.0-flash",
-          "tps": null,
-          "name": "Agnes 3.0 Flash"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 3
+        "keyless": 3
       },
       "avg_tps": null
     },
@@ -1362,19 +948,19 @@
       "tps_values": [],
       "top_models": [
         {
-          "id": "aphrodite/TheDrummer/Cydonia-24B-v4.3",
+          "id": "Qwen/Qwen3.8-Flash-Next",
           "tps": null,
-          "name": "Cydonia 24B (AI Horde)"
+          "name": "Qwen3.8 Flash Next (AI Horde)"
         },
         {
-          "id": "aphrodite/TheDrummer/Skyfall-31B-v4.2",
+          "id": "koboldcpp/Apertus-v1.5-8B",
           "tps": null,
-          "name": "Skyfall 31B (AI Horde)"
+          "name": "Apertus v1.5 8B (AI Horde)"
         },
         {
-          "id": "google/gemma-4-31b",
+          "id": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
           "tps": null,
-          "name": "Gemma 4 31B (AI Horde)"
+          "name": "Llama 3.2 3B Instruct (AI Horde)"
         }
       ],
       "free_types": {
@@ -1383,29 +969,56 @@
       "avg_tps": null
     },
     {
-      "provider": "inference-net",
+      "provider": "doubao",
       "count": 3,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "Qwen/Qwen2.5-72B-Instruct",
+          "id": "doubao-seed-2-1-lite-260915",
           "tps": null,
-          "name": "Qwen/Qwen2.5-72B-Instruct"
+          "name": "Doubao Seed 2.1 Lite"
         },
         {
-          "id": "deepseek-ai/DeepSeek-R1",
+          "id": "doubao-seed-2-1-pro-260915",
           "tps": null,
-          "name": "deepseek-ai/DeepSeek-R1"
+          "name": "Doubao Seed 2.1 Pro"
         },
         {
-          "id": "meta-llama/Llama-3.3-70B-Instruct",
+          "id": "doubao-seed-2-1-turbo-260628",
           "tps": null,
-          "name": "meta-llama/Llama-3.3-70B-Instruct"
+          "name": "Doubao Seed 2.1 Turbo"
         }
       ],
       "free_types": {
-        "recurring-monthly": 3
+        "one-time-initial": 3
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "kiosapi",
+      "count": 3,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "aisingapore/sea-lion-27b",
+          "tps": null,
+          "name": "SEA-LION 27B"
+        },
+        {
+          "id": "google/gemma-4-26b",
+          "tps": null,
+          "name": "Gemma 4 26B"
+        },
+        {
+          "id": "zai/glm-4.7-flash",
+          "tps": null,
+          "name": "GLM 4.7 Flash"
+        }
+      ],
+      "free_types": {
+        "recurring-daily": 3
       },
       "avg_tps": null
     },
@@ -1437,83 +1050,29 @@
       "avg_tps": null
     },
     {
-      "provider": "nvidia",
+      "provider": "scaleway",
       "count": 3,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "google/gemma-4-31b-it",
+          "id": "gpt-oss-120b",
           "tps": null,
-          "name": "Gemma 4 31B"
+          "name": "GPT-OSS 120B"
         },
         {
-          "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "id": "mistral-small-3.2-24b-instruct-2506",
           "tps": null,
-          "name": "Nemotron 3.5 Super VL 120B A12B"
+          "name": "Mistral Small 3.2"
         },
         {
-          "id": "openai/gpt-oss-20b",
+          "id": "qwen3-235b-a22b-instruct-2507",
           "tps": null,
-          "name": "GPT OSS 20B"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 3
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "publicai",
-      "count": 3,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "aisingapore/Qwen-SEA-LION-v4-32B-IT",
-          "tps": null,
-          "name": "aisingapore/Qwen-SEA-LION-v4-32B-IT"
-        },
-        {
-          "id": "allenai/Olmo-3-32B-Think",
-          "tps": null,
-          "name": "allenai/Olmo-3-32B-Think"
-        },
-        {
-          "id": "swiss-ai/apertus-70b-instruct",
-          "tps": null,
-          "name": "swiss-ai/apertus-70b-instruct"
+          "name": "Qwen3 235B A22B"
         }
       ],
       "free_types": {
         "one-time-initial": 3
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "requesty",
-      "count": 3,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "mistral/leanstral-1-5",
-          "tps": null,
-          "name": "Leanstral 1.5 (Requesty free)"
-        },
-        {
-          "id": "nvidia/nemotron-3-nano-30b-a3b",
-          "tps": null,
-          "name": "Nemotron 3 Nano 30B (Requesty free)"
-        },
-        {
-          "id": "openai/gpt-oss-120b",
-          "tps": null,
-          "name": "GPT-OSS 120B (Requesty free)"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 3
       },
       "avg_tps": null
     },
@@ -1536,72 +1095,6 @@
       ],
       "free_types": {
         "one-time-initial": 2
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "cerebras",
-      "count": 2,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "gpt-oss-120b",
-          "tps": null,
-          "name": "GPT OSS 120B"
-        },
-        {
-          "id": "zai-glm-4.7",
-          "tps": null,
-          "name": "GLM 4.7"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 2
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "deepseek",
-      "count": 2,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "deepseek-v4-flash",
-          "tps": null,
-          "name": "DeepSeek V4 Flash"
-        },
-        {
-          "id": "deepseek-v4-pro",
-          "tps": null,
-          "name": "DeepSeek V4 Pro"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 2
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "friendliai",
-      "count": 2,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "meta-llama-3.1-70b-instruct",
-          "tps": null,
-          "name": "meta-llama-3.1-70b-instruct"
-        },
-        {
-          "id": "meta-llama-3.1-8b-instruct",
-          "tps": null,
-          "name": "meta-llama-3.1-8b-instruct"
-        }
-      ],
-      "free_types": {
-        "keyless": 2
       },
       "avg_tps": null
     },
@@ -1672,24 +1165,85 @@
       "avg_tps": null
     },
     {
-      "provider": "reka",
+      "provider": "plugsky",
       "count": 2,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "reka-edge-2603",
+          "id": "plugsky-lite",
           "tps": null,
-          "name": "Reka Edge 2603"
+          "name": "Plugsky Lite"
         },
         {
-          "id": "reka-flash-3",
+          "id": "plugsky-micro",
           "tps": null,
-          "name": "Reka Flash 3"
+          "name": "Plugsky Micro"
         }
       ],
       "free_types": {
-        "recurring-monthly": 2
+        "recurring-daily": 2
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "publicai",
+      "count": 2,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "aisingapore/Qwen-SEA-LION-v4-32B-IT",
+          "tps": null,
+          "name": "aisingapore/Qwen-SEA-LION-v4-32B-IT"
+        },
+        {
+          "id": "swiss-ai/apertus-70b-instruct",
+          "tps": null,
+          "name": "swiss-ai/apertus-70b-instruct"
+        }
+      ],
+      "free_types": {
+        "one-time-initial": 2
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "sambanova",
+      "count": 2,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "gemma-4-31B-it",
+          "tps": null,
+          "name": "gemma-4-31B-it"
+        },
+        {
+          "id": "gpt-oss-120b",
+          "tps": null,
+          "name": "gpt-oss-120b"
+        }
+      ],
+      "free_types": {
+        "recurring-daily": 2
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "agentrouter",
+      "count": 1,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "gpt-5.6-sol",
+          "tps": null,
+          "name": "GPT-5.6 Sol"
+        }
+      ],
+      "free_types": {
+        "one-time-initial": 1
       },
       "avg_tps": null
     },
@@ -1711,23 +1265,6 @@
       "avg_tps": null
     },
     {
-      "provider": "baidu",
-      "count": 1,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "ernie-4.0-8k",
-          "tps": null,
-          "name": "ERNIE 4.0 8K"
-        }
-      ],
-      "free_types": {
-        "recurring-uncapped": 1
-      },
-      "avg_tps": null
-    },
-    {
       "provider": "bytez",
       "count": 1,
       "measured": 0,
@@ -1745,15 +1282,32 @@
       "avg_tps": null
     },
     {
-      "provider": "coze",
+      "provider": "cerebras",
       "count": 1,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "claude-3-7-sonnet-20250514",
+          "id": "gpt-oss-120b",
           "tps": null,
-          "name": "Claude 3.7 Sonnet"
+          "name": "GPT OSS 120B"
+        }
+      ],
+      "free_types": {
+        "one-time-initial": 1
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "dgrid",
+      "count": 1,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "dgridai/free",
+          "tps": null,
+          "name": "DGrid Free Models Router"
         }
       ],
       "free_types": {
@@ -1762,19 +1316,19 @@
       "avg_tps": null
     },
     {
-      "provider": "doubao",
+      "provider": "gitlawb",
       "count": 1,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "doubao-pro-32k",
+          "id": "xiaomi/mimo-v2.6-pro",
           "tps": null,
-          "name": "Doubao Pro 32K"
+          "name": "MiMo V2.6 Pro"
         }
       ],
       "free_types": {
-        "one-time-initial": 1
+        "recurring-daily": 1
       },
       "avg_tps": null
     },
@@ -1785,47 +1339,30 @@
       "tps_values": [],
       "top_models": [
         {
-          "id": "generalv3.5",
+          "id": "lite",
           "tps": null,
-          "name": "General V3.5"
+          "name": "Spark Lite"
         }
       ],
       "free_types": {
-        "keyless": 1
+        "recurring-uncapped": 1
       },
       "avg_tps": null
     },
     {
-      "provider": "liquid",
+      "provider": "meldport",
       "count": 1,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "liquid-lfm-40b",
+          "id": "deepseek-v4.1-flash:free",
           "tps": null,
-          "name": "Liquid LFM 40B"
+          "name": "DeepSeek V4.1 Flash (Free)"
         }
       ],
       "free_types": {
-        "keyless": 1
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "longcat",
-      "count": 1,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "LongCat-2.0",
-          "tps": null,
-          "name": "LongCat-2.0"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 1
+        "recurring-monthly": 1
       },
       "avg_tps": null
     },
@@ -1847,36 +1384,19 @@
       "avg_tps": null
     },
     {
-      "provider": "navy",
+      "provider": "nara",
       "count": 1,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "shared-pool",
+          "id": "agnes-2.5-flash",
           "tps": null,
-          "name": "NavyAI free pool (150K tokens/day, shared)"
+          "name": "Agnes 2.5 Flash"
         }
       ],
       "free_types": {
         "recurring-daily": 1
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "nebius",
-      "count": 1,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "meta-llama/Llama-3.3-70B-Instruct",
-          "tps": null,
-          "name": "Llama 3.3 70B Instruct"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 1
       },
       "avg_tps": null
     },
@@ -1887,43 +1407,43 @@
       "tps_values": [],
       "top_models": [
         {
-          "id": "llama-3-8b-instruct",
+          "id": "chatdolphin",
           "tps": null,
-          "name": "Llama 3 8B"
+          "name": "ChatDolphin"
         }
       ],
       "free_types": {
-        "recurring-monthly": 1
+        "recurring-uncapped": 1
       },
       "avg_tps": null
     },
     {
-      "provider": "novita",
+      "provider": "nvidia",
       "count": 1,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "ai-ai/llama-3.1-8b-instruct",
+          "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
           "tps": null,
-          "name": "Llama 3.1 8B"
+          "name": "Nemotron 3.5 Super VL 120B A12B"
         }
       ],
       "free_types": {
-        "one-time-initial": 1
+        "recurring-uncapped": 1
       },
       "avg_tps": null
     },
     {
-      "provider": "predibase",
+      "provider": "qoder",
       "count": 1,
       "measured": 0,
       "tps_values": [],
       "top_models": [
         {
-          "id": "llama-3.3-70b",
+          "id": "deepseek-v4-pro",
           "tps": null,
-          "name": "llama-3.3-70b"
+          "name": "DeepSeek-V4-Pro"
         }
       ],
       "free_types": {
@@ -1961,41 +1481,7 @@
         }
       ],
       "free_types": {
-        "keyless": 1
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "stepfun",
-      "count": 1,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "step-1v",
-          "tps": null,
-          "name": "Step 1V"
-        }
-      ],
-      "free_types": {
-        "one-time-initial": 1
-      },
-      "avg_tps": null
-    },
-    {
-      "provider": "uncloseai",
-      "count": 1,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "turboderp/Qwen3.8-27B-exl3",
-          "tps": null,
-          "name": "Qwen3.8 27B exl3 (🆓 Free)"
-        }
-      ],
-      "free_types": {
-        "keyless": 1
+        "recurring-uncapped": 1
       },
       "avg_tps": null
     }
