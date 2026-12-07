@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-06T20:42:02Z",
+ "updated_at": "2026-12-07T08:31:32Z",
  "counts": {
-  "free_models": 290,
+  "free_models": 289,
   "with_intelligence": 144,
   "from_omniroute": 338,
-  "from_openrouter": 16
+  "from_openrouter": 15
  },
  "source_errors": [],
  "sources": {
@@ -27,8 +27,8 @@
    "intelligence": {
     "intelligence_index": 60.9,
     "coding_index": 77.4,
-    "tps": 113,
-    "ttft_s": 126.05
+    "tps": 133,
+    "ttft_s": 71.26
    }
   },
   {
@@ -104,8 +104,8 @@
    "intelligence": {
     "intelligence_index": 28,
     "coding_index": null,
-    "tps": 89,
-    "ttft_s": 2.14
+    "tps": 88,
+    "ttft_s": 2.2
    }
   },
   {
@@ -265,8 +265,8 @@
    "intelligence": {
     "intelligence_index": 51.8,
     "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
+    "tps": 149,
+    "ttft_s": 0.89
    }
   },
   {
@@ -282,8 +282,8 @@
    "intelligence": {
     "intelligence_index": 51.8,
     "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
+    "tps": 149,
+    "ttft_s": 0.89
    }
   },
   {
@@ -299,8 +299,8 @@
    "intelligence": {
     "intelligence_index": 23,
     "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
+    "tps": 100,
+    "ttft_s": 1.7
    }
   },
   {
@@ -316,8 +316,8 @@
    "intelligence": {
     "intelligence_index": 23,
     "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
+    "tps": 100,
+    "ttft_s": 1.7
    }
   },
   {
@@ -345,8 +345,8 @@
    "intelligence": {
     "intelligence_index": 40.6,
     "coding_index": null,
-    "tps": 71,
-    "ttft_s": 1.23
+    "tps": 68,
+    "ttft_s": 1.26
    }
   },
   {
@@ -362,8 +362,8 @@
    "intelligence": {
     "intelligence_index": 28,
     "coding_index": null,
-    "tps": 59,
-    "ttft_s": 1.59
+    "tps": 64,
+    "ttft_s": 1.43
    }
   },
   {
@@ -444,8 +444,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
+    "tps": 253,
+    "ttft_s": 0.66
    }
   },
   {
@@ -461,8 +461,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 39.3,
-    "tps": 118,
-    "ttft_s": 0.79
+    "tps": 122,
+    "ttft_s": 0.77
    }
   },
   {
@@ -541,8 +541,8 @@
    "intelligence": {
     "intelligence_index": 23.3,
     "coding_index": null,
-    "tps": 150,
-    "ttft_s": 1.02
+    "tps": 129,
+    "ttft_s": 1.09
    }
   },
   {
@@ -558,8 +558,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -575,8 +575,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -592,8 +592,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -710,8 +710,8 @@
    "intelligence": {
     "intelligence_index": 40.9,
     "coding_index": 56.1,
-    "tps": 218,
-    "ttft_s": 126.46
+    "tps": 236,
+    "ttft_s": 111.09
    }
   },
   {
@@ -727,8 +727,8 @@
    "intelligence": {
     "intelligence_index": 24,
     "coding_index": 71.4,
-    "tps": 112,
-    "ttft_s": 149.78
+    "tps": 131,
+    "ttft_s": 89.71
    }
   },
   {
@@ -773,8 +773,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
+    "tps": 253,
+    "ttft_s": 0.66
    }
   },
   {
@@ -790,8 +790,8 @@
    "intelligence": {
     "intelligence_index": 20.4,
     "coding_index": null,
-    "tps": 41,
-    "ttft_s": 0.99
+    "tps": 50,
+    "ttft_s": 0.97
    }
   },
   {
@@ -807,8 +807,8 @@
    "intelligence": {
     "intelligence_index": 20.4,
     "coding_index": null,
-    "tps": 41,
-    "ttft_s": 0.99
+    "tps": 50,
+    "ttft_s": 0.97
    }
   },
   {
@@ -906,7 +906,7 @@
    "intelligence": {
     "intelligence_index": 18.2,
     "coding_index": null,
-    "tps": 104,
+    "tps": 93,
     "ttft_s": 1.16
    }
   },
@@ -935,8 +935,8 @@
    "intelligence": {
     "intelligence_index": 45.5,
     "coding_index": null,
-    "tps": 74,
-    "ttft_s": 88.23
+    "tps": 102,
+    "ttft_s": 55.28
    }
   },
   {
@@ -952,8 +952,8 @@
    "intelligence": {
     "intelligence_index": 53.1,
     "coding_index": 71.1,
-    "tps": 77,
-    "ttft_s": 174.4
+    "tps": 97,
+    "ttft_s": 144.59
    }
   },
   {
@@ -969,8 +969,8 @@
    "intelligence": {
     "intelligence_index": 40.9,
     "coding_index": 56.1,
-    "tps": 218,
-    "ttft_s": 126.46
+    "tps": 236,
+    "ttft_s": 111.09
    }
   },
   {
@@ -986,8 +986,8 @@
    "intelligence": {
     "intelligence_index": 56.3,
     "coding_index": 74.9,
-    "tps": 73,
-    "ttft_s": 40.65
+    "tps": 83,
+    "ttft_s": 38.17
    }
   },
   {
@@ -1003,8 +1003,8 @@
    "intelligence": {
     "intelligence_index": 14.2,
     "coding_index": null,
-    "tps": 318,
-    "ttft_s": 0.42
+    "tps": 349,
+    "ttft_s": 0.41
    }
   },
   {
@@ -1032,8 +1032,8 @@
    "intelligence": {
     "intelligence_index": 27.9,
     "coding_index": null,
-    "tps": 202,
-    "ttft_s": 0.83
+    "tps": 195,
+    "ttft_s": 0.79
    }
   },
   {
@@ -1061,8 +1061,8 @@
    "intelligence": {
     "intelligence_index": 30,
     "coding_index": null,
-    "tps": 49,
-    "ttft_s": 2.98
+    "tps": 57,
+    "ttft_s": 2.39
    }
   },
   {
@@ -1075,22 +1075,6 @@
    "pool_key": "gizmo-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "free_status": "verified-free",
-   "context_length": 1024000,
-   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
-   ],
-   "modality": "",
    "intelligence": null
   },
   {
@@ -1184,8 +1168,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 26.8,
-    "tps": 360,
-    "ttft_s": 0.6
+    "tps": 316,
+    "ttft_s": 0.68
    }
   },
   {
@@ -1267,8 +1251,8 @@
    "intelligence": {
     "intelligence_index": 23.3,
     "coding_index": null,
-    "tps": 150,
-    "ttft_s": 1.02
+    "tps": 129,
+    "ttft_s": 1.09
    }
   },
   {
@@ -1426,8 +1410,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 39.3,
-    "tps": 118,
-    "ttft_s": 0.79
+    "tps": 122,
+    "ttft_s": 0.77
    }
   },
   {
@@ -1443,8 +1427,8 @@
    "intelligence": {
     "intelligence_index": 23.3,
     "coding_index": null,
-    "tps": 150,
-    "ttft_s": 1.02
+    "tps": 129,
+    "ttft_s": 1.09
    }
   },
   {
@@ -1496,8 +1480,8 @@
    "intelligence": {
     "intelligence_index": 40.6,
     "coding_index": null,
-    "tps": 71,
-    "ttft_s": 1.23
+    "tps": 68,
+    "ttft_s": 1.26
    }
   },
   {
@@ -1530,8 +1514,8 @@
    "intelligence": {
     "intelligence_index": 34.5,
     "coding_index": null,
-    "tps": 58,
-    "ttft_s": 2.12
+    "tps": 63,
+    "ttft_s": 2.14
    }
   },
   {
@@ -1547,8 +1531,8 @@
    "intelligence": {
     "intelligence_index": 21.3,
     "coding_index": 36.2,
-    "tps": 76,
-    "ttft_s": 1.02
+    "tps": 80,
+    "ttft_s": 0.99
    }
   },
   {
@@ -1561,22 +1545,6 @@
    "pool_key": "lucidity-daily-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "free_status": "verified-free",
-   "context_length": 1024000,
-   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
-   ],
-   "modality": "",
    "intelligence": null
   },
   {
@@ -1607,8 +1575,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 39.3,
-    "tps": 118,
-    "ttft_s": 0.79
+    "tps": 122,
+    "ttft_s": 0.77
    }
   },
   {
@@ -1714,8 +1682,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 26.8,
-    "tps": 360,
-    "ttft_s": 0.6
+    "tps": 316,
+    "ttft_s": 0.68
    }
   },
   {
@@ -1747,8 +1715,8 @@
    "intelligence": {
     "intelligence_index": 14,
     "coding_index": null,
-    "tps": 418,
-    "ttft_s": 0.65
+    "tps": 415,
+    "ttft_s": 0.63
    }
   },
   {
@@ -1914,8 +1882,8 @@
    "intelligence": {
     "intelligence_index": 34.3,
     "coding_index": 48.2,
-    "tps": 58,
-    "ttft_s": 2.22
+    "tps": 59,
+    "ttft_s": 2.24
    }
   },
   {
@@ -1931,8 +1899,8 @@
    "intelligence": {
     "intelligence_index": 23,
     "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
+    "tps": 100,
+    "ttft_s": 1.7
    }
   },
   {
@@ -2032,22 +2000,6 @@
    "pool_key": "naga-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "free_status": "verified-free",
-   "context_length": 1024000,
-   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
-   ],
-   "modality": "",
    "intelligence": null
   },
   {
@@ -2078,8 +2030,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 39.3,
-    "tps": 118,
-    "ttft_s": 0.79
+    "tps": 122,
+    "ttft_s": 0.77
    }
   },
   {
@@ -2111,7 +2063,7 @@
     "intelligence_index": 4,
     "coding_index": 43.4,
     "tps": 36,
-    "ttft_s": 1.01
+    "ttft_s": 1.08
    }
   },
   {
@@ -2236,8 +2188,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 26.8,
-    "tps": 360,
-    "ttft_s": 0.6
+    "tps": 316,
+    "ttft_s": 0.68
    }
   },
   {
@@ -2269,8 +2221,8 @@
    "intelligence": {
     "intelligence_index": 14,
     "coding_index": null,
-    "tps": 418,
-    "ttft_s": 0.65
+    "tps": 415,
+    "ttft_s": 0.63
    }
   },
   {
@@ -2359,8 +2311,8 @@
    "intelligence": {
     "intelligence_index": 51.8,
     "coding_index": 69.1,
-    "tps": 118,
-    "ttft_s": 1.03
+    "tps": 149,
+    "ttft_s": 0.89
    }
   },
   {
@@ -2377,7 +2329,7 @@
     "intelligence_index": 4,
     "coding_index": 43.4,
     "tps": 36,
-    "ttft_s": 1.01
+    "ttft_s": 1.08
    }
   },
   {
@@ -2459,7 +2411,7 @@
     "intelligence_index": 4,
     "coding_index": 43.4,
     "tps": 36,
-    "ttft_s": 1.01
+    "ttft_s": 1.08
    }
   },
   {
@@ -2475,8 +2427,8 @@
    "intelligence": {
     "intelligence_index": 23.3,
     "coding_index": null,
-    "tps": 150,
-    "ttft_s": 1.02
+    "tps": 129,
+    "ttft_s": 1.09
    }
   },
   {
@@ -2492,8 +2444,8 @@
    "intelligence": {
     "intelligence_index": 32,
     "coding_index": 74.8,
-    "tps": 93,
-    "ttft_s": 1.11
+    "tps": 91,
+    "ttft_s": 1.22
    }
   },
   {
@@ -2509,8 +2461,8 @@
    "intelligence": {
     "intelligence_index": 10.3,
     "coding_index": 8.2,
-    "tps": 144,
-    "ttft_s": 0.73
+    "tps": 137,
+    "ttft_s": 0.75
    }
   },
   {
@@ -2529,34 +2481,6 @@
     "tps": 56.94,
     "ttft_s": 0.88
    }
-  },
-  {
-   "id": "baidu/ernie-5.5-flash-preview:free",
-   "provider": "openrouter",
-   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-   "free_type": "recurring-daily",
-   "monthly_tokens": 1200000,
-   "credit_tokens": 0,
-   "pool_key": "openrouter-free",
-   "tos_verdict": null,
-   "source_catalog": "omniroute",
-   "free_status": "verified-free",
-   "context_length": 1024000,
-   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
-   ],
-   "modality": "",
-   "intelligence": null
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -2586,8 +2510,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 39.3,
-    "tps": 118,
-    "ttft_s": 0.79
+    "tps": 122,
+    "ttft_s": 0.77
    }
   },
   {
@@ -2619,7 +2543,7 @@
     "intelligence_index": 4,
     "coding_index": 43.4,
     "tps": 36,
-    "ttft_s": 1.01
+    "ttft_s": 1.08
    }
   },
   {
@@ -2790,8 +2714,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 26.8,
-    "tps": 360,
-    "ttft_s": 0.6
+    "tps": 316,
+    "ttft_s": 0.68
    }
   },
   {
@@ -2823,8 +2747,8 @@
    "intelligence": {
     "intelligence_index": 14,
     "coding_index": null,
-    "tps": 418,
-    "ttft_s": 0.65
+    "tps": 415,
+    "ttft_s": 0.63
    }
   },
   {
@@ -3012,8 +2936,8 @@
    "intelligence": {
     "intelligence_index": 37.7,
     "coding_index": 53.7,
-    "tps": 52,
-    "ttft_s": 3.61
+    "tps": 53,
+    "ttft_s": 3.57
    }
   },
   {
@@ -3029,8 +2953,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
+    "tps": 253,
+    "ttft_s": 0.66
    }
   },
   {
@@ -3046,8 +2970,8 @@
    "intelligence": {
     "intelligence_index": 15.2,
     "coding_index": 20.7,
-    "tps": 151,
-    "ttft_s": 0.78
+    "tps": 134,
+    "ttft_s": 0.73
    }
   },
   {
@@ -3116,8 +3040,8 @@
    "intelligence": {
     "intelligence_index": 23,
     "coding_index": 68.8,
-    "tps": 60,
-    "ttft_s": 1.82
+    "tps": 100,
+    "ttft_s": 1.7
    }
   },
   {
@@ -3134,7 +3058,7 @@
     "intelligence_index": 4,
     "coding_index": 43.4,
     "tps": 36,
-    "ttft_s": 1.01
+    "ttft_s": 1.08
    }
   },
   {
@@ -3150,8 +3074,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 49,
-    "tps": 105,
-    "ttft_s": 0.75
+    "tps": 109,
+    "ttft_s": 0.79
    }
   },
   {
@@ -3209,7 +3133,7 @@
     "intelligence_index": 4,
     "coding_index": 43.4,
     "tps": 36,
-    "ttft_s": 1.01
+    "ttft_s": 1.08
    }
   },
   {
@@ -3225,8 +3149,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
+    "tps": 253,
+    "ttft_s": 0.66
    }
   },
   {
@@ -3242,8 +3166,8 @@
    "intelligence": {
     "intelligence_index": 4,
     "coding_index": 30.4,
-    "tps": 229,
-    "ttft_s": 0.73
+    "tps": 253,
+    "ttft_s": 0.66
    }
   },
   {
@@ -3276,8 +3200,8 @@
    "intelligence": {
     "intelligence_index": 18.4,
     "coding_index": null,
-    "tps": 54,
-    "ttft_s": 1.11
+    "tps": 66,
+    "ttft_s": 1.27
    }
   },
   {
@@ -3401,8 +3325,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 27.8,
-    "tps": 208,
-    "ttft_s": 0.47
+    "tps": 170,
+    "ttft_s": 0.49
    }
   },
   {
@@ -3418,8 +3342,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 27.8,
-    "tps": 208,
-    "ttft_s": 0.47
+    "tps": 170,
+    "ttft_s": 0.49
    }
   },
   {
@@ -3435,8 +3359,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -3452,8 +3376,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -3469,8 +3393,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -3559,7 +3483,7 @@
     "intelligence_index": 4,
     "coding_index": 43.4,
     "tps": 36,
-    "ttft_s": 1.01
+    "ttft_s": 1.08
    }
   },
   {
@@ -3575,8 +3499,8 @@
    "intelligence": {
     "intelligence_index": 40.6,
     "coding_index": null,
-    "tps": 71,
-    "ttft_s": 1.23
+    "tps": 68,
+    "ttft_s": 1.26
    }
   },
   {
@@ -3592,8 +3516,8 @@
    "intelligence": {
     "intelligence_index": 14.9,
     "coding_index": 21.2,
-    "tps": 250,
-    "ttft_s": 0.71
+    "tps": 273,
+    "ttft_s": 0.65
    }
   },
   {
@@ -3622,7 +3546,7 @@
     "intelligence_index": 19.7,
     "coding_index": null,
     "tps": 147,
-    "ttft_s": 0.7
+    "ttft_s": 0.71
    }
   },
   {
@@ -3674,8 +3598,8 @@
    "intelligence": {
     "intelligence_index": 34.5,
     "coding_index": null,
-    "tps": 58,
-    "ttft_s": 2.12
+    "tps": 63,
+    "ttft_s": 2.14
    }
   },
   {
@@ -3691,8 +3615,8 @@
    "intelligence": {
     "intelligence_index": 28.9,
     "coding_index": null,
-    "tps": 128,
-    "ttft_s": 1
+    "tps": 127,
+    "ttft_s": 0.99
    }
   },
   {
@@ -3708,8 +3632,8 @@
    "intelligence": {
     "intelligence_index": 19,
     "coding_index": 58.6,
-    "tps": 72,
-    "ttft_s": 1.01
+    "tps": 138,
+    "ttft_s": 1.09
    }
   },
   {
@@ -3812,8 +3736,8 @@
    "intelligence": {
     "intelligence_index": 3,
     "coding_index": 36.5,
-    "tps": 316,
-    "ttft_s": 0.33
+    "tps": 322,
+    "ttft_s": 0.36
    }
   },
   {
@@ -3841,7 +3765,7 @@
    "intelligence": {
     "intelligence_index": 18.2,
     "coding_index": null,
-    "tps": 104,
+    "tps": 93,
     "ttft_s": 1.16
    }
   },
@@ -3858,8 +3782,8 @@
    "intelligence": {
     "intelligence_index": 13.8,
     "coding_index": null,
-    "tps": 155,
-    "ttft_s": 0.73
+    "tps": 185,
+    "ttft_s": 0.78
    }
   },
   {
@@ -4060,8 +3984,8 @@
    "intelligence": {
     "intelligence_index": 41.9,
     "coding_index": null,
-    "tps": 48,
-    "ttft_s": 13.24
+    "tps": 46,
+    "ttft_s": 14.88
    }
   },
   {
@@ -4078,7 +4002,7 @@
     "intelligence_index": 36.8,
     "coding_index": null,
     "tps": 43,
-    "ttft_s": 0.93
+    "ttft_s": 0.82
    }
   },
   {
@@ -4094,8 +4018,8 @@
    "intelligence": {
     "intelligence_index": 20.4,
     "coding_index": null,
-    "tps": 41,
-    "ttft_s": 0.99
+    "tps": 50,
+    "ttft_s": 0.97
    }
   },
   {
@@ -4111,8 +4035,8 @@
    "intelligence": {
     "intelligence_index": 14.2,
     "coding_index": 23,
-    "tps": 32,
-    "ttft_s": 0.73
+    "tps": 34,
+    "ttft_s": 0.72
    }
   },
   {
@@ -4145,8 +4069,8 @@
    "intelligence": {
     "intelligence_index": 14.2,
     "coding_index": null,
-    "tps": 318,
-    "ttft_s": 0.42
+    "tps": 349,
+    "ttft_s": 0.41
    }
   },
   {
@@ -4162,8 +4086,8 @@
    "intelligence": {
     "intelligence_index": 25.9,
     "coding_index": 33.3,
-    "tps": 125,
-    "ttft_s": 24.47
+    "tps": 116,
+    "ttft_s": 26.79
    }
   },
   {
@@ -4179,8 +4103,8 @@
    "intelligence": {
     "intelligence_index": 19.6,
     "coding_index": null,
-    "tps": 165,
-    "ttft_s": 1.77
+    "tps": 191,
+    "ttft_s": 1.79
    }
   },
   {
@@ -4196,8 +4120,8 @@
    "intelligence": {
     "intelligence_index": 11.1,
     "coding_index": null,
-    "tps": 186,
-    "ttft_s": 1.75
+    "tps": 206,
+    "ttft_s": 1.7
    }
   },
   {
@@ -4213,8 +4137,8 @@
    "intelligence": {
     "intelligence_index": 35.3,
     "coding_index": 37.8,
-    "tps": 103,
-    "ttft_s": 67.85
+    "tps": 128,
+    "ttft_s": 39.23
    }
   },
   {
@@ -4265,7 +4189,7 @@
     "intelligence_index": 19.7,
     "coding_index": null,
     "tps": 147,
-    "ttft_s": 0.7
+    "ttft_s": 0.71
    }
   },
   {
@@ -4293,8 +4217,8 @@
    "intelligence": {
     "intelligence_index": 14.5,
     "coding_index": 16.3,
-    "tps": 165,
-    "ttft_s": 1.1
+    "tps": 196,
+    "ttft_s": 1
    }
   },
   {
@@ -4310,8 +4234,8 @@
    "intelligence": {
     "intelligence_index": 10.3,
     "coding_index": 8.2,
-    "tps": 144,
-    "ttft_s": 0.73
+    "tps": 137,
+    "ttft_s": 0.75
    }
   },
   {
@@ -4344,8 +4268,8 @@
    "intelligence": {
     "intelligence_index": 31.1,
     "coding_index": null,
-    "tps": 141,
-    "ttft_s": 7.18
+    "tps": 163,
+    "ttft_s": 5.39
    }
   },
   {
@@ -4378,8 +4302,8 @@
    "intelligence": {
     "intelligence_index": 18.4,
     "coding_index": null,
-    "tps": 54,
-    "ttft_s": 1.11
+    "tps": 66,
+    "ttft_s": 1.27
    }
   },
   {
@@ -4395,8 +4319,8 @@
    "intelligence": {
     "intelligence_index": 11.4,
     "coding_index": 15.3,
-    "tps": 25,
-    "ttft_s": 1.49
+    "tps": 30,
+    "ttft_s": 1.45
    }
   },
   {
@@ -4412,8 +4336,8 @@
    "intelligence": {
     "intelligence_index": 14.2,
     "coding_index": null,
-    "tps": 318,
-    "ttft_s": 0.42
+    "tps": 349,
+    "ttft_s": 0.41
    }
   },
   {
@@ -4441,8 +4365,8 @@
    "intelligence": {
     "intelligence_index": 25.9,
     "coding_index": 33.3,
-    "tps": 125,
-    "ttft_s": 24.47
+    "tps": 116,
+    "ttft_s": 26.79
    }
   },
   {
@@ -4458,8 +4382,8 @@
    "intelligence": {
     "intelligence_index": 27.9,
     "coding_index": null,
-    "tps": 202,
-    "ttft_s": 0.83
+    "tps": 195,
+    "ttft_s": 0.79
    }
   },
   {
@@ -4475,8 +4399,8 @@
    "intelligence": {
     "intelligence_index": 47.7,
     "coding_index": 68.8,
-    "tps": 132,
-    "ttft_s": 16.53
+    "tps": 147,
+    "ttft_s": 16.38
    }
   },
   {
@@ -4516,8 +4440,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -4533,8 +4457,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 27.8,
-    "tps": 208,
-    "ttft_s": 0.47
+    "tps": 170,
+    "ttft_s": 0.49
    }
   },
   {
@@ -4550,8 +4474,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -4567,8 +4491,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -4584,8 +4508,8 @@
    "intelligence": {
     "intelligence_index": 7.5,
     "coding_index": null,
-    "tps": 56,
-    "ttft_s": 1.74
+    "tps": 65,
+    "ttft_s": 1.79
    }
   },
   {
@@ -4637,8 +4561,8 @@
    "intelligence": {
     "intelligence_index": 3,
     "coding_index": 36.5,
-    "tps": 316,
-    "ttft_s": 0.33
+    "tps": 322,
+    "ttft_s": 0.36
    }
   },
   {
@@ -4743,8 +4667,8 @@
    "intelligence": {
     "intelligence_index": 28,
     "coding_index": null,
-    "tps": 59,
-    "ttft_s": 1.59
+    "tps": 64,
+    "ttft_s": 1.43
    }
   },
   {
@@ -4760,8 +4684,8 @@
    "intelligence": {
     "intelligence_index": 47,
     "coding_index": null,
-    "tps": 29,
-    "ttft_s": 2.8
+    "tps": 33,
+    "ttft_s": 2.56
    }
   },
   {
@@ -4789,8 +4713,8 @@
    "intelligence": {
     "intelligence_index": 29,
     "coding_index": null,
-    "tps": 107,
-    "ttft_s": 1.23
+    "tps": 143,
+    "ttft_s": 0.81
    }
   },
   {
@@ -4842,8 +4766,8 @@
    "intelligence": {
     "intelligence_index": 6,
     "coding_index": 26.8,
-    "tps": 360,
-    "ttft_s": 0.6
+    "tps": 316,
+    "ttft_s": 0.68
    }
   },
   {
@@ -4859,8 +4783,8 @@
    "intelligence": {
     "intelligence_index": 14,
     "coding_index": null,
-    "tps": 418,
-    "ttft_s": 0.65
+    "tps": 415,
+    "ttft_s": 0.63
    }
   },
   {
@@ -4876,8 +4800,8 @@
    "intelligence": {
     "intelligence_index": 29,
     "coding_index": null,
-    "tps": 137,
-    "ttft_s": 4.66
+    "tps": 136,
+    "ttft_s": 4.02
    }
   }
  ]

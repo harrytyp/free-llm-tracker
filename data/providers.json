@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:42:02Z",
+  "updated_at": "2026-12-07T08:31:32Z",
   "total_providers": 53,
   "providers": [
     {
@@ -114,44 +114,6 @@
       "avg_tps": null
     },
     {
-      "provider": "openrouter",
-      "count": 15,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "tps": null,
-          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)"
-        },
-        {
-          "id": "google/gemma-4-26b-a4b-it:free",
-          "tps": null,
-          "name": "Google: Gemma 4 26B A4B (free)"
-        },
-        {
-          "id": "google/gemma-4-31b-it:free",
-          "tps": null,
-          "name": "Gemma 4 31B (free)"
-        },
-        {
-          "id": "google/lyria-3-clip-preview",
-          "tps": null,
-          "name": "Google: Lyria 3 Clip Preview"
-        },
-        {
-          "id": "google/lyria-3-pro-preview",
-          "tps": null,
-          "name": "Google: Lyria 3 Pro Preview"
-        }
-      ],
-      "free_types": {
-        "recurring-daily": 9,
-        "recurring-monthly": 6
-      },
-      "avg_tps": null
-    },
-    {
       "provider": "byteplus",
       "count": 14,
       "measured": 0,
@@ -185,6 +147,44 @@
       ],
       "free_types": {
         "one-time-initial": 14
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "openrouter",
+      "count": 14,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "google/gemma-4-26b-a4b-it:free",
+          "tps": null,
+          "name": "Google: Gemma 4 26B A4B (free)"
+        },
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "tps": null,
+          "name": "Gemma 4 31B (free)"
+        },
+        {
+          "id": "google/lyria-3-clip-preview",
+          "tps": null,
+          "name": "Google: Lyria 3 Clip Preview"
+        },
+        {
+          "id": "google/lyria-3-pro-preview",
+          "tps": null,
+          "name": "Google: Lyria 3 Pro Preview"
+        },
+        {
+          "id": "liquid/lfm-3-1.7b:free",
+          "tps": null,
+          "name": "LiquidAI: LFM3-1.7B (free)"
+        }
+      ],
+      "free_types": {
+        "recurring-daily": 8,
+        "recurring-monthly": 6
       },
       "avg_tps": null
     },
