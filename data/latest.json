@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-08T02:17:07Z",
+ "updated_at": "2026-12-08T18:44:58Z",
  "counts": {
   "free_models": 289,
-  "with_intelligence": 144,
+  "with_intelligence": 145,
   "from_omniroute": 338,
   "from_openrouter": 15
  },
@@ -2634,6 +2634,41 @@
    "intelligence": null
   },
   {
+   "id": "meta/muse-ember-1.1:free",
+   "provider": "openrouter",
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "free_type": "recurring-monthly",
+   "monthly_tokens": null,
+   "credit_tokens": null,
+   "pool_key": "openrouter",
+   "tos_verdict": null,
+   "context_length": 1048576,
+   "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "modality": "",
+   "source_catalog": "openrouter",
+   "free_status": "verified-free",
+   "intelligence": {
+    "intelligence_index": 36,
+    "coding_index": null,
+    "tps": 458,
+    "ttft_s": 8.62
+   }
+  },
+  {
    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
    "provider": "openrouter",
    "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
@@ -2836,34 +2871,6 @@
    "supported_parameters": [
     "tool_choice",
     "tools"
-   ],
-   "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
-   "intelligence": null
-  },
-  {
-   "id": "stealth/tinsel-alpha",
-   "provider": "openrouter",
-   "name": "Tinsel Alpha",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
-   "tos_verdict": null,
-   "context_length": 1048576,
-   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
    ],
    "modality": "",
    "source_catalog": "openrouter",
