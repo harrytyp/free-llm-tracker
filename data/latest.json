@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:44:58Z",
+ "updated_at": "2026-12-09T11:40:02Z",
  "counts": {
   "free_models": 289,
   "with_intelligence": 145,
@@ -2651,6 +2651,7 @@
     "reasoning_effort",
     "repetition_penalty",
     "response_format",
+    "seed",
     "structured_outputs",
     "temperature",
     "tool_choice",
