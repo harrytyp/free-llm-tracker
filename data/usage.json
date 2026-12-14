@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-08-28T15:36:56Z",
+ "updated_at": "2026-12-14T11:15:38Z",
  "usage": {
   "nvidia/nemotron-3.5-lightning:free": {
    "ok": 24,
@@ -212,7 +212,7 @@
   },
   "dots-studio/dots-3-note-preview:free": {
    "ok": 22,
-   "fail": 2,
+   "fail": 3,
    "latency_ms": [
     2855,
     2584,
@@ -315,6 +315,6 @@
   }
  },
  "cooldowns": {
-  "nvidia/nemotron-3.5-lightning:free": 1787932016.1730118
+  "dots-studio/dots-3-note-preview:free": 1797247538.776065
  }
 }
