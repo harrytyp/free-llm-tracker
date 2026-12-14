@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-13T21:54:56Z",
+ "updated_at": "2026-12-14T14:28:01Z",
  "counts": {
-  "free_models": 288,
-  "with_intelligence": 145,
+  "free_models": 290,
+  "with_intelligence": 146,
   "from_omniroute": 338,
-  "from_openrouter": 14
+  "from_openrouter": 16
  },
  "source_errors": [],
  "sources": {
@@ -2762,6 +2762,46 @@
    "intelligence": null
   },
   {
+   "id": "z-ai/glm-5.3:free",
+   "provider": "openrouter",
+   "name": "Z.ai: GLM 5.3 (free)",
+   "free_type": "recurring-monthly",
+   "monthly_tokens": null,
+   "credit_tokens": null,
+   "pool_key": "openrouter",
+   "tos_verdict": null,
+   "context_length": 1048576,
+   "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "modality": "",
+   "source_catalog": "openrouter",
+   "free_status": "verified-free",
+   "intelligence": {
+    "intelligence_index": 32,
+    "coding_index": 74.8,
+    "tps": 93,
+    "ttft_s": 1.64
+   }
+  },
+  {
    "id": "~recursive/flint-latest:free",
    "provider": "openrouter",
    "name": "Recursive: Flint Latest (free)",
@@ -2783,6 +2823,41 @@
     "temperature",
     "tools",
     "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "source_catalog": "openrouter",
+   "free_status": "verified-free",
+   "intelligence": null
+  },
+  {
+   "id": "~z-ai/glm-latest:free",
+   "provider": "openrouter",
+   "name": "Z.ai: GLM Latest (free)",
+   "free_type": "recurring-monthly",
+   "monthly_tokens": null,
+   "credit_tokens": null,
+   "pool_key": "openrouter",
+   "tos_verdict": null,
+   "context_length": 1048576,
+   "description": "This model always redirects to the latest GLM model from Z.ai.",
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
     "top_p"
    ],
    "modality": "",
