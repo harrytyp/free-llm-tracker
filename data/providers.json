@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:08:02Z",
+  "updated_at": "2026-12-16T08:41:29Z",
   "total_providers": 53,
   "providers": [
     {
@@ -115,7 +115,7 @@
     },
     {
       "provider": "openrouter",
-      "count": 15,
+      "count": 16,
       "measured": 0,
       "tps_values": [],
       "top_models": [
@@ -140,14 +140,14 @@
           "name": "Google: Lyria 3 Pro Preview"
         },
         {
-          "id": "liquid/lfm-3-1.7b:free",
+          "id": "google/lyria-4",
           "tps": null,
-          "name": "LiquidAI: LFM3-1.7B (free)"
+          "name": "Google: Lyria 4"
         }
       ],
       "free_types": {
         "recurring-daily": 7,
-        "recurring-monthly": 8
+        "recurring-monthly": 9
       },
       "avg_tps": null
     },
