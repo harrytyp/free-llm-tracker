@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T05:36:16Z",
+ "updated_at": "2026-12-18T12:59:21Z",
  "counts": {
   "free_models": 291,
-  "with_intelligence": 145,
+  "with_intelligence": 149,
   "from_omniroute": 338,
   "from_openrouter": 17
  },
@@ -226,7 +226,12 @@
    "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": null
+   "intelligence": {
+    "intelligence_index": 41,
+    "coding_index": null,
+    "tps": 225,
+    "ttft_s": 0.62
+   }
   },
   {
    "id": "deepseek-v4-1-flash-261017",
@@ -238,7 +243,12 @@
    "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": null
+   "intelligence": {
+    "intelligence_index": 41,
+    "coding_index": null,
+    "tps": 225,
+    "ttft_s": 0.62
+   }
   },
   {
    "id": "deepseek-v4-1-flash-economy-261017",
@@ -250,7 +260,12 @@
    "pool_key": "byteplus",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": null
+   "intelligence": {
+    "intelligence_index": 41,
+    "coding_index": null,
+    "tps": 225,
+    "ttft_s": 0.62
+   }
   },
   {
    "id": "deepseek-v4-flash-260425",
@@ -1817,7 +1832,12 @@
    "pool_key": "meldport-free",
    "tos_verdict": null,
    "source_catalog": "omniroute",
-   "intelligence": null
+   "intelligence": {
+    "intelligence_index": 41,
+    "coding_index": null,
+    "tps": 225,
+    "ttft_s": 0.62
+   }
   },
   {
    "id": "Qwen/Qwen3.5-397B-A17B",
