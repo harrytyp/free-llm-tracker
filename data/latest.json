@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T22:09:29Z",
+ "updated_at": "2026-12-19T05:26:24Z",
  "counts": {
-  "free_models": 291,
+  "free_models": 292,
   "with_intelligence": 149,
   "from_omniroute": 338,
-  "from_openrouter": 17
+  "from_openrouter": 18
  },
  "source_errors": [],
  "sources": {
@@ -1352,6 +1352,7 @@
     "max_completion_tokens",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -2718,6 +2719,37 @@
     "tps": 429,
     "ttft_s": 0.58
    }
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "provider": "openrouter",
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "free_type": "recurring-monthly",
+   "monthly_tokens": null,
+   "credit_tokens": null,
+   "pool_key": "openrouter",
+   "tos_verdict": null,
+   "context_length": 1048576,
+   "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+   "supported_parameters": [
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "parallel_tool_calls",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_logprobs",
+    "top_p"
+   ],
+   "modality": "",
+   "source_catalog": "openrouter",
+   "free_status": "verified-free",
+   "intelligence": null
   },
   {
    "id": "recursive/flint-v1.1:free",
