@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T05:53:01Z",
+ "updated_at": "2026-12-21T15:45:11Z",
  "counts": {
   "free_models": 292,
   "with_intelligence": 149,
@@ -227,7 +227,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 41,
+    "intelligence_index": 38,
     "coding_index": null,
     "tps": 225,
     "ttft_s": 0.62
@@ -244,7 +244,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 41,
+    "intelligence_index": 38,
     "coding_index": null,
     "tps": 225,
     "ttft_s": 0.62
@@ -261,7 +261,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 41,
+    "intelligence_index": 38,
     "coding_index": null,
     "tps": 225,
     "ttft_s": 0.62
@@ -375,7 +375,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 28,
+    "intelligence_index": 26,
     "coding_index": null,
     "tps": 63,
     "ttft_s": 1.76
@@ -1074,7 +1074,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 30,
+    "intelligence_index": 27,
     "coding_index": null,
     "tps": 44,
     "ttft_s": 3.17
@@ -1704,7 +1704,7 @@
    ],
    "modality": "",
    "intelligence": {
-    "intelligence_index": 14,
+    "intelligence_index": 13,
     "coding_index": null,
     "tps": 429,
     "ttft_s": 0.58
@@ -1834,7 +1834,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 41,
+    "intelligence_index": 38,
     "coding_index": null,
     "tps": 225,
     "ttft_s": 0.62
@@ -2190,7 +2190,7 @@
    ],
    "modality": "",
    "intelligence": {
-    "intelligence_index": 14,
+    "intelligence_index": 13,
     "coding_index": null,
     "tps": 429,
     "ttft_s": 0.58
@@ -2714,7 +2714,7 @@
    ],
    "modality": "",
    "intelligence": {
-    "intelligence_index": 14,
+    "intelligence_index": 13,
     "coding_index": null,
     "tps": 429,
     "ttft_s": 0.58
@@ -4695,7 +4695,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 28,
+    "intelligence_index": 26,
     "coding_index": null,
     "tps": 63,
     "ttft_s": 1.76
@@ -4712,7 +4712,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 47,
+    "intelligence_index": 43,
     "coding_index": null,
     "tps": 29,
     "ttft_s": 2.4
@@ -4811,7 +4811,7 @@
    "tos_verdict": null,
    "source_catalog": "omniroute",
    "intelligence": {
-    "intelligence_index": 14,
+    "intelligence_index": 13,
     "coding_index": null,
     "tps": 429,
     "ttft_s": 0.58
