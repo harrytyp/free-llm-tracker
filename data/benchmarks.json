@@ -1,96 +1,96 @@
 {
- "updated_at": "2026-12-21T05:53:25Z",
+ "updated_at": "2026-12-21T07:31:41Z",
  "method": "openrouter endpoints API + AA provider benchmarks (public) + own streaming",
  "results": {
   "prime-intellect/intellect-4:free": {
-   "tps": null,
-   "tps_p90": null,
-   "ttft_ms_p50": null,
-   "ttft_ms_p90": null,
+   "tps": 144,
+   "tps_p90": 58.1,
+   "ttft_ms_p50": 678,
+   "ttft_ms_p90": 2204,
    "provider": "PrimeIntellect",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-21T05:53:03Z"
+   "measured_at": "2026-12-21T07:31:04Z"
   },
   "google/lyria-4": {
-   "tps": 29.5,
-   "tps_p90": 16.9,
-   "ttft_ms_p50": 19445.5,
-   "ttft_ms_p90": 28469.1,
+   "tps": 28,
+   "tps_p90": 21,
+   "ttft_ms_p50": 17448,
+   "ttft_ms_p90": 27813.4,
    "provider": "Google AI Studio",
-   "uptime_30m": null,
+   "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:16Z"
+   "measured_at": "2026-12-21T07:31:04Z"
   },
   "scaledown/toolcall-fast:free": {
-   "tps": 81,
-   "tps_p90": 26,
-   "ttft_ms_p50": 1648,
-   "ttft_ms_p90": 6966.2,
+   "tps": 50,
+   "tps_p90": 18,
+   "ttft_ms_p50": 2758.5,
+   "ttft_ms_p90": 9383.6,
    "provider": "ScaleDown",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:16Z"
+   "measured_at": "2026-12-21T07:31:04Z"
   },
   "recursive/flint-v1.1:free": {
-   "tps": 21,
-   "tps_p90": 12,
-   "ttft_ms_p50": 1130,
-   "ttft_ms_p90": 4398.6,
+   "tps": 18,
+   "tps_p90": 11,
+   "ttft_ms_p50": 1200.5,
+   "ttft_ms_p90": 5135.9,
    "provider": "Recursive",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:17Z"
+   "measured_at": "2026-12-21T07:31:05Z"
   },
   "scaledown/toolcall:free": {
-   "tps": 63,
-   "tps_p90": 13,
-   "ttft_ms_p50": 2234,
-   "ttft_ms_p90": 24944.4,
+   "tps": 33,
+   "tps_p90": 9,
+   "ttft_ms_p50": 4571.5,
+   "ttft_ms_p90": 24062.0,
    "provider": "ScaleDown",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:17Z"
+   "measured_at": "2026-12-21T07:31:06Z"
   },
   "liquid/lfm-3-1.7b:free": {
-   "tps": 180,
-   "tps_p90": 76,
-   "ttft_ms_p50": 383,
-   "ttft_ms_p90": 1615,
+   "tps": 101,
+   "tps_p90": 32,
+   "ttft_ms_p50": 564,
+   "ttft_ms_p90": 2867,
    "provider": "Liquid",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:18Z"
+   "measured_at": "2026-12-21T07:31:06Z"
   },
   "nvidia/nemotron-3.5-super-vl:free": {
-   "tps": 64,
-   "tps_p90": 34,
-   "ttft_ms_p50": 1163,
-   "ttft_ms_p90": 3340.9,
+   "tps": 61,
+   "tps_p90": 33,
+   "ttft_ms_p50": 1144,
+   "ttft_ms_p90": 3239.2,
    "provider": "Nvidia",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:18Z"
+   "measured_at": "2026-12-21T07:31:06Z"
   },
   "z-ai/glm-5.3:free": {
-   "tps": 9,
-   "tps_p90": 2,
-   "ttft_ms_p50": 36134,
-   "ttft_ms_p90": 45827.8,
+   "tps": 50,
+   "tps_p90": 44,
+   "ttft_ms_p50": 727,
+   "ttft_ms_p90": 1881.9,
    "provider": "Decart",
-   "uptime_30m": 100,
+   "uptime_30m": 80,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:19Z"
+   "measured_at": "2026-12-21T07:31:07Z"
   },
   "nvidia/nemotron-3.5-lightning:free": {
-   "tps": 93,
-   "tps_p90": 42,
-   "ttft_ms_p50": 606.5,
-   "ttft_ms_p90": 1908.6,
+   "tps": 68,
+   "tps_p90": 32,
+   "ttft_ms_p50": 684,
+   "ttft_ms_p90": 2117.9,
    "provider": "Nvidia",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:19Z"
+   "measured_at": "2026-12-21T07:31:07Z"
   },
   "nvidia/nemotron-3-ultra-550b-a55b:free": {
    "tps": 32,
@@ -103,1315 +103,58 @@
    "measured_at": "2026-12-18T07:31:20Z"
   },
   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-   "tps": 80,
-   "tps_p90": 41,
-   "ttft_ms_p50": 658.5,
-   "ttft_ms_p90": 1976.8,
+   "tps": 65,
+   "tps_p90": 37,
+   "ttft_ms_p50": 519,
+   "ttft_ms_p90": 1662.8,
    "provider": "Nvidia",
-   "uptime_30m": 100,
+   "uptime_30m": null,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:20Z"
+   "measured_at": "2026-12-21T07:31:08Z"
   },
   "google/gemma-4-26b-a4b-it:free": {
-   "tps": 39,
-   "tps_p90": 20.4,
-   "ttft_ms_p50": 1050,
-   "ttft_ms_p90": 6040.4,
+   "tps": 43,
+   "tps_p90": 23.7,
+   "ttft_ms_p50": 1151,
+   "ttft_ms_p90": 15365,
    "provider": "Google AI Studio",
    "uptime_30m": null,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:21Z"
+   "measured_at": "2026-12-21T07:31:09Z"
   },
   "google/gemma-4-31b-it:free": {
-   "tps": 31,
-   "tps_p90": 14,
-   "ttft_ms_p50": 1252,
-   "ttft_ms_p90": 8038.2,
+   "tps": 32,
+   "tps_p90": 9,
+   "ttft_ms_p50": 1273,
+   "ttft_ms_p90": 14048,
    "provider": "Google AI Studio",
    "uptime_30m": null,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:21Z"
+   "measured_at": "2026-12-21T07:31:09Z"
   },
   "google/lyria-3-pro-preview": {
-   "tps": 17,
-   "tps_p90": 2,
-   "ttft_ms_p50": 4998,
-   "ttft_ms_p90": 10556.5,
-   "provider": "Google AI Studio",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:21Z"
-  },
-  "google/lyria-3-clip-preview": {
-   "tps": 13,
-   "tps_p90": 7.2,
-   "ttft_ms_p50": 2173,
-   "ttft_ms_p90": 2889.4,
+   "tps": 7,
+   "tps_p90": 6.2,
+   "ttft_ms_p50": 5037,
+   "ttft_ms_p90": 7700.1,
    "provider": "Google AI Studio",
    "uptime_30m": null,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-18T07:31:22Z"
+   "measured_at": "2026-12-21T07:31:09Z"
   },
-  "__llmbench": {
-   "type": "provider-summary",
-   "providers": {
-    "claude-haiku-5.5": {
-     "provider": "anthropic",
-     "tps": 45.9,
-     "tps_min": 45.9,
-     "tps_max": 45.9,
-     "ttft_ms": 850.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "claude-sonnet-5.5": {
-     "provider": "anthropic",
-     "tps": 40.0,
-     "tps_min": 39.0,
-     "tps_max": 41.0,
-     "ttft_ms": 610.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "claude-sonnet-5": {
-     "provider": "anthropic",
-     "tps": 26.0,
-     "tps_min": 26.0,
-     "tps_max": 26.0,
-     "ttft_ms": 890.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "claude-opus-4.5": {
-     "provider": "anthropic",
-     "tps": 24.8,
-     "tps_min": 24.8,
-     "tps_max": 24.8,
-     "ttft_ms": 1330.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "claude-opus-4.7": {
-     "provider": "anthropic",
-     "tps": 23.8,
-     "tps_min": 22.0,
-     "tps_max": 25.5,
-     "ttft_ms": 710.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "claude-sonnet-4.6": {
-     "provider": "anthropic",
-     "tps": 23.8,
-     "tps_min": 23.8,
-     "tps_max": 23.8,
-     "ttft_ms": 1040.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "claude-opus-4.8": {
-     "provider": "anthropic",
-     "tps": 22.4,
-     "tps_min": 22.4,
-     "tps_max": 22.4,
-     "ttft_ms": 860.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "claude-haiku-4.5": {
-     "provider": "bedrock",
-     "tps": 70.3,
-     "tps_min": 11.4,
-     "tps_max": 91.1,
-     "ttft_ms": 530.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "claude-opus-4.6": {
-     "provider": "anthropic",
-     "tps": 21.6,
-     "tps_min": 21.6,
-     "tps_max": 21.6,
-     "ttft_ms": 1360.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:17Z"
-    },
-    "llama-4-maverick": {
-     "provider": "bedrock",
-     "tps": 102.0,
-     "tps_min": 9.54,
-     "tps_max": 127.0,
-     "ttft_ms": 320.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "llama-4-scout": {
-     "provider": "deepinfra",
-     "tps": 35.2,
-     "tps_min": 21.8,
-     "tps_max": 62.5,
-     "ttft_ms": 1060.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "llama-3.1-8b-instruct": {
-     "provider": "groq",
-     "tps": 129.0,
-     "tps_min": 120.0,
-     "tps_max": 138.0,
-     "ttft_ms": 360.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "llama-3.3-70b-instruct": {
-     "provider": "groq",
-     "tps": 76.7,
-     "tps_min": 50.5,
-     "tps_max": 102.0,
-     "ttft_ms": 630.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "mistral-7b": {
-     "provider": "bedrock",
-     "tps": 81.2,
-     "tps_min": 53.8,
-     "tps_max": 86.6,
-     "ttft_ms": 200.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "llama-3-8b": {
-     "provider": "bedrock",
-     "tps": 77.8,
-     "tps_min": 23.9,
-     "tps_max": 82.9,
-     "ttft_ms": 230.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "mixtral-8x7b": {
-     "provider": "bedrock",
-     "tps": 73.8,
-     "tps_min": 34.1,
-     "tps_max": 79.0,
-     "ttft_ms": 220.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "nova-micro-1.0": {
-     "provider": "bedrock",
-     "tps": 66.4,
-     "tps_min": 56.6,
-     "tps_max": 73.0,
-     "ttft_ms": 670.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "llama-3.1-70b-instruct": {
-     "provider": "bedrock",
-     "tps": 60.3,
-     "tps_min": 29.5,
-     "tps_max": 70.4,
-     "ttft_ms": 440.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "nova-pro-1.0": {
-     "provider": "bedrock",
-     "tps": 60.2,
-     "tps_min": 49.2,
-     "tps_max": 70.8,
-     "ttft_ms": 680.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "nova-lite-1.0": {
-     "provider": "bedrock",
-     "tps": 58.1,
-     "tps_min": 46.3,
-     "tps_max": 66.4,
-     "ttft_ms": 690.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "mistral-small": {
-     "provider": "bedrock",
-     "tps": 56.4,
-     "tps_min": 42.1,
-     "tps_max": 59.4,
-     "ttft_ms": 220.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "nova-2-lite": {
-     "provider": "bedrock",
-     "tps": 53.2,
-     "tps_min": 45.6,
-     "tps_max": 57.2,
-     "ttft_ms": 770.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "palmyra-x5": {
-     "provider": "bedrock",
-     "tps": 44.1,
-     "tps_min": 38.4,
-     "tps_max": 46.9,
-     "ttft_ms": 680.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "pixtral-large-2502": {
-     "provider": "bedrock",
-     "tps": 41.9,
-     "tps_min": 38.8,
-     "tps_max": 45.4,
-     "ttft_ms": 740.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "mistral-large": {
-     "provider": "bedrock",
-     "tps": 41.3,
-     "tps_min": 8.91,
-     "tps_max": 45.4,
-     "ttft_ms": 290.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "llama-3-70b": {
-     "provider": "bedrock",
-     "tps": 38.9,
-     "tps_min": 15.5,
-     "tps_max": 41.5,
-     "ttft_ms": 270.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "claude-sonnet-4.5": {
-     "provider": "bedrock",
-     "tps": 25.5,
-     "tps_min": 24.2,
-     "tps_max": 28.5,
-     "ttft_ms": 1320.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "claude-opus-4.1": {
-     "provider": "bedrock",
-     "tps": 9.0,
-     "tps_min": 1.97,
-     "tps_max": 15.0,
-     "ttft_ms": 3760.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "grok-4.7": {
-     "provider": "bedrock",
-     "tps": 1.11,
-     "tps_min": 1.11,
-     "tps_max": 1.11,
-     "ttft_ms": 57600.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:18Z"
-    },
-    "gpt-oss-120b": {
-     "provider": "groq",
-     "tps": 95.0,
-     "tps_min": 25.9,
-     "tps_max": 123.0,
-     "ttft_ms": 580.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "nemotron-3.5-super-vl": {
-     "provider": "together",
-     "tps": 114.0,
-     "tps_min": 87.3,
-     "tps_max": 128.0,
-     "ttft_ms": 390.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "nemotron-3.5-lightning": {
-     "provider": "fireworks",
-     "tps": 99.6,
-     "tps_min": 91.1,
-     "tps_max": 108.0,
-     "ttft_ms": 490.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "qwen3-next-80b-a3b-instruct": {
-     "provider": "deepinfra",
-     "tps": 72.8,
-     "tps_min": 61.8,
-     "tps_max": 83.3,
-     "ttft_ms": 580.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v4-flash-0731": {
-     "provider": "deepinfra",
-     "tps": 62.5,
-     "tps_min": 62.5,
-     "tps_max": 62.5,
-     "ttft_ms": 600.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "muse-glimmer-30b": {
-     "provider": "together",
-     "tps": 47.0,
-     "tps_min": 45.0,
-     "tps_max": 49.9,
-     "ttft_ms": 760.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "gemma-4-26b-a4b": {
-     "provider": "deepinfra",
-     "tps": 60.8,
-     "tps_min": 60.8,
-     "tps_max": 60.8,
-     "ttft_ms": 590.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "daisyrose-27b": {
-     "provider": "deepinfra",
-     "tps": 55.8,
-     "tps_min": 3.02,
-     "tps_max": 76.2,
-     "ttft_ms": 1140.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3.5-35b-a3b": {
-     "provider": "deepinfra",
-     "tps": 55.4,
-     "tps_min": 55.4,
-     "tps_max": 55.4,
-     "ttft_ms": 800.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "lingsante-3.1-air-vl": {
-     "provider": "deepinfra",
-     "tps": 54.2,
-     "tps_min": 27.9,
-     "tps_max": 81.8,
-     "ttft_ms": 670.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "inkling-small": {
-     "provider": "deepinfra",
-     "tps": 54.1,
-     "tps_min": 30.0,
-     "tps_max": 76.1,
-     "ttft_ms": 760.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v4-flash-0423": {
-     "provider": "deepinfra",
-     "tps": 52.4,
-     "tps_min": 13.7,
-     "tps_max": 87.3,
-     "ttft_ms": 950.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "ling-3.0-flash": {
-     "provider": "deepinfra",
-     "tps": 51.7,
-     "tps_min": 51.7,
-     "tps_max": 51.7,
-     "ttft_ms": 650.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "nemotron-3-super": {
-     "provider": "deepinfra",
-     "tps": 47.9,
-     "tps_min": 41.2,
-     "tps_max": 55.9,
-     "ttft_ms": 860.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen4-35b-a3b": {
-     "provider": "deepinfra",
-     "tps": 46.8,
-     "tps_min": 32.9,
-     "tps_max": 63.2,
-     "ttft_ms": 620.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3.6-27b": {
-     "provider": "deepinfra",
-     "tps": 43.8,
-     "tps_min": 30.8,
-     "tps_max": 52.6,
-     "ttft_ms": 720.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "phi-4": {
-     "provider": "deepinfra",
-     "tps": 43.1,
-     "tps_min": 26.6,
-     "tps_max": 59.6,
-     "ttft_ms": 930.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "mistral-small-3": {
-     "provider": "deepinfra",
-     "tps": 43.1,
-     "tps_min": 24.2,
-     "tps_max": 64.7,
-     "ttft_ms": 1030.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3.6-35b-a3b": {
-     "provider": "deepinfra",
-     "tps": 42.2,
-     "tps_min": 16.7,
-     "tps_max": 82.8,
-     "ttft_ms": 750.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "gemma-3-4b": {
-     "provider": "deepinfra",
-     "tps": 42.1,
-     "tps_min": 31.2,
-     "tps_max": 53.0,
-     "ttft_ms": 940.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "inkling-2-mini": {
-     "provider": "deepinfra",
-     "tps": 41.3,
-     "tps_min": 41.3,
-     "tps_max": 41.3,
-     "ttft_ms": 1060.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3.5-27b": {
-     "provider": "deepinfra",
-     "tps": 39.6,
-     "tps_min": 30.2,
-     "tps_max": 47.0,
-     "ttft_ms": 790.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "gpt-oss-20b": {
-     "provider": "deepinfra",
-     "tps": 38.9,
-     "tps_min": 25.1,
-     "tps_max": 49.7,
-     "ttft_ms": 1360.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v4.1-flash": {
-     "provider": "together",
-     "tps": 86.2,
-     "tps_min": 12.1,
-     "tps_max": 125.0,
-     "ttft_ms": 590.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "qwen3-30b-a3b": {
-     "provider": "deepinfra",
-     "tps": 37.8,
-     "tps_min": 18.9,
-     "tps_max": 52.8,
-     "ttft_ms": 1320.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "gemma-3-12b": {
-     "provider": "deepinfra",
-     "tps": 37.0,
-     "tps_min": 28.7,
-     "tps_max": 45.7,
-     "ttft_ms": 650.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3.5-397b-a17b": {
-     "provider": "deepinfra",
-     "tps": 36.5,
-     "tps_min": 36.5,
-     "tps_max": 36.5,
-     "ttft_ms": 630.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "glm-5.3": {
-     "provider": "together",
-     "tps": 55.9,
-     "tps_min": 43.4,
-     "tps_max": 63.3,
-     "ttft_ms": 670.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "mistral-small-3.2-24b": {
-     "provider": "deepinfra",
-     "tps": 35.3,
-     "tps_min": 18.0,
-     "tps_max": 57.3,
-     "ttft_ms": 810.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "glm-5.2": {
-     "provider": "together",
-     "tps": 72.2,
-     "tps_min": 32.6,
-     "tps_max": 91.7,
-     "ttft_ms": 700.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "mistral-nemo": {
-     "provider": "deepinfra",
-     "tps": 33.3,
-     "tps_min": 18.4,
-     "tps_max": 48.3,
-     "ttft_ms": 1880.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3.8-27b": {
-     "provider": "deepinfra",
-     "tps": 32.9,
-     "tps_min": 26.3,
-     "tps_max": 44.9,
-     "ttft_ms": 620.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3-vl-30b-a3b-instruct": {
-     "provider": "deepinfra",
-     "tps": 32.5,
-     "tps_min": 25.7,
-     "tps_max": 44.7,
-     "ttft_ms": 700.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "mimo-v2.6-flash": {
-     "provider": "deepinfra",
-     "tps": 30.7,
-     "tps_min": 30.7,
-     "tps_max": 30.7,
-     "ttft_ms": 640.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v3.1": {
-     "provider": "deepinfra",
-     "tps": 30.0,
-     "tps_min": 10.8,
-     "tps_max": 49.3,
-     "ttft_ms": 910.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "hy4": {
-     "provider": "together",
-     "tps": 59.0,
-     "tps_min": 59.0,
-     "tps_max": 59.0,
-     "ttft_ms": 340.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "qwen3-32b": {
-     "provider": "deepinfra",
-     "tps": 28.0,
-     "tps_min": 12.9,
-     "tps_max": 52.9,
-     "ttft_ms": 980.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "glm-4.6": {
-     "provider": "deepinfra",
-     "tps": 28.0,
-     "tps_min": 5.85,
-     "tps_max": 47.1,
-     "ttft_ms": 3330.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3-14b": {
-     "provider": "deepinfra",
-     "tps": 27.8,
-     "tps_min": 12.4,
-     "tps_max": 38.8,
-     "ttft_ms": 790.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "gemma-4-31b": {
-     "provider": "deepinfra",
-     "tps": 27.0,
-     "tps_min": 21.0,
-     "tps_max": 33.0,
-     "ttft_ms": 620.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3.5-9b": {
-     "provider": "deepinfra",
-     "tps": 26.7,
-     "tps_min": 13.4,
-     "tps_max": 40.0,
-     "ttft_ms": 640.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v4-pro-0423": {
-     "provider": "deepinfra",
-     "tps": 24.2,
-     "tps_min": 24.2,
-     "tps_max": 24.2,
-     "ttft_ms": 800.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "hy4-flash": {
-     "provider": "fireworks",
-     "tps": 51.1,
-     "tps_min": 44.4,
-     "tps_max": 56.7,
-     "ttft_ms": 670.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "glm-4.7": {
-     "provider": "deepinfra",
-     "tps": 22.4,
-     "tps_min": 8.5,
-     "tps_max": 36.9,
-     "ttft_ms": 1920.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v4-pro-0813": {
-     "provider": "deepinfra",
-     "tps": 22.2,
-     "tps_min": 15.0,
-     "tps_max": 33.1,
-     "ttft_ms": 1410.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3-235b-a22b-instruct-2507": {
-     "provider": "deepinfra",
-     "tps": 21.8,
-     "tps_min": 6.63,
-     "tps_max": 42.5,
-     "ttft_ms": 780.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "gemma-3-27b": {
-     "provider": "deepinfra",
-     "tps": 21.6,
-     "tps_min": 14.6,
-     "tps_max": 29.1,
-     "ttft_ms": 1420.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen2.5-72b-instruct": {
-     "provider": "deepinfra",
-     "tps": 19.1,
-     "tps_min": 3.35,
-     "tps_max": 26.1,
-     "ttft_ms": 4790.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "kimi-k2.6": {
-     "provider": "deepinfra",
-     "tps": 17.7,
-     "tps_min": 8.55,
-     "tps_max": 50.0,
-     "ttft_ms": 960.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3-vl-235b-a22b-instruct": {
-     "provider": "deepinfra",
-     "tps": 17.0,
-     "tps_min": 9.11,
-     "tps_max": 23.4,
-     "ttft_ms": 1230.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v3": {
-     "provider": "deepinfra",
-     "tps": 14.2,
-     "tps_min": 3.74,
-     "tps_max": 26.0,
-     "ttft_ms": 2000.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "qwen3-coder-480b-a35b": {
-     "provider": "deepinfra",
-     "tps": 10.1,
-     "tps_min": 2.83,
-     "tps_max": 20.6,
-     "ttft_ms": 5790.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "muse-glimmer-1.5": {
-     "provider": "deepinfra",
-     "tps": 9.57,
-     "tps_min": 9.57,
-     "tps_max": 9.57,
-     "ttft_ms": 4290.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v3.2": {
-     "provider": "deepinfra",
-     "tps": 8.13,
-     "tps_min": 8.13,
-     "tps_max": 8.13,
-     "ttft_ms": 2810.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "r1-0528": {
-     "provider": "deepinfra",
-     "tps": 6.26,
-     "tps_min": 4.46,
-     "tps_max": 8.06,
-     "ttft_ms": 10100.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "llama-guard-4-12b": {
-     "provider": "deepinfra",
-     "tps": 4.87,
-     "tps_min": 2.04,
-     "tps_max": 6.39,
-     "ttft_ms": 730.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:19Z"
-    },
-    "deepseek-v4.1-flash-1017": {
-     "provider": "fireworks",
-     "tps": 93.9,
-     "tps_min": 50.4,
-     "tps_max": 121.0,
-     "ttft_ms": 580.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "deepseek-v4.1-flash-1214": {
-     "provider": "fireworks",
-     "tps": 89.5,
-     "tps_min": 9.34,
-     "tps_max": 119.0,
-     "ttft_ms": 1180.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "nemotron-3-ultra": {
-     "provider": "fireworks",
-     "tps": 68.2,
-     "tps_min": 66.2,
-     "tps_max": 70.2,
-     "ttft_ms": 570.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "muse-spark-open": {
-     "provider": "together",
-     "tps": 123.0,
-     "tps_min": 123.0,
-     "tps_max": 123.0,
-     "ttft_ms": 210.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "qwen3.8-2.4t-a95b": {
-     "provider": "fireworks",
-     "tps": 25.4,
-     "tps_min": 13.1,
-     "tps_max": 37.7,
-     "ttft_ms": 2880.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "minimax-m4": {
-     "provider": "fireworks",
-     "tps": 25.2,
-     "tps_min": 25.2,
-     "tps_max": 25.2,
-     "ttft_ms": 2220.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "nano-banana-2-lite-(gemini-3.1-flash-lite-image)": {
-     "provider": "google",
-     "tps": 106.0,
-     "tps_min": 104.0,
-     "tps_max": 108.0,
-     "ttft_ms": 730.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.5-flash-lite": {
-     "provider": "google",
-     "tps": 92.5,
-     "tps_min": 72.3,
-     "tps_max": 112.0,
-     "ttft_ms": 500.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-2.5-flash-lite": {
-     "provider": "google",
-     "tps": 82.6,
-     "tps_min": 76.2,
-     "tps_max": 93.7,
-     "ttft_ms": 530.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "nano-banana-2-(gemini-3.1-flash-image)": {
-     "provider": "google",
-     "tps": 80.2,
-     "tps_min": 60.7,
-     "tps_max": 99.5,
-     "ttft_ms": 900.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.1-flash-lite-preview": {
-     "provider": "google",
-     "tps": 73.8,
-     "tps_min": 66.3,
-     "tps_max": 82.4,
-     "ttft_ms": 690.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "nano-banana-2-(gemini-3.1-flash-image-preview)": {
-     "provider": "google",
-     "tps": 69.3,
-     "tps_min": 51.1,
-     "tps_max": 102.0,
-     "ttft_ms": 960.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.1-flash-lite": {
-     "provider": "google",
-     "tps": 65.0,
-     "tps_min": 59.0,
-     "tps_max": 75.3,
-     "ttft_ms": 800.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.6-flash": {
-     "provider": "google",
-     "tps": 63.9,
-     "tps_min": 46.1,
-     "tps_max": 86.3,
-     "ttft_ms": 630.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.5-flash": {
-     "provider": "google",
-     "tps": 59.5,
-     "tps_min": 47.3,
-     "tps_max": 76.2,
-     "ttft_ms": 640.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-helium": {
-     "provider": "google",
-     "tps": 49.8,
-     "tps_min": 21.0,
-     "tps_max": 67.8,
-     "ttft_ms": 1300.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3-flash-preview": {
-     "provider": "google",
-     "tps": 45.5,
-     "tps_min": 39.2,
-     "tps_max": 53.8,
-     "ttft_ms": 1060.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "lyria-3-clip-preview": {
-     "provider": "google",
-     "tps": 38.2,
-     "tps_min": 29.4,
-     "tps_max": 43.3,
-     "ttft_ms": 3890.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.8-flash": {
-     "provider": "google",
-     "tps": 34.9,
-     "tps_min": 27.8,
-     "tps_max": 39.3,
-     "ttft_ms": 1400.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.7-flash": {
-     "provider": "google",
-     "tps": 33.3,
-     "tps_min": 28.3,
-     "tps_max": 43.5,
-     "ttft_ms": 1590.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "nano-banana-(gemini-2.5-flash-image)": {
-     "provider": "google",
-     "tps": 28.1,
-     "tps_min": 5.54,
-     "tps_max": 49.9,
-     "ttft_ms": 800.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-4-hydrogen": {
-     "provider": "google",
-     "tps": 21.3,
-     "tps_min": 14.3,
-     "tps_max": 28.7,
-     "ttft_ms": 3090.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-4-argon": {
-     "provider": "google",
-     "tps": 17.2,
-     "tps_min": 17.2,
-     "tps_max": 17.2,
-     "ttft_ms": 2300.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-4-carbon": {
-     "provider": "google",
-     "tps": 15.0,
-     "tps_min": 1.37,
-     "tps_max": 30.7,
-     "ttft_ms": 6270.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.1-pro-preview-custom-tools": {
-     "provider": "google",
-     "tps": 2.42,
-     "tps_min": 2.09,
-     "tps_max": 2.8,
-     "ttft_ms": 6060.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gemini-3.1-pro-preview": {
-     "provider": "google",
-     "tps": 2.18,
-     "tps_min": 1.55,
-     "tps_max": 3.05,
-     "ttft_ms": 6060.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:20Z"
-    },
-    "gpt-oss-safeguard-20b": {
-     "provider": "groq",
-     "tps": 83.1,
-     "tps_min": 68.0,
-     "tps_max": 121.0,
-     "ttft_ms": 730.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "minimax-m2.7": {
-     "provider": "groq",
-     "tps": 48.4,
-     "tps_min": 14.3,
-     "tps_max": 78.2,
-     "ttft_ms": 2030.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-6.2-sol-pro": {
-     "provider": "openai",
-     "tps": 28.2,
-     "tps_min": 18.3,
-     "tps_max": 38.5,
-     "ttft_ms": 18500.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-6.2-sol": {
-     "provider": "openai",
-     "tps": 22.5,
-     "tps_min": 16.9,
-     "tps_max": 34.1,
-     "ttft_ms": 880.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-6.3-astra": {
-     "provider": "openai",
-     "tps": 20.3,
-     "tps_min": 20.3,
-     "tps_max": 20.3,
-     "ttft_ms": 1240.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-6.2-astra": {
-     "provider": "openai",
-     "tps": 14.3,
-     "tps_min": 13.1,
-     "tps_max": 15.6,
-     "ttft_ms": 1390.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-6.2-astra-pro": {
-     "provider": "openai",
-     "tps": 14.2,
-     "tps_min": 14.2,
-     "tps_max": 14.2,
-     "ttft_ms": 8490.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-6.1-sol": {
-     "provider": "openai",
-     "tps": 13.8,
-     "tps_min": 13.8,
-     "tps_max": 13.8,
-     "ttft_ms": 3440.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-6-astra-pro": {
-     "provider": "openai",
-     "tps": 13.2,
-     "tps_min": 6.02,
-     "tps_max": 17.7,
-     "ttft_ms": 8510.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "gpt-5.2-pro": {
-     "provider": "openai",
-     "tps": 1.46,
-     "tps_min": 1.46,
-     "tps_max": 1.46,
-     "ttft_ms": 10200.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:21Z"
-    },
-    "glimpse": {
-     "provider": "together",
-     "tps": 75.4,
-     "tps_min": 69.7,
-     "tps_max": 82.1,
-     "ttft_ms": 530.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "inkling": {
-     "provider": "together",
-     "tps": 69.4,
-     "tps_min": 69.4,
-     "tps_max": 69.4,
-     "ttft_ms": 530.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "step-5": {
-     "provider": "together",
-     "tps": 56.8,
-     "tps_min": 20.7,
-     "tps_max": 93.5,
-     "ttft_ms": 950.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "kimi-k3": {
-     "provider": "together",
-     "tps": 51.7,
-     "tps_min": 51.7,
-     "tps_max": 51.7,
-     "ttft_ms": 990.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    },
-    "ripple-65b-preview": {
-     "provider": "together",
-     "tps": 7.92,
-     "tps_min": 7.92,
-     "tps_max": 7.92,
-     "ttft_ms": 7970.0,
-     "source": "llm-benchmarks-provider",
-     "measured_at": "2026-12-21T05:53:23Z"
-    }
-   }
-  },
-  "meta/muse-ember-1.1:free": {
-   "tps": 151,
-   "tps_p90": 91.1,
-   "ttft_ms_p50": 2508,
-   "ttft_ms_p90": 7274.4,
-   "provider": "Meta",
+  "google/lyria-3-clip-preview": {
+   "tps": 9,
+   "tps_p90": 6.8,
+   "ttft_ms_p50": 2223.5,
+   "ttft_ms_p90": 2521.9,
+   "provider": "Google AI Studio",
    "uptime_30m": 100,
    "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-15T07:31:25Z"
-  },
-  "particle-ai/particle-1:free": {
-   "tps": 34,
-   "tps_p90": 14,
-   "ttft_ms_p50": 6253.5,
-   "ttft_ms_p90": 8660.8,
-   "provider": "Particle AI",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-07T07:30:23Z"
-  },
-  "stealth/tinsel-alpha": {
-   "tps": 31,
-   "tps_p90": 9,
-   "ttft_ms_p50": 6979.5,
-   "ttft_ms_p90": 41309.1,
-   "provider": "Stealth",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-07T07:30:21Z"
-  },
-  "baidu/ernie-5.5-flash-preview:free": {
-   "tps": 90,
-   "tps_p90": 28,
-   "ttft_ms_p50": 1885,
-   "ttft_ms_p90": 4410.4,
-   "provider": "Baidu",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-04T07:31:08Z"
-  },
-  "recursive/flint-v1.0:free": {
-   "tps": 27,
-   "tps_p90": 17,
-   "ttft_ms_p50": 1321.5,
-   "ttft_ms_p90": 3380.9,
-   "provider": "Recursive",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-12-01T07:31:08Z"
-  },
-  "inclusionai/ling-3.2-flash:free": {
-   "tps": 80,
-   "tps_p90": 19,
-   "ttft_ms_p50": 1451,
-   "ttft_ms_p90": 9664,
-   "provider": "Ant Digital",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-11-26T07:33:39Z"
-  },
-  "dots-studio/dots-3-note-preview:free": {
-   "tps": 53,
-   "tps_p90": 24,
-   "ttft_ms_p50": 1595,
-   "ttft_ms_p90": 3897.8,
-   "provider": "AtlasCloud",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-11-23T07:32:35Z"
-  },
-  "allam-2-7b": {
-   "tps": 436.94,
-   "ttft_ms_p50": 177.7,
-   "samples": 3,
-   "provider": "groq",
-   "source": "own-streaming-measurement",
-   "measured_at": "2026-11-23T07:34:14Z"
-  },
-  "cohere/north-mini-code:free": {
-   "tps": 125.5,
-   "tps_p90": 45,
-   "ttft_ms_p50": 557.5,
-   "ttft_ms_p90": 2164.7,
-   "provider": "Cohere",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-11-13T07:31:43Z"
-  },
-  "thinkingmachines/inkling-2-small:free": {
-   "tps": 89,
-   "tps_p90": 35,
-   "ttft_ms_p50": 1631,
-   "ttft_ms_p90": 4472.6,
-   "provider": "Thinking Machines",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-11-13T07:31:40Z"
-  },
-  "apodex/apodex-1.1-mini:free": {
-   "tps": 106,
-   "tps_p90": 39,
-   "ttft_ms_p50": 1244.5,
-   "ttft_ms_p90": 3117.2,
-   "provider": "Novita",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-11-13T07:31:41Z"
-  },
-  "liquid/lfm-2.5-2.6b:free": {
-   "tps": 227,
-   "tps_p90": 59,
-   "ttft_ms_p50": 339.5,
-   "ttft_ms_p90": 1858,
-   "provider": "Liquid",
-   "uptime_30m": 100,
-   "source": "openrouter-endpoints-api",
-   "measured_at": "2026-11-13T07:31:42Z"
+   "measured_at": "2026-12-21T07:31:10Z"
   },
   "__aa": {
    "type": "aa-intelligence",
-   "fetched_at": "2026-12-18T07:31:40Z",
+   "fetched_at": "2026-12-21T07:31:30Z",
    "models": {
     "glm-4-5v": {
      "intelligence_index": 6.8,
@@ -1479,7 +222,7 @@
      "price_1m_blended": 4.0
     },
     "minimax-m4": {
-     "intelligence_index": 47,
+     "intelligence_index": 43,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -1622,7 +365,7 @@
      "price_1m_blended": 0
     },
     "claude-sonnet-5-5-medium": {
-     "intelligence_index": 31,
+     "intelligence_index": 28,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -1934,7 +677,7 @@
      "price_1m_blended": 0
     },
     "gemini-4-neon-low": {
-     "intelligence_index": 44,
+     "intelligence_index": 39,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2012,7 +755,7 @@
      "price_1m_blended": 0
     },
     "claude-fable-5-2-medium": {
-     "intelligence_index": 56,
+     "intelligence_index": 54,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2025,7 +768,7 @@
      "price_1m_blended": 16.0
     },
     "ernie-5-5-flash": {
-     "intelligence_index": 31,
+     "intelligence_index": 29,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2038,7 +781,7 @@
      "price_1m_blended": 0.4925
     },
     "gpt-6-3-astra-low": {
-     "intelligence_index": 43,
+     "intelligence_index": 39,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2051,7 +794,7 @@
      "price_1m_blended": 16.0
     },
     "gpt-6-1-terra-non-reasoning": {
-     "intelligence_index": 30,
+     "intelligence_index": 28,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2064,7 +807,7 @@
      "price_1m_blended": 2.0
     },
     "gemini-4-carbon-medium": {
-     "intelligence_index": 58,
+     "intelligence_index": 53,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2100,7 +843,7 @@
      "aime_25": null,
      "tps": 137,
      "ttft_s": 3.27,
-     "price_1m_blended": 1.7625
+     "price_1m_blended": 2.15
     },
     "kimi-k2-6": {
      "intelligence_index": 45.1,
@@ -2428,7 +1171,7 @@
      "price_1m_blended": 0
     },
     "step-5": {
-     "intelligence_index": 40,
+     "intelligence_index": 36,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2493,7 +1236,7 @@
      "price_1m_blended": 0
     },
     "glm-5-3-flash": {
-     "intelligence_index": 28,
+     "intelligence_index": 26,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2506,7 +1249,7 @@
      "price_1m_blended": 0.2375
     },
     "gpt-6-luna-xhigh": {
-     "intelligence_index": 23,
+     "intelligence_index": 21,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2584,7 +1327,7 @@
      "price_1m_blended": 3.0
     },
     "gpt-6-3-astra": {
-     "intelligence_index": 64,
+     "intelligence_index": 61,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2766,7 +1509,7 @@
      "price_1m_blended": 0.5
     },
     "claude-haiku-5-5-high": {
-     "intelligence_index": 30,
+     "intelligence_index": 26,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2779,7 +1522,7 @@
      "price_1m_blended": 0.2
     },
     "grok-4-7-low": {
-     "intelligence_index": 31,
+     "intelligence_index": 28,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2974,7 +1717,7 @@
      "price_1m_blended": 0.125
     },
     "mimo-v2-6-pro": {
-     "intelligence_index": 30,
+     "intelligence_index": 27,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -2987,7 +1730,7 @@
      "price_1m_blended": 0.54
     },
     "gpt-6-3-astra-xhigh": {
-     "intelligence_index": 62,
+     "intelligence_index": 59,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3026,7 +1769,7 @@
      "price_1m_blended": 3.0
     },
     "claude-sonnet-5-5-high": {
-     "intelligence_index": 41,
+     "intelligence_index": 38,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3091,7 +1834,7 @@
      "price_1m_blended": 3.4375
     },
     "grok-4-7-high": {
-     "intelligence_index": 35,
+     "intelligence_index": 33,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3143,7 +1886,7 @@
      "price_1m_blended": 1.0499999999999998
     },
     "gpt-6-2-sol-xhigh": {
-     "intelligence_index": 56,
+     "intelligence_index": 52,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3208,7 +1951,7 @@
      "price_1m_blended": 0.095
     },
     "glm-5-4-low": {
-     "intelligence_index": 31,
+     "intelligence_index": 27,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3272,8 +2015,21 @@
      "ttft_s": 0.31,
      "price_1m_blended": 0.2
     },
+    "kimi-k3-1-pro-high": {
+     "intelligence_index": null,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
+     "price_1m_blended": 4.0
+    },
     "gemini-4-neon-medium": {
-     "intelligence_index": 55,
+     "intelligence_index": 51,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3375,6 +2131,19 @@
      "tps": 55,
      "ttft_s": 1.18,
      "price_1m_blended": 0.15500000000000003
+    },
+    "gemini-helium-high": {
+     "intelligence_index": 50,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
+     "price_1m_blended": 3.0
     },
     "o3-mini": {
      "intelligence_index": 19.2,
@@ -3481,7 +2250,7 @@
      "price_1m_blended": 20.0
     },
     "claude-opus-5-5": {
-     "intelligence_index": 59,
+     "intelligence_index": 55,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3767,7 +2536,7 @@
      "price_1m_blended": 2.0
     },
     "gpt-6-luna-medium": {
-     "intelligence_index": 18,
+     "intelligence_index": 16,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -3819,7 +2588,7 @@
      "price_1m_blended": 0
     },
     "muse-wonder-high": {
-     "intelligence_index": 41,
+     "intelligence_index": 36,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -4157,7 +2926,7 @@
      "price_1m_blended": 0.135
     },
     "claude-haiku-5-5-xhigh": {
-     "intelligence_index": 35,
+     "intelligence_index": 31,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -4209,7 +2978,7 @@
      "price_1m_blended": 0.45
     },
     "claude-haiku-5-5-low": {
-     "intelligence_index": 19,
+     "intelligence_index": 17,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -4339,7 +3108,7 @@
      "price_1m_blended": 0.36
     },
     "claude-opus-5-5-low": {
-     "intelligence_index": 35,
+     "intelligence_index": 32,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -4391,7 +3160,7 @@
      "price_1m_blended": 0
     },
     "mistral-5-0-flash": {
-     "intelligence_index": 40,
+     "intelligence_index": 37,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -4585,6 +3354,19 @@
      "ttft_s": 1.64,
      "price_1m_blended": 5.625
     },
+    "gemini-helium-low": {
+     "intelligence_index": 25,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
+     "price_1m_blended": 3.0
+    },
     "gpt-5-2": {
      "intelligence_index": 43.3,
      "coding_index": null,
@@ -4755,7 +3537,7 @@
      "price_1m_blended": 0
     },
     "mistral-5-0-nano": {
-     "intelligence_index": 36,
+     "intelligence_index": 33,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -5093,7 +3875,7 @@
      "price_1m_blended": 16.0
     },
     "claude-fable-5-2": {
-     "intelligence_index": 65,
+     "intelligence_index": 62,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -5106,7 +3888,7 @@
      "price_1m_blended": 16.0
     },
     "grok-4-7": {
-     "intelligence_index": 35,
+     "intelligence_index": 34,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -5782,7 +4564,7 @@
      "price_1m_blended": 1.125
     },
     "kimi-k3-1-pro": {
-     "intelligence_index": 47,
+     "intelligence_index": 43,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -5860,7 +4642,7 @@
      "price_1m_blended": 0
     },
     "reflection-beam": {
-     "intelligence_index": 18,
+     "intelligence_index": 15,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6120,7 +4902,7 @@
      "price_1m_blended": 0.275
     },
     "gpt-6-luna": {
-     "intelligence_index": 28,
+     "intelligence_index": 24,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6380,7 +5162,7 @@
      "price_1m_blended": 0.405
     },
     "gpt-6-3-astra-high": {
-     "intelligence_index": 61,
+     "intelligence_index": 58,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6432,7 +5214,7 @@
      "price_1m_blended": 0
     },
     "ling-3-2-flash": {
-     "intelligence_index": 33,
+     "intelligence_index": 29,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6458,7 +5240,7 @@
      "price_1m_blended": 0.3375
     },
     "claude-fable-5-2-xhigh": {
-     "intelligence_index": 62,
+     "intelligence_index": 59,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6536,7 +5318,7 @@
      "price_1m_blended": 0
     },
     "muse-ember-1-1": {
-     "intelligence_index": 41,
+     "intelligence_index": 37,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6639,6 +5421,19 @@
      "ttft_s": 5.56,
      "price_1m_blended": 3.0
     },
+    "muse-glimmer-1-5": {
+     "intelligence_index": 31,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
+     "price_1m_blended": null
+    },
     "muse-ember-xhigh": {
      "intelligence_index": 34,
      "coding_index": null,
@@ -6718,7 +5513,7 @@
      "price_1m_blended": 11.25
     },
     "gemini-4-neon": {
-     "intelligence_index": 62,
+     "intelligence_index": 59,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6744,7 +5539,7 @@
      "price_1m_blended": 1.125
     },
     "claude-haiku-5-5": {
-     "intelligence_index": 37,
+     "intelligence_index": 34,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6757,7 +5552,7 @@
      "price_1m_blended": 0.2
     },
     "gpt-6-luna-high": {
-     "intelligence_index": 21,
+     "intelligence_index": 19,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -6887,7 +5682,7 @@
      "price_1m_blended": 0
     },
     "deepseek-v4-1-flash": {
-     "intelligence_index": 41,
+     "intelligence_index": 38,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -7017,7 +5812,7 @@
      "price_1m_blended": 0
     },
     "gpt-6-2-sol-medium": {
-     "intelligence_index": 52,
+     "intelligence_index": 48,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -7225,7 +6020,7 @@
      "price_1m_blended": 0.4625
     },
     "gemini-4-hydrogen-low": {
-     "intelligence_index": 27,
+     "intelligence_index": 22,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -7342,7 +6137,7 @@
      "price_1m_blended": null
     },
     "gpt-6-3-astra-medium": {
-     "intelligence_index": 57,
+     "intelligence_index": 54,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -7550,7 +6345,7 @@
      "price_1m_blended": null
     },
     "gemini-4-carbon": {
-     "intelligence_index": 60,
+     "intelligence_index": 55,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -7666,6 +6461,19 @@
      "ttft_s": 1.14,
      "price_1m_blended": 1.9775
     },
+    "gemini-helium-medium": {
+     "intelligence_index": 40,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
+     "price_1m_blended": 3.0
+    },
     "gpt-6-sol-daybreak-blue": {
      "intelligence_index": null,
      "coding_index": null,
@@ -7758,7 +6566,7 @@
      "price_1m_blended": 0.15
     },
     "claude-sonnet-5-5-xhigh": {
-     "intelligence_index": 50,
+     "intelligence_index": 46,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -7875,7 +6683,7 @@
      "price_1m_blended": 20.0
     },
     "gemini-4-neon-high": {
-     "intelligence_index": 60,
+     "intelligence_index": 57,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -8083,7 +6891,7 @@
      "price_1m_blended": 0
     },
     "gpt-6-2-sol": {
-     "intelligence_index": 57,
+     "intelligence_index": 54,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -8278,7 +7086,7 @@
      "price_1m_blended": 0
     },
     "tencent-hy4-flash": {
-     "intelligence_index": 24,
+     "intelligence_index": 22,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -8317,7 +7125,7 @@
      "price_1m_blended": 0
     },
     "gpt-6-2-sol-low": {
-     "intelligence_index": 41,
+     "intelligence_index": 36,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -8366,6 +7174,19 @@
      "aime_25": 0.76,
      "tps": 44,
      "ttft_s": 1.02,
+     "price_1m_blended": 3.0
+    },
+    "gemini-helium-minimal": {
+     "intelligence_index": 21,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
      "price_1m_blended": 3.0
     },
     "qwen3-7-plus": {
@@ -8629,7 +7450,7 @@
      "price_1m_blended": 0.315
     },
     "claude-haiku-5-5-medium": {
-     "intelligence_index": 25,
+     "intelligence_index": 22,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -8720,7 +7541,7 @@
      "price_1m_blended": 0
     },
     "gpt-6-1-terra": {
-     "intelligence_index": 51,
+     "intelligence_index": 47,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -8759,7 +7580,7 @@
      "price_1m_blended": 11.25
     },
     "claude-sonnet-5-5": {
-     "intelligence_index": 55,
+     "intelligence_index": 52,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -8915,7 +7736,7 @@
      "price_1m_blended": 0
     },
     "gemini-4-carbon-low": {
-     "intelligence_index": 54,
+     "intelligence_index": 50,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -9175,7 +7996,7 @@
      "price_1m_blended": 0.0
     },
     "claude-sonnet-5-5-low": {
-     "intelligence_index": 26,
+     "intelligence_index": 23,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -9331,7 +8152,7 @@
      "price_1m_blended": 0.26249999999999996
     },
     "gpt-6-luna-low": {
-     "intelligence_index": 10,
+     "intelligence_index": 9,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -9487,7 +8308,7 @@
      "price_1m_blended": 0
     },
     "gpt-6-1-terra-medium": {
-     "intelligence_index": 38,
+     "intelligence_index": 34,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -9526,7 +8347,7 @@
      "price_1m_blended": 4.0
     },
     "solar-mini-4-5": {
-     "intelligence_index": 24,
+     "intelligence_index": 23,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -9695,7 +8516,7 @@
      "price_1m_blended": 3.0
     },
     "gpt-6-1-terra-low": {
-     "intelligence_index": 29,
+     "intelligence_index": 25,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -9864,7 +8685,7 @@
      "price_1m_blended": 2.15
     },
     "gpt-6-2-sol-high": {
-     "intelligence_index": 55,
+     "intelligence_index": 51,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -9929,7 +8750,7 @@
      "price_1m_blended": 0
     },
     "claude-fable-5-2-low": {
-     "intelligence_index": 54,
+     "intelligence_index": 51,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10020,7 +8841,7 @@
      "price_1m_blended": 0
     },
     "amazon-ergo": {
-     "intelligence_index": 38,
+     "intelligence_index": 35,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10033,7 +8854,7 @@
      "price_1m_blended": 1.5
     },
     "tencent-hy4": {
-     "intelligence_index": 35,
+     "intelligence_index": 32,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10384,7 +9205,7 @@
      "price_1m_blended": 4.0
     },
     "inkling-2-mini": {
-     "intelligence_index": 20,
+     "intelligence_index": 19,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10410,7 +9231,7 @@
      "price_1m_blended": 0.335
     },
     "gemini-4-hydrogen": {
-     "intelligence_index": 54,
+     "intelligence_index": 50,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10423,7 +9244,7 @@
      "price_1m_blended": 3.0
     },
     "gemini-4-hydrogen-high": {
-     "intelligence_index": 51,
+     "intelligence_index": 47,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10553,7 +9374,7 @@
      "price_1m_blended": 0
     },
     "qwen4-35b-a3b": {
-     "intelligence_index": 25,
+     "intelligence_index": 24,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10631,7 +9452,7 @@
      "price_1m_blended": 0
     },
     "claude-opus-5-5-xhigh": {
-     "intelligence_index": 58,
+     "intelligence_index": 54,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10774,7 +9595,7 @@
      "price_1m_blended": 0
     },
     "nemotron-3-5-super-vl": {
-     "intelligence_index": 14,
+     "intelligence_index": 13,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10800,7 +9621,7 @@
      "price_1m_blended": 0
     },
     "inkling-2-small": {
-     "intelligence_index": 31,
+     "intelligence_index": 28,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -10916,6 +9737,19 @@
      "ttft_s": 3.05,
      "price_1m_blended": 4.0
     },
+    "deepseek-v4-1-flash-1214-high": {
+     "intelligence_index": 36,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
+     "price_1m_blended": 0.5249999999999999
+    },
     "glm-5-2-non-reasoning": {
      "intelligence_index": 34.8,
      "coding_index": 46.5,
@@ -10943,7 +9777,7 @@
      "price_1m_blended": 262.5
     },
     "gpt-6-1-terra-xhigh": {
-     "intelligence_index": 45,
+     "intelligence_index": 41,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11008,7 +9842,7 @@
      "price_1m_blended": 7.5
     },
     "muse-wonder-full": {
-     "intelligence_index": 50,
+     "intelligence_index": 46,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11033,8 +9867,21 @@
      "ttft_s": 13.48,
      "price_1m_blended": 10.0
     },
+    "gemini-helium": {
+     "intelligence_index": 55,
+     "coding_index": null,
+     "math_index": null,
+     "mmlu_pro": null,
+     "gpqa": null,
+     "livecodebench": null,
+     "hle": null,
+     "aime_25": null,
+     "tps": null,
+     "ttft_s": null,
+     "price_1m_blended": 3.0
+    },
     "gpt-6-1-terra-high": {
-     "intelligence_index": 43,
+     "intelligence_index": 38,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11047,7 +9894,7 @@
      "price_1m_blended": 2.0
     },
     "mistral-large-4": {
-     "intelligence_index": 26,
+     "intelligence_index": 24,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11073,7 +9920,7 @@
      "price_1m_blended": 0
     },
     "claude-opus-5-5-medium": {
-     "intelligence_index": 48,
+     "intelligence_index": 45,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11255,7 +10102,7 @@
      "price_1m_blended": 0.26249999999999996
     },
     "gemini-4-hydrogen-medium": {
-     "intelligence_index": 41,
+     "intelligence_index": 36,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11268,7 +10115,7 @@
      "price_1m_blended": 3.0
     },
     "minimax-m4-low": {
-     "intelligence_index": 40,
+     "intelligence_index": 37,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11281,7 +10128,7 @@
      "price_1m_blended": 1.375
     },
     "deepseek-v4-1-flash-1017": {
-     "intelligence_index": 32,
+     "intelligence_index": 31,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11372,7 +10219,7 @@
      "price_1m_blended": 30.0
     },
     "claude-opus-5-5-high": {
-     "intelligence_index": 52,
+     "intelligence_index": 48,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11619,7 +10466,7 @@
      "price_1m_blended": 0
     },
     "glm-5-4": {
-     "intelligence_index": 42,
+     "intelligence_index": 37,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11710,7 +10557,7 @@
      "price_1m_blended": 0.6875
     },
     "claude-fable-5-2-high": {
-     "intelligence_index": 62,
+     "intelligence_index": 58,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11801,7 +10648,7 @@
      "price_1m_blended": 0.15000000000000002
     },
     "qwen4-max": {
-     "intelligence_index": 43,
+     "intelligence_index": 39,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11814,7 +10661,7 @@
      "price_1m_blended": 2.25
     },
     "muse-wonder": {
-     "intelligence_index": 44,
+     "intelligence_index": 40,
      "coding_index": null,
      "math_index": null,
      "mmlu_pro": null,
@@ -11906,15 +10753,1271 @@
      "price_1m_blended": 0.563
     }
    }
+  },
+  "__llmbench": {
+   "type": "provider-summary",
+   "providers": {
+    "claude-haiku-5.5": {
+     "provider": "anthropic",
+     "tps": 45.9,
+     "tps_min": 45.9,
+     "tps_max": 45.9,
+     "ttft_ms": 850.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "claude-sonnet-5.5": {
+     "provider": "anthropic",
+     "tps": 40.0,
+     "tps_min": 39.0,
+     "tps_max": 41.0,
+     "ttft_ms": 610.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "claude-sonnet-5": {
+     "provider": "anthropic",
+     "tps": 26.0,
+     "tps_min": 26.0,
+     "tps_max": 26.0,
+     "ttft_ms": 890.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "claude-opus-4.5": {
+     "provider": "anthropic",
+     "tps": 24.8,
+     "tps_min": 24.8,
+     "tps_max": 24.8,
+     "ttft_ms": 1330.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "claude-opus-4.7": {
+     "provider": "anthropic",
+     "tps": 23.8,
+     "tps_min": 22.0,
+     "tps_max": 25.5,
+     "ttft_ms": 710.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "claude-sonnet-4.6": {
+     "provider": "anthropic",
+     "tps": 23.8,
+     "tps_min": 23.8,
+     "tps_max": 23.8,
+     "ttft_ms": 1040.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "claude-opus-4.8": {
+     "provider": "anthropic",
+     "tps": 22.4,
+     "tps_min": 22.4,
+     "tps_max": 22.4,
+     "ttft_ms": 860.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "claude-haiku-4.5": {
+     "provider": "bedrock",
+     "tps": 70.4,
+     "tps_min": 11.4,
+     "tps_max": 91.1,
+     "ttft_ms": 530.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "claude-opus-4.6": {
+     "provider": "anthropic",
+     "tps": 21.6,
+     "tps_min": 21.6,
+     "tps_max": 21.6,
+     "ttft_ms": 1360.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:31Z"
+    },
+    "llama-4-maverick": {
+     "provider": "bedrock",
+     "tps": 102.0,
+     "tps_min": 9.54,
+     "tps_max": 127.0,
+     "ttft_ms": 320.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "llama-4-scout": {
+     "provider": "deepinfra",
+     "tps": 35.2,
+     "tps_min": 21.8,
+     "tps_max": 62.5,
+     "ttft_ms": 1060.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "llama-3.1-8b-instruct": {
+     "provider": "groq",
+     "tps": 129.0,
+     "tps_min": 120.0,
+     "tps_max": 138.0,
+     "ttft_ms": 360.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:35Z"
+    },
+    "llama-3.3-70b-instruct": {
+     "provider": "groq",
+     "tps": 76.7,
+     "tps_min": 50.5,
+     "tps_max": 102.0,
+     "ttft_ms": 630.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:35Z"
+    },
+    "mistral-7b": {
+     "provider": "bedrock",
+     "tps": 81.3,
+     "tps_min": 53.8,
+     "tps_max": 86.6,
+     "ttft_ms": 200.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "llama-3-8b": {
+     "provider": "bedrock",
+     "tps": 77.8,
+     "tps_min": 23.9,
+     "tps_max": 82.9,
+     "ttft_ms": 230.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "mixtral-8x7b": {
+     "provider": "bedrock",
+     "tps": 73.8,
+     "tps_min": 34.1,
+     "tps_max": 79.0,
+     "ttft_ms": 220.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "nova-micro-1.0": {
+     "provider": "bedrock",
+     "tps": 66.4,
+     "tps_min": 56.6,
+     "tps_max": 73.0,
+     "ttft_ms": 670.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "llama-3.1-70b-instruct": {
+     "provider": "bedrock",
+     "tps": 60.3,
+     "tps_min": 29.5,
+     "tps_max": 70.4,
+     "ttft_ms": 440.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "nova-pro-1.0": {
+     "provider": "bedrock",
+     "tps": 60.2,
+     "tps_min": 49.2,
+     "tps_max": 70.8,
+     "ttft_ms": 680.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "nova-lite-1.0": {
+     "provider": "bedrock",
+     "tps": 58.1,
+     "tps_min": 46.3,
+     "tps_max": 66.4,
+     "ttft_ms": 690.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "mistral-small": {
+     "provider": "bedrock",
+     "tps": 56.4,
+     "tps_min": 42.1,
+     "tps_max": 59.4,
+     "ttft_ms": 220.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "nova-2-lite": {
+     "provider": "bedrock",
+     "tps": 53.2,
+     "tps_min": 45.6,
+     "tps_max": 57.2,
+     "ttft_ms": 770.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "palmyra-x5": {
+     "provider": "bedrock",
+     "tps": 44.1,
+     "tps_min": 38.4,
+     "tps_max": 46.9,
+     "ttft_ms": 680.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "pixtral-large-2502": {
+     "provider": "bedrock",
+     "tps": 41.9,
+     "tps_min": 38.8,
+     "tps_max": 45.4,
+     "ttft_ms": 740.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "mistral-large": {
+     "provider": "bedrock",
+     "tps": 41.3,
+     "tps_min": 8.91,
+     "tps_max": 45.4,
+     "ttft_ms": 290.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "llama-3-70b": {
+     "provider": "bedrock",
+     "tps": 38.9,
+     "tps_min": 15.5,
+     "tps_max": 41.5,
+     "ttft_ms": 270.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "claude-sonnet-4.5": {
+     "provider": "bedrock",
+     "tps": 25.5,
+     "tps_min": 24.2,
+     "tps_max": 28.5,
+     "ttft_ms": 1320.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "claude-opus-4.1": {
+     "provider": "bedrock",
+     "tps": 9.0,
+     "tps_min": 1.97,
+     "tps_max": 15.0,
+     "ttft_ms": 3760.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "grok-4.7": {
+     "provider": "bedrock",
+     "tps": 1.11,
+     "tps_min": 1.11,
+     "tps_max": 1.11,
+     "ttft_ms": 57600.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:32Z"
+    },
+    "gpt-oss-120b": {
+     "provider": "groq",
+     "tps": 95.0,
+     "tps_min": 25.9,
+     "tps_max": 123.0,
+     "ttft_ms": 580.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:35Z"
+    },
+    "nemotron-3.5-super-vl": {
+     "provider": "together",
+     "tps": 114.0,
+     "tps_min": 87.3,
+     "tps_max": 128.0,
+     "ttft_ms": 390.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "nemotron-3.5-lightning": {
+     "provider": "fireworks",
+     "tps": 99.6,
+     "tps_min": 91.1,
+     "tps_max": 108.0,
+     "ttft_ms": 490.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "qwen3-next-80b-a3b-instruct": {
+     "provider": "deepinfra",
+     "tps": 72.8,
+     "tps_min": 61.8,
+     "tps_max": 83.3,
+     "ttft_ms": 580.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v4-flash-0731": {
+     "provider": "deepinfra",
+     "tps": 62.5,
+     "tps_min": 62.5,
+     "tps_max": 62.5,
+     "ttft_ms": 600.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "muse-glimmer-30b": {
+     "provider": "together",
+     "tps": 47.0,
+     "tps_min": 45.0,
+     "tps_max": 49.9,
+     "ttft_ms": 760.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "gemma-4-26b-a4b": {
+     "provider": "deepinfra",
+     "tps": 60.8,
+     "tps_min": 60.8,
+     "tps_max": 60.8,
+     "ttft_ms": 590.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "daisyrose-27b": {
+     "provider": "deepinfra",
+     "tps": 55.8,
+     "tps_min": 3.02,
+     "tps_max": 76.2,
+     "ttft_ms": 1140.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3.5-35b-a3b": {
+     "provider": "deepinfra",
+     "tps": 55.4,
+     "tps_min": 55.4,
+     "tps_max": 55.4,
+     "ttft_ms": 800.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "lingsante-3.1-air-vl": {
+     "provider": "deepinfra",
+     "tps": 54.2,
+     "tps_min": 27.9,
+     "tps_max": 81.8,
+     "ttft_ms": 670.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "inkling-small": {
+     "provider": "deepinfra",
+     "tps": 54.1,
+     "tps_min": 30.0,
+     "tps_max": 76.1,
+     "ttft_ms": 760.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v4-flash-0423": {
+     "provider": "deepinfra",
+     "tps": 51.7,
+     "tps_min": 13.7,
+     "tps_max": 87.3,
+     "ttft_ms": 980.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "ling-3.0-flash": {
+     "provider": "deepinfra",
+     "tps": 51.7,
+     "tps_min": 51.7,
+     "tps_max": 51.7,
+     "ttft_ms": 650.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "nemotron-3-super": {
+     "provider": "deepinfra",
+     "tps": 47.9,
+     "tps_min": 41.2,
+     "tps_max": 55.9,
+     "ttft_ms": 860.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen4-35b-a3b": {
+     "provider": "deepinfra",
+     "tps": 46.8,
+     "tps_min": 32.9,
+     "tps_max": 63.2,
+     "ttft_ms": 620.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3.6-27b": {
+     "provider": "deepinfra",
+     "tps": 43.8,
+     "tps_min": 30.8,
+     "tps_max": 52.6,
+     "ttft_ms": 720.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "phi-4": {
+     "provider": "deepinfra",
+     "tps": 43.1,
+     "tps_min": 26.6,
+     "tps_max": 59.6,
+     "ttft_ms": 930.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "mistral-small-3": {
+     "provider": "deepinfra",
+     "tps": 43.1,
+     "tps_min": 24.2,
+     "tps_max": 64.7,
+     "ttft_ms": 1030.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3.6-35b-a3b": {
+     "provider": "deepinfra",
+     "tps": 42.2,
+     "tps_min": 16.7,
+     "tps_max": 82.8,
+     "ttft_ms": 750.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "gemma-3-4b": {
+     "provider": "deepinfra",
+     "tps": 42.1,
+     "tps_min": 31.2,
+     "tps_max": 53.0,
+     "ttft_ms": 940.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "inkling-2-mini": {
+     "provider": "deepinfra",
+     "tps": 41.3,
+     "tps_min": 41.3,
+     "tps_max": 41.3,
+     "ttft_ms": 1060.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3.5-27b": {
+     "provider": "deepinfra",
+     "tps": 39.6,
+     "tps_min": 30.2,
+     "tps_max": 47.0,
+     "ttft_ms": 790.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "gpt-oss-20b": {
+     "provider": "deepinfra",
+     "tps": 38.9,
+     "tps_min": 25.1,
+     "tps_max": 49.7,
+     "ttft_ms": 1360.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v4.1-flash": {
+     "provider": "together",
+     "tps": 86.7,
+     "tps_min": 12.1,
+     "tps_max": 125.0,
+     "ttft_ms": 580.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "qwen3-30b-a3b": {
+     "provider": "deepinfra",
+     "tps": 37.8,
+     "tps_min": 18.9,
+     "tps_max": 52.8,
+     "ttft_ms": 1320.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "gemma-3-12b": {
+     "provider": "deepinfra",
+     "tps": 37.0,
+     "tps_min": 28.7,
+     "tps_max": 45.7,
+     "ttft_ms": 650.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3.5-397b-a17b": {
+     "provider": "deepinfra",
+     "tps": 36.5,
+     "tps_min": 36.5,
+     "tps_max": 36.5,
+     "ttft_ms": 630.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "glm-5.3": {
+     "provider": "together",
+     "tps": 55.9,
+     "tps_min": 43.4,
+     "tps_max": 63.3,
+     "ttft_ms": 670.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "mistral-small-3.2-24b": {
+     "provider": "deepinfra",
+     "tps": 35.3,
+     "tps_min": 18.0,
+     "tps_max": 57.3,
+     "ttft_ms": 810.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "glm-5.2": {
+     "provider": "together",
+     "tps": 72.2,
+     "tps_min": 32.6,
+     "tps_max": 91.7,
+     "ttft_ms": 700.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "mistral-nemo": {
+     "provider": "deepinfra",
+     "tps": 33.3,
+     "tps_min": 18.4,
+     "tps_max": 48.3,
+     "ttft_ms": 1880.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3.8-27b": {
+     "provider": "deepinfra",
+     "tps": 32.9,
+     "tps_min": 26.3,
+     "tps_max": 44.9,
+     "ttft_ms": 620.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3-vl-30b-a3b-instruct": {
+     "provider": "deepinfra",
+     "tps": 32.5,
+     "tps_min": 25.7,
+     "tps_max": 44.7,
+     "ttft_ms": 700.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "mimo-v2.6-flash": {
+     "provider": "deepinfra",
+     "tps": 30.7,
+     "tps_min": 30.7,
+     "tps_max": 30.7,
+     "ttft_ms": 640.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v3.1": {
+     "provider": "deepinfra",
+     "tps": 30.0,
+     "tps_min": 10.8,
+     "tps_max": 49.3,
+     "ttft_ms": 910.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "hy4": {
+     "provider": "together",
+     "tps": 59.0,
+     "tps_min": 59.0,
+     "tps_max": 59.0,
+     "ttft_ms": 340.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "qwen3-32b": {
+     "provider": "deepinfra",
+     "tps": 28.0,
+     "tps_min": 12.9,
+     "tps_max": 52.9,
+     "ttft_ms": 980.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "glm-4.6": {
+     "provider": "deepinfra",
+     "tps": 28.0,
+     "tps_min": 5.85,
+     "tps_max": 47.1,
+     "ttft_ms": 3330.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3-14b": {
+     "provider": "deepinfra",
+     "tps": 27.8,
+     "tps_min": 12.4,
+     "tps_max": 38.8,
+     "ttft_ms": 790.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "gemma-4-31b": {
+     "provider": "deepinfra",
+     "tps": 27.0,
+     "tps_min": 21.0,
+     "tps_max": 33.0,
+     "ttft_ms": 620.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3.5-9b": {
+     "provider": "deepinfra",
+     "tps": 26.7,
+     "tps_min": 13.4,
+     "tps_max": 40.0,
+     "ttft_ms": 640.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v4-pro-0423": {
+     "provider": "deepinfra",
+     "tps": 24.2,
+     "tps_min": 24.2,
+     "tps_max": 24.2,
+     "ttft_ms": 800.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "hy4-flash": {
+     "provider": "fireworks",
+     "tps": 51.1,
+     "tps_min": 44.4,
+     "tps_max": 56.7,
+     "ttft_ms": 670.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "glm-4.7": {
+     "provider": "deepinfra",
+     "tps": 22.4,
+     "tps_min": 8.5,
+     "tps_max": 36.9,
+     "ttft_ms": 1920.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v4-pro-0813": {
+     "provider": "deepinfra",
+     "tps": 22.2,
+     "tps_min": 15.0,
+     "tps_max": 33.1,
+     "ttft_ms": 1410.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+     "provider": "deepinfra",
+     "tps": 21.8,
+     "tps_min": 6.63,
+     "tps_max": 42.5,
+     "ttft_ms": 780.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "gemma-3-27b": {
+     "provider": "deepinfra",
+     "tps": 21.6,
+     "tps_min": 14.6,
+     "tps_max": 29.1,
+     "ttft_ms": 1420.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen2.5-72b-instruct": {
+     "provider": "deepinfra",
+     "tps": 19.1,
+     "tps_min": 3.35,
+     "tps_max": 26.1,
+     "ttft_ms": 4790.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "kimi-k2.6": {
+     "provider": "deepinfra",
+     "tps": 17.7,
+     "tps_min": 8.55,
+     "tps_max": 50.0,
+     "ttft_ms": 960.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3-vl-235b-a22b-instruct": {
+     "provider": "deepinfra",
+     "tps": 17.0,
+     "tps_min": 9.11,
+     "tps_max": 23.4,
+     "ttft_ms": 1230.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v3": {
+     "provider": "deepinfra",
+     "tps": 14.2,
+     "tps_min": 3.74,
+     "tps_max": 26.0,
+     "ttft_ms": 2000.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "qwen3-coder-480b-a35b": {
+     "provider": "deepinfra",
+     "tps": 10.1,
+     "tps_min": 2.83,
+     "tps_max": 20.6,
+     "ttft_ms": 5790.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "muse-glimmer-1.5": {
+     "provider": "deepinfra",
+     "tps": 9.57,
+     "tps_min": 9.57,
+     "tps_max": 9.57,
+     "ttft_ms": 4290.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v3.2": {
+     "provider": "deepinfra",
+     "tps": 8.13,
+     "tps_min": 8.13,
+     "tps_max": 8.13,
+     "ttft_ms": 2810.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "r1-0528": {
+     "provider": "deepinfra",
+     "tps": 6.26,
+     "tps_min": 4.46,
+     "tps_max": 8.06,
+     "ttft_ms": 10100.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "llama-guard-4-12b": {
+     "provider": "deepinfra",
+     "tps": 4.87,
+     "tps_min": 2.04,
+     "tps_max": 6.39,
+     "ttft_ms": 730.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:33Z"
+    },
+    "deepseek-v4.1-flash-1017": {
+     "provider": "fireworks",
+     "tps": 95.1,
+     "tps_min": 50.4,
+     "tps_max": 121.0,
+     "ttft_ms": 580.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "deepseek-v4.1-flash-1214": {
+     "provider": "fireworks",
+     "tps": 89.5,
+     "tps_min": 9.34,
+     "tps_max": 119.0,
+     "ttft_ms": 1180.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "nemotron-3-ultra": {
+     "provider": "fireworks",
+     "tps": 68.2,
+     "tps_min": 66.2,
+     "tps_max": 70.2,
+     "ttft_ms": 570.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "muse-spark-open": {
+     "provider": "together",
+     "tps": 123.0,
+     "tps_min": 123.0,
+     "tps_max": 123.0,
+     "ttft_ms": 210.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "qwen3.8-2.4t-a95b": {
+     "provider": "fireworks",
+     "tps": 25.4,
+     "tps_min": 13.1,
+     "tps_max": 37.7,
+     "ttft_ms": 2880.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "minimax-m4": {
+     "provider": "fireworks",
+     "tps": 25.2,
+     "tps_min": 25.2,
+     "tps_max": 25.2,
+     "ttft_ms": 2220.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "nano-banana-2-lite-(gemini-3.1-flash-lite-image)": {
+     "provider": "google",
+     "tps": 106.0,
+     "tps_min": 104.0,
+     "tps_max": 108.0,
+     "ttft_ms": 730.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.5-flash-lite": {
+     "provider": "google",
+     "tps": 92.5,
+     "tps_min": 72.3,
+     "tps_max": 112.0,
+     "ttft_ms": 500.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-2.5-flash-lite": {
+     "provider": "google",
+     "tps": 82.6,
+     "tps_min": 76.2,
+     "tps_max": 93.7,
+     "ttft_ms": 530.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "nano-banana-2-(gemini-3.1-flash-image)": {
+     "provider": "google",
+     "tps": 80.2,
+     "tps_min": 60.7,
+     "tps_max": 99.5,
+     "ttft_ms": 900.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.1-flash-lite-preview": {
+     "provider": "google",
+     "tps": 73.8,
+     "tps_min": 66.3,
+     "tps_max": 82.4,
+     "ttft_ms": 690.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "nano-banana-2-(gemini-3.1-flash-image-preview)": {
+     "provider": "google",
+     "tps": 69.3,
+     "tps_min": 51.1,
+     "tps_max": 102.0,
+     "ttft_ms": 960.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.1-flash-lite": {
+     "provider": "google",
+     "tps": 65.0,
+     "tps_min": 59.0,
+     "tps_max": 75.3,
+     "ttft_ms": 800.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.6-flash": {
+     "provider": "google",
+     "tps": 63.9,
+     "tps_min": 46.1,
+     "tps_max": 86.3,
+     "ttft_ms": 630.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.5-flash": {
+     "provider": "google",
+     "tps": 59.5,
+     "tps_min": 47.3,
+     "tps_max": 76.2,
+     "ttft_ms": 640.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-helium": {
+     "provider": "google",
+     "tps": 49.8,
+     "tps_min": 21.0,
+     "tps_max": 67.8,
+     "ttft_ms": 1300.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3-flash-preview": {
+     "provider": "google",
+     "tps": 45.5,
+     "tps_min": 39.2,
+     "tps_max": 53.8,
+     "ttft_ms": 1060.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "lyria-3-clip-preview": {
+     "provider": "google",
+     "tps": 38.2,
+     "tps_min": 29.4,
+     "tps_max": 43.3,
+     "ttft_ms": 3890.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.8-flash": {
+     "provider": "google",
+     "tps": 34.9,
+     "tps_min": 27.8,
+     "tps_max": 39.3,
+     "ttft_ms": 1400.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.7-flash": {
+     "provider": "google",
+     "tps": 33.3,
+     "tps_min": 28.3,
+     "tps_max": 43.5,
+     "ttft_ms": 1590.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "nano-banana-(gemini-2.5-flash-image)": {
+     "provider": "google",
+     "tps": 28.1,
+     "tps_min": 5.54,
+     "tps_max": 49.9,
+     "ttft_ms": 800.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-4-hydrogen": {
+     "provider": "google",
+     "tps": 21.3,
+     "tps_min": 14.3,
+     "tps_max": 28.7,
+     "ttft_ms": 3090.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-4-argon": {
+     "provider": "google",
+     "tps": 17.2,
+     "tps_min": 17.2,
+     "tps_max": 17.2,
+     "ttft_ms": 2300.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-4-carbon": {
+     "provider": "google",
+     "tps": 14.8,
+     "tps_min": 1.37,
+     "tps_max": 30.7,
+     "ttft_ms": 6420.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.1-pro-preview-custom-tools": {
+     "provider": "google",
+     "tps": 2.42,
+     "tps_min": 2.09,
+     "tps_max": 2.8,
+     "ttft_ms": 6060.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gemini-3.1-pro-preview": {
+     "provider": "google",
+     "tps": 2.18,
+     "tps_min": 1.55,
+     "tps_max": 3.05,
+     "ttft_ms": 6060.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:34Z"
+    },
+    "gpt-oss-safeguard-20b": {
+     "provider": "groq",
+     "tps": 83.1,
+     "tps_min": 68.0,
+     "tps_max": 121.0,
+     "ttft_ms": 730.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:35Z"
+    },
+    "minimax-m2.7": {
+     "provider": "groq",
+     "tps": 48.4,
+     "tps_min": 14.3,
+     "tps_max": 78.2,
+     "ttft_ms": 2030.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:35Z"
+    },
+    "gpt-6.2-sol-pro": {
+     "provider": "openai",
+     "tps": 28.2,
+     "tps_min": 18.3,
+     "tps_max": 38.5,
+     "ttft_ms": 18500.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "gpt-6.2-sol": {
+     "provider": "openai",
+     "tps": 22.5,
+     "tps_min": 16.9,
+     "tps_max": 34.1,
+     "ttft_ms": 880.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "gpt-6.3-astra": {
+     "provider": "openai",
+     "tps": 20.3,
+     "tps_min": 20.3,
+     "tps_max": 20.3,
+     "ttft_ms": 1240.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "gpt-6.2-astra": {
+     "provider": "openai",
+     "tps": 14.3,
+     "tps_min": 13.1,
+     "tps_max": 15.6,
+     "ttft_ms": 1390.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "gpt-6.2-astra-pro": {
+     "provider": "openai",
+     "tps": 14.2,
+     "tps_min": 14.2,
+     "tps_max": 14.2,
+     "ttft_ms": 8490.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "gpt-6.1-sol": {
+     "provider": "openai",
+     "tps": 13.8,
+     "tps_min": 13.8,
+     "tps_max": 13.8,
+     "ttft_ms": 3440.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "gpt-6-astra-pro": {
+     "provider": "openai",
+     "tps": 13.2,
+     "tps_min": 6.02,
+     "tps_max": 17.7,
+     "ttft_ms": 8510.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "gpt-5.2-pro": {
+     "provider": "openai",
+     "tps": 1.46,
+     "tps_min": 1.46,
+     "tps_max": 1.46,
+     "ttft_ms": 10200.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:36Z"
+    },
+    "glimpse": {
+     "provider": "together",
+     "tps": 75.4,
+     "tps_min": 69.7,
+     "tps_max": 82.1,
+     "ttft_ms": 530.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "inkling": {
+     "provider": "together",
+     "tps": 69.4,
+     "tps_min": 69.4,
+     "tps_max": 69.4,
+     "ttft_ms": 530.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "step-5": {
+     "provider": "together",
+     "tps": 56.8,
+     "tps_min": 20.7,
+     "tps_max": 93.5,
+     "ttft_ms": 950.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "kimi-k3": {
+     "provider": "together",
+     "tps": 51.7,
+     "tps_min": 51.7,
+     "tps_max": 51.7,
+     "ttft_ms": 990.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    },
+    "ripple-65b-preview": {
+     "provider": "together",
+     "tps": 7.92,
+     "tps_min": 7.92,
+     "tps_max": 7.92,
+     "ttft_ms": 7970.0,
+     "source": "llm-benchmarks-provider",
+     "measured_at": "2026-12-21T07:31:37Z"
+    }
+   }
+  },
+  "meta/muse-ember-1.1:free": {
+   "tps": 151,
+   "tps_p90": 91.1,
+   "ttft_ms_p50": 2508,
+   "ttft_ms_p90": 7274.4,
+   "provider": "Meta",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-12-15T07:31:25Z"
+  },
+  "particle-ai/particle-1:free": {
+   "tps": 34,
+   "tps_p90": 14,
+   "ttft_ms_p50": 6253.5,
+   "ttft_ms_p90": 8660.8,
+   "provider": "Particle AI",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-12-07T07:30:23Z"
+  },
+  "stealth/tinsel-alpha": {
+   "tps": 31,
+   "tps_p90": 9,
+   "ttft_ms_p50": 6979.5,
+   "ttft_ms_p90": 41309.1,
+   "provider": "Stealth",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-12-07T07:30:21Z"
+  },
+  "baidu/ernie-5.5-flash-preview:free": {
+   "tps": 90,
+   "tps_p90": 28,
+   "ttft_ms_p50": 1885,
+   "ttft_ms_p90": 4410.4,
+   "provider": "Baidu",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-12-04T07:31:08Z"
+  },
+  "recursive/flint-v1.0:free": {
+   "tps": 27,
+   "tps_p90": 17,
+   "ttft_ms_p50": 1321.5,
+   "ttft_ms_p90": 3380.9,
+   "provider": "Recursive",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-12-01T07:31:08Z"
+  },
+  "inclusionai/ling-3.2-flash:free": {
+   "tps": 80,
+   "tps_p90": 19,
+   "ttft_ms_p50": 1451,
+   "ttft_ms_p90": 9664,
+   "provider": "Ant Digital",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-11-26T07:33:39Z"
+  },
+  "dots-studio/dots-3-note-preview:free": {
+   "tps": 53,
+   "tps_p90": 24,
+   "ttft_ms_p50": 1595,
+   "ttft_ms_p90": 3897.8,
+   "provider": "AtlasCloud",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-11-23T07:32:35Z"
+  },
+  "allam-2-7b": {
+   "tps": 436.94,
+   "ttft_ms_p50": 177.7,
+   "samples": 3,
+   "provider": "groq",
+   "source": "own-streaming-measurement",
+   "measured_at": "2026-11-23T07:34:14Z"
+  },
+  "cohere/north-mini-code:free": {
+   "tps": 125.5,
+   "tps_p90": 45,
+   "ttft_ms_p50": 557.5,
+   "ttft_ms_p90": 2164.7,
+   "provider": "Cohere",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-11-13T07:31:43Z"
+  },
+  "thinkingmachines/inkling-2-small:free": {
+   "tps": 89,
+   "tps_p90": 35,
+   "ttft_ms_p50": 1631,
+   "ttft_ms_p90": 4472.6,
+   "provider": "Thinking Machines",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-11-13T07:31:40Z"
+  },
+  "apodex/apodex-1.1-mini:free": {
+   "tps": 106,
+   "tps_p90": 39,
+   "ttft_ms_p50": 1244.5,
+   "ttft_ms_p90": 3117.2,
+   "provider": "Novita",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-11-13T07:31:41Z"
+  },
+  "liquid/lfm-2.5-2.6b:free": {
+   "tps": 227,
+   "tps_p90": 59,
+   "ttft_ms_p50": 339.5,
+   "ttft_ms_p90": 1858,
+   "provider": "Liquid",
+   "uptime_30m": 100,
+   "source": "openrouter-endpoints-api",
+   "measured_at": "2026-11-13T07:31:42Z"
   }
  },
  "errors": [
-  "openrouter: keine t/s, OPENROUTER_API_KEY fehlt (Statistik nur mit Auth)",
   "nvidia/nemotron-3.5-super-vl-120b-a12b: insufficient samples",
   "gemma-4-31B-it: insufficient samples",
   "gpt-oss-120b: insufficient samples",
+  "gpt-oss-120b: insufficient samples",
   "aa-provider-pages: 0 Modelle geparst (kein Tabellen-HTML mehr), alte Werte behalten",
-  "benchmark: 26 Messwerte aus letztem Stand uebernommen (in diesem Lauf nicht gemessen)",
-  "benchmark: 809 AA-Werte aus letztem Stand behalten (kein Key), Abruf 2026-12-18T07:31:40Z, seit 2 Tagen unveraendert -> ARTIFICIAL_ANALYSIS_API_KEY setzen"
+  "benchmark: 13 Messwerte aus letztem Stand uebernommen (in diesem Lauf nicht gemessen)"
  ]
 }
