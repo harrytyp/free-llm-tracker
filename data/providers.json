@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:19:07Z",
+  "updated_at": "2026-12-22T23:17:14Z",
   "total_providers": 53,
   "providers": [
     {
@@ -77,44 +77,6 @@
       "avg_tps": null
     },
     {
-      "provider": "openrouter",
-      "count": 18,
-      "measured": 0,
-      "tps_values": [],
-      "top_models": [
-        {
-          "id": "google/gemma-4-26b-a4b-it:free",
-          "tps": null,
-          "name": "Google: Gemma 4 26B A4B (free)"
-        },
-        {
-          "id": "google/gemma-4-31b-it:free",
-          "tps": null,
-          "name": "Gemma 4 31B (free)"
-        },
-        {
-          "id": "google/lyria-3-clip-preview",
-          "tps": null,
-          "name": "Google: Lyria 3 Clip Preview"
-        },
-        {
-          "id": "google/lyria-3-pro-preview",
-          "tps": null,
-          "name": "Google: Lyria 3 Pro Preview"
-        },
-        {
-          "id": "google/lyria-4",
-          "tps": null,
-          "name": "Google: Lyria 4"
-        }
-      ],
-      "free_types": {
-        "recurring-daily": 8,
-        "recurring-monthly": 10
-      },
-      "avg_tps": null
-    },
-    {
       "provider": "xkiro",
       "count": 18,
       "measured": 0,
@@ -148,6 +110,44 @@
       ],
       "free_types": {
         "recurring-daily": 18
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "openrouter",
+      "count": 17,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "google/gemma-4-26b-a4b-it:free",
+          "tps": null,
+          "name": "Google: Gemma 4 26B A4B (free)"
+        },
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "tps": null,
+          "name": "Gemma 4 31B (free)"
+        },
+        {
+          "id": "google/lyria-3-clip-preview",
+          "tps": null,
+          "name": "Google: Lyria 3 Clip Preview"
+        },
+        {
+          "id": "google/lyria-3-pro-preview",
+          "tps": null,
+          "name": "Google: Lyria 3 Pro Preview"
+        },
+        {
+          "id": "google/lyria-4",
+          "tps": null,
+          "name": "Google: Lyria 4"
+        }
+      ],
+      "free_types": {
+        "recurring-daily": 8,
+        "recurring-monthly": 9
       },
       "avg_tps": null
     },

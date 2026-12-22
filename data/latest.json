@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-22T14:19:07Z",
+ "updated_at": "2026-12-22T23:17:14Z",
  "counts": {
-  "free_models": 293,
+  "free_models": 292,
   "with_intelligence": 149,
   "from_omniroute": 338,
-  "from_openrouter": 19
+  "from_openrouter": 18
  },
  "source_errors": [],
  "sources": {
@@ -2895,26 +2895,6 @@
     "tools",
     "top_logprobs",
     "top_p"
-   ],
-   "modality": "",
-   "source_catalog": "openrouter",
-   "free_status": "verified-free",
-   "intelligence": null
-  },
-  {
-   "id": "scaledown/toolcall-fast:free",
-   "provider": "openrouter",
-   "name": "ScaleDown: Toolcall Fast (free)",
-   "free_type": "recurring-monthly",
-   "monthly_tokens": null,
-   "credit_tokens": null,
-   "pool_key": "openrouter",
-   "tos_verdict": null,
-   "context_length": 100000,
-   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-   "supported_parameters": [
-    "tool_choice",
-    "tools"
    ],
    "modality": "",
    "source_catalog": "openrouter",
