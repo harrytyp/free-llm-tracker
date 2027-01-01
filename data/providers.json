@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:12:52Z",
-  "total_providers": 77,
+  "updated_at": "2027-01-01T20:00:45Z",
+  "total_providers": 78,
   "providers": [
     {
       "provider": "septor",
@@ -1819,6 +1819,23 @@
       ],
       "free_types": {
         "one-time-initial": 1
+      },
+      "avg_tps": null
+    },
+    {
+      "provider": "moondream",
+      "count": 1,
+      "measured": 0,
+      "tps_values": [],
+      "top_models": [
+        {
+          "id": "moondream3.1-9B-A2B",
+          "tps": null,
+          "name": "Moondream 3.1 9B A2B"
+        }
+      ],
+      "free_types": {
+        "recurring-credit": 1
       },
       "avg_tps": null
     },

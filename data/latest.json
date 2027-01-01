@@ -1,9 +1,9 @@
 {
- "updated_at": "2027-01-01T07:12:52Z",
+ "updated_at": "2027-01-01T20:00:45Z",
  "counts": {
-  "free_models": 340,
+  "free_models": 341,
   "with_intelligence": 172,
-  "from_omniroute": 393,
+  "from_omniroute": 394,
   "from_openrouter": 18
  },
  "source_errors": [],
@@ -2597,6 +2597,18 @@
    "intelligence": null
   },
   {
+   "id": "moondream3.1-9B-A2B",
+   "provider": "moondream",
+   "name": "Moondream 3.1 9B A2B",
+   "free_type": "recurring-credit",
+   "monthly_tokens": 0,
+   "credit_tokens": 0,
+   "pool_key": "moondream",
+   "tos_verdict": null,
+   "source_catalog": "omniroute",
+   "intelligence": null
+  },
+  {
    "id": "morph-v3-fast",
    "provider": "morph",
    "name": "morph-v3-fast",
@@ -4796,7 +4808,7 @@
    "provider": "synap",
    "name": "Qwen3 Coder 30B",
    "free_type": "recurring-daily",
-   "monthly_tokens": 1,
+   "monthly_tokens": 900,
    "credit_tokens": 0,
    "pool_key": "synap-free",
    "tos_verdict": null,
